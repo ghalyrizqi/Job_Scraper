@@ -1,145 +1,401 @@
 {
-  "_README": "Ghaly's config: Data Engineer roles in Indonesia, Singapore and remote. Generated from resume_ghaly.pdf; see config.example.json for field docs.",
-
+  "_README": "Ghaly's config: Data Engineer roles in London (planned move), Indonesia, Singapore and remote. Generated from resume_ghaly.pdf; see config.example.json for field docs.",
   "profile": {
     "title": "Data Engineering Job Tracker",
-    "subtitle": "Jakarta · Indonesia · Singapore · Remote",
+    "subtitle": "London · Jakarta · Indonesia · Singapore · Remote",
     "emoji": "🛠️"
   },
-
   "keywords": {
     "include": [
-      "data engineer", "data engineering", "senior data engineer", "lead data engineer", "staff data engineer",
-      "principal data engineer", "big data engineer", "cloud data engineer", "data platform engineer",
-      "data platform", "data infrastructure", "data pipeline", "data warehouse", "data warehousing",
-      "data lake", "lakehouse", "data architect", "data architecture", "data integration",
-      "data ops", "dataops", "data reliability", "data operations engineer",
-      "analytics engineer", "analytics engineering", "etl developer", "etl engineer", "elt engineer",
-      "bi engineer", "business intelligence engineer", "dwh engineer", "dwh developer",
-      "dbt", "airflow", "spark engineer", "bigquery", "data mesh", "mlops engineer"
+      "data engineer",
+      "data engineering",
+      "senior data engineer",
+      "lead data engineer",
+      "staff data engineer",
+      "principal data engineer",
+      "big data engineer",
+      "cloud data engineer",
+      "data platform engineer",
+      "data platform",
+      "data infrastructure",
+      "data pipeline",
+      "data warehouse",
+      "data warehousing",
+      "data lake",
+      "lakehouse",
+      "data architect",
+      "data architecture",
+      "data integration",
+      "data ops",
+      "dataops",
+      "data reliability",
+      "data operations engineer",
+      "analytics engineer",
+      "analytics engineering",
+      "etl developer",
+      "etl engineer",
+      "elt engineer",
+      "bi engineer",
+      "business intelligence engineer",
+      "dwh engineer",
+      "dwh developer",
+      "dbt",
+      "airflow",
+      "spark engineer",
+      "bigquery",
+      "data mesh",
+      "mlops engineer"
     ],
     "exclude": [
-      "intern", "interns", "internship", "co-op", "trainee", "apprentice", "magang",
-      "junior", "jr.", "entry level", "entry-level", "fresh graduate", "graduate program",
-      "management trainee", "data entry", "data center", "datacenter", "teaching", "lecturer",
-      "sales", "pre-sales", "presales"
+      "intern",
+      "interns",
+      "internship",
+      "co-op",
+      "trainee",
+      "apprentice",
+      "magang",
+      "junior",
+      "jr.",
+      "entry level",
+      "entry-level",
+      "fresh graduate",
+      "graduate program",
+      "management trainee",
+      "data entry",
+      "data center",
+      "datacenter",
+      "teaching",
+      "lecturer",
+      "sales",
+      "pre-sales",
+      "presales"
     ],
     "fuzzy_seniority": [],
     "fuzzy_domain": [],
     "fuzzy_exclude": []
   },
-
   "search_terms": {
     "linkedin": [
-      "data engineer", "senior data engineer", "lead data engineer", "big data engineer",
-      "data platform engineer", "analytics engineer", "cloud data engineer", "ETL engineer",
-      "data architect", "data infrastructure engineer", "dbt", "Apache Airflow",
-      "BigQuery data engineer", "GCP data engineer", "AWS data engineer", "Spark data engineer",
-      "data warehouse engineer", "DataOps engineer"
+      "data engineer",
+      "senior data engineer",
+      "lead data engineer",
+      "big data engineer",
+      "data platform engineer",
+      "analytics engineer",
+      "cloud data engineer",
+      "ETL engineer",
+      "data architect",
+      "data infrastructure engineer",
+      "dbt",
+      "Apache Airflow",
+      "BigQuery data engineer",
+      "GCP data engineer",
+      "AWS data engineer",
+      "Spark data engineer",
+      "data warehouse engineer",
+      "DataOps engineer"
     ],
     "indeed": [
-      "data engineer", "senior data engineer", "analytics engineer", "big data engineer",
-      "data platform engineer", "ETL developer", "data architect"
+      "data engineer",
+      "senior data engineer",
+      "analytics engineer",
+      "big data engineer",
+      "data platform engineer",
+      "ETL developer",
+      "data architect"
     ],
     "glassdoor": [
-      "data engineer", "senior data engineer", "analytics engineer", "data platform engineer",
+      "data engineer",
+      "senior data engineer",
+      "analytics engineer",
+      "data platform engineer",
       "data architect"
     ],
     "google_jobs": [
-      "data engineer", "senior data engineer", "analytics engineer", "big data engineer",
-      "data platform engineer", "data architect"
+      "data engineer",
+      "senior data engineer",
+      "analytics engineer",
+      "big data engineer",
+      "data platform engineer",
+      "data architect"
     ],
     "hiring_cafe": [
-      "data engineer", "analytics engineer", "data platform engineer"
+      "data engineer",
+      "analytics engineer",
+      "data platform engineer"
     ]
   },
-
   "locations": {
     "linkedin": [
-      { "name": "Jakarta",   "location": "Jakarta, Indonesia", "geoId": "" },
-      { "name": "Indonesia", "location": "Indonesia",          "geoId": "102478259" },
-      { "name": "Singapore", "location": "Singapore",          "geoId": "102454443" },
-      { "name": "Remote",    "location": "Worldwide",          "geoId": "", "remote": true }
+      {
+        "name": "London",
+        "location": "London Area, United Kingdom",
+        "geoId": "90009496"
+      },
+      {
+        "name": "Jakarta",
+        "location": "Jakarta, Indonesia",
+        "geoId": ""
+      },
+      {
+        "name": "Indonesia",
+        "location": "Indonesia",
+        "geoId": "102478259"
+      },
+      {
+        "name": "Singapore",
+        "location": "Singapore",
+        "geoId": "102454443"
+      },
+      {
+        "name": "Remote",
+        "location": "Worldwide",
+        "geoId": "",
+        "remote": true
+      }
     ],
     "indeed": [
-      { "location": "Jakarta",   "country": "Indonesia" },
-      { "location": "Indonesia", "country": "Indonesia" },
-      { "location": "Singapore", "country": "Singapore" }
+      {
+        "location": "London",
+        "country": "UK"
+      },
+      {
+        "location": "Jakarta",
+        "country": "Indonesia"
+      },
+      {
+        "location": "Indonesia",
+        "country": "Indonesia"
+      },
+      {
+        "location": "Singapore",
+        "country": "Singapore"
+      }
     ],
     "glassdoor": [
-      { "location": "Singapore", "country": "Singapore" }
+      {
+        "location": "London",
+        "country": "UK"
+      },
+      {
+        "location": "Singapore",
+        "country": "Singapore"
+      }
     ],
     "google_jobs": [
-      { "location": "Jakarta, Indonesia", "country": "Indonesia" },
-      { "location": "Singapore",          "country": "Singapore" }
+      {
+        "location": "London, UK",
+        "country": "UK"
+      },
+      {
+        "location": "Jakarta, Indonesia",
+        "country": "Indonesia"
+      },
+      {
+        "location": "Singapore",
+        "country": "Singapore"
+      }
     ],
     "hiring_cafe": [
-      { "location": "United States" }
+      {
+        "location": "United States"
+      }
     ],
     "linkedin_partitions": {
       "states": [],
-      "high_volume": { "locations": [], "day_slices": true }
+      "high_volume": {
+        "locations": [],
+        "day_slices": true
+      }
     }
   },
-
   "location_filter": {
-    "_comment": "Naming 'indonesia' and 'singapore' here stops the scraper's non-US country filter from dropping them.",
+    "_comment": "Naming a country here stops the scraper's non-US country filter from dropping it. UK terms are written as 'london, <country>' so only London passes, not the whole UK.",
     "terms": [
-      "indonesia", "jakarta", "south jakarta", "jakarta selatan", "west jakarta", "jakarta barat",
-      "central jakarta", "jakarta pusat", "north jakarta", "east jakarta",
-      "tangerang", "tangerang selatan", "bsd", "bekasi", "depok", "bogor",
-      "bandung", "surabaya", "malang", "yogyakarta", "semarang", "bali", "denpasar",
-      "singapore", "remote", "hybrid", "anywhere", "apac", "asia pacific", "southeast asia"
+      "london",
+      "greater london",
+      "city of london",
+      "london, united kingdom",
+      "london, england",
+      "london, uk",
+      "indonesia",
+      "jakarta",
+      "south jakarta",
+      "jakarta selatan",
+      "west jakarta",
+      "jakarta barat",
+      "central jakarta",
+      "jakarta pusat",
+      "north jakarta",
+      "east jakarta",
+      "tangerang",
+      "tangerang selatan",
+      "bsd",
+      "bekasi",
+      "depok",
+      "bogor",
+      "bandung",
+      "surabaya",
+      "malang",
+      "yogyakarta",
+      "semarang",
+      "bali",
+      "denpasar",
+      "singapore",
+      "remote",
+      "hybrid",
+      "anywhere",
+      "apac",
+      "asia pacific",
+      "southeast asia"
     ]
   },
-
   "google_jobs": {
     "queries": [],
     "serpapi_api_key": "",
     "oxylabs_username": "",
     "oxylabs_password": ""
   },
-
-  "jobspy": { "proxies": [], "user_agent": "" },
-
-  "hiring_cafe": { "max_pages": 3 },
-
+  "jobspy": {
+    "proxies": [],
+    "user_agent": ""
+  },
+  "hiring_cafe": {
+    "max_pages": 3
+  },
   "employers": {
     "priority": [
-      "GoTo", "Gojek", "Tokopedia", "Traveloka", "Grab", "Shopee", "Sea Limited", "Bukalapak",
-      "Blibli", "tiket.com", "Xendit", "DANA", "OVO", "Ajaib", "Bibit", "Stockbit", "Pluang",
-      "Akulaku", "Kredivo", "Amartha", "Bank Jago", "Jenius", "Bank Central Asia", "BCA",
-      "Telkomsel", "Halodoc", "Ruangguru", "eFishery", "Mekari", "Agoda", "Lazada", "ByteDance",
-      "TikTok", "Bluebird"
+      "Monzo",
+      "Revolut",
+      "Wise",
+      "Starling Bank",
+      "Deliveroo",
+      "Ocado",
+      "Checkout.com",
+      "GoCardless",
+      "Bloomberg",
+      "Spotify",
+      "Meta",
+      "Google",
+      "Amazon",
+      "Booking.com",
+      "Trainline",
+      "Sainsbury",
+      "Tesco",
+      "BBC",
+      "Financial Times",
+      "Gousto",
+      "Zopa",
+      "Marshmallow",
+      "Cleo",
+      "Octopus Energy",
+      "Kraken",
+      "GoTo",
+      "Gojek",
+      "Tokopedia",
+      "Traveloka",
+      "Grab",
+      "Shopee",
+      "Sea Limited",
+      "Bukalapak",
+      "Blibli",
+      "tiket.com",
+      "Xendit",
+      "DANA",
+      "OVO",
+      "Ajaib",
+      "Bibit",
+      "Stockbit",
+      "Pluang",
+      "Akulaku",
+      "Kredivo",
+      "Amartha",
+      "Bank Jago",
+      "Jenius",
+      "Bank Central Asia",
+      "BCA",
+      "Telkomsel",
+      "Halodoc",
+      "Ruangguru",
+      "eFishery",
+      "Mekari",
+      "Agoda",
+      "Lazada",
+      "ByteDance",
+      "TikTok",
+      "Bluebird"
     ],
     "exclude": []
   },
-
   "priority_topics": {
     "terms": [
-      ["Airflow", "\\bairflow\\b"],
-      ["dbt", "\\bdbt\\b"],
-      ["BigQuery / GCP", "bigquery|\\bgcp\\b|google cloud"],
-      ["Kubernetes / Docker", "kubernetes|\\bk8s\\b|docker"],
-      ["DuckDB / ClickHouse", "duckdb|clickhouse"],
-      ["Redshift / AWS", "redshift|\\baws\\b"]
+      [
+        "Visa sponsorship",
+        "visa sponsor|sponsorship|skilled worker visa|sponsor (?:a |your )?visa"
+      ],
+      [
+        "Airflow",
+        "\\bairflow\\b"
+      ],
+      [
+        "dbt",
+        "\\bdbt\\b"
+      ],
+      [
+        "BigQuery / GCP",
+        "bigquery|\\bgcp\\b|google cloud"
+      ],
+      [
+        "Kubernetes / Docker",
+        "kubernetes|\\bk8s\\b|docker"
+      ],
+      [
+        "DuckDB / ClickHouse",
+        "duckdb|clickhouse"
+      ],
+      [
+        "Redshift / AWS",
+        "redshift|\\baws\\b"
+      ]
     ]
   },
-
   "role_categories": {
     "terms": [
-      ["Analytics Engineer", "analytics engineer|bi engineer|business intelligence engineer"],
-      ["Data Architect", "data architect"],
-      ["Data Platform / Infra", "data platform|data infrastructure|dataops|data ops|data reliability|mlops"],
-      ["Big Data / Spark", "big data|spark|hadoop|lakehouse|data lake"],
-      ["ETL / Warehouse", "etl|elt|data warehouse|dwh|data integration"],
-      ["Data Engineer", "data engineer"],
-      ["Other data", "data"]
+      [
+        "Analytics Engineer",
+        "analytics engineer|bi engineer|business intelligence engineer"
+      ],
+      [
+        "Data Architect",
+        "data architect"
+      ],
+      [
+        "Data Platform / Infra",
+        "data platform|data infrastructure|dataops|data ops|data reliability|mlops"
+      ],
+      [
+        "Big Data / Spark",
+        "big data|spark|hadoop|lakehouse|data lake"
+      ],
+      [
+        "ETL / Warehouse",
+        "etl|elt|data warehouse|dwh|data integration"
+      ],
+      [
+        "Data Engineer",
+        "data engineer"
+      ],
+      [
+        "Other data",
+        "data"
+      ]
     ]
   },
-
   "notify": {
     "min_fit": 75,
-    "weekly_digest": { "enabled": false, "days": 7 }
+    "weekly_digest": {
+      "enabled": false,
+      "days": 7
+    }
   }
 }
