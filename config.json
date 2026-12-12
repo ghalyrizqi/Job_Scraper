@@ -2,7 +2,7 @@
   "_README": "Ghaly's config: Data Engineer roles in London (planned move), Indonesia, Singapore and remote. Generated from resume_ghaly.pdf; see config.example.json for field docs.",
   "profile": {
     "title": "Data Engineering Job Tracker",
-    "subtitle": "London · Jakarta · Indonesia · Singapore · Remote",
+    "subtitle": "London · UK remote · Jakarta · Indonesia · Singapore · Remote",
     "emoji": "🛠️"
   },
   "keywords": {
@@ -133,6 +133,12 @@
         "geoId": "90009496"
       },
       {
+        "name": "UK remote",
+        "location": "United Kingdom",
+        "geoId": "101165590",
+        "remote": true
+      },
+      {
         "name": "Jakarta",
         "location": "Jakarta, Indonesia",
         "geoId": ""
@@ -157,6 +163,10 @@
     "indeed": [
       {
         "location": "London",
+        "country": "UK"
+      },
+      {
+        "location": "Remote",
         "country": "UK"
       },
       {
@@ -210,8 +220,10 @@
     }
   },
   "location_filter": {
-    "_comment": "Naming a country here stops the scraper's non-US country filter from dropping it. UK terms are written as 'london, <country>' so only London passes, not the whole UK.",
+    "_comment": "Naming a country here stops the scraper's non-US country filter from dropping it. The whole UK is allowed because the UK searches themselves are limited to London or remote-only, and remote UK jobs on LinkedIn are labelled just 'United Kingdom'.",
     "terms": [
+      "united kingdom",
+      "england",
       "london",
       "greater london",
       "city of london",
