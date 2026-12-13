@@ -1,21 +1,24 @@
-# 🔥 LinkedIn — Environmental / Toxicology Roles
-*Last updated: 2026-12-12 11:39 UTC*
+# 🔥 LinkedIn — Data Engineering Roles
+*Last updated: 2026-12-13 09:49 UTC*
 
 **4 new role(s)** since last run · 4 total in last 1h
 
-### [Lead Environmental Scientist](https://www.linkedin.com/jobs/view/4439413700/) — GHD
-- 📍 **Location:** Houston, TX
-- 🕒 **Posted:** 2026-12-12
+### [Data Engineer](https://www.linkedin.com/jobs/view/4460109098/) — Tillys
+- 📍 **Location:** Irvine, CA
+- 💰 **Salary:** $100k - $120k/yr
+- 🕒 **Posted:** 2026-12-13
 
-### [Environmental Scientist 2](https://www.linkedin.com/jobs/view/4439481530/) — HDR
-- 📍 **Location:** Corpus Christi, TX
-- 🕒 **Posted:** 2026-12-12
+### [Sr. Data Engineer- Spark/Scala](https://www.linkedin.com/jobs/view/4493254793/) — Apex Systems
+- 📍 **Location:** Richmond, VA
+- 💰 **Salary:** $75.00/hr - $80.00/hr
+- 🕒 **Posted:** 2026-12-13
 
-### [Senior Environmental Scientist – Field Operations](https://www.linkedin.com/jobs/view/4492811420/) — Onterris
-- 📍 **Location:** Loveland, CO
-- 💰 **Salary:** $110,000 to $130,000
-- 🕒 **Posted:** 2026-12-12
+### [Data Engineer II](https://www.linkedin.com/jobs/view/4493249866/) — Apex Systems
+- 📍 **Location:** Austin, TX
+- 💰 **Salary:** $85,000.00/yr - $95,000.00/yr
+- 🕒 **Posted:** 2026-12-13
 
-### [Water Resources - Project Manager](https://www.linkedin.com/jobs/view/4457990604/) — Ardurra
-- 📍 **Location:** Knoxville, TN
-- 🕒 **Posted:** 2026-12-12
+### [Senior Data Engineer & Scientist](https://www.linkedin.com/jobs/view/4485124422/) — Trane Technologies
+- 📍 **Location:** Davidson, NC
+- 💰 **Salary:** $90,900.00 - $189,800.00
+- 🕒 **Posted:** 2026-12-13
