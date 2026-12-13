@@ -1,7 +1,7 @@
 # 🔥 LinkedIn — Data Engineering Roles
 *Last updated: 2026-12-13 09:49 UTC*
 
-**4 new role(s)** since last run · 4 total in last 1h
+**15 new role(s)** since last run · 15 total in last 1h
 
 ### [Data Engineer](https://www.linkedin.com/jobs/view/4460109098/) — Tillys
 - 📍 **Location:** Irvine, CA
