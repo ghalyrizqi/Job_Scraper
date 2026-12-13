@@ -77,22 +77,10 @@
   "search_terms": {
     "linkedin": [
       "data engineer",
-      "senior data engineer",
-      "lead data engineer",
-      "big data engineer",
-      "data platform engineer",
       "analytics engineer",
-      "cloud data engineer",
-      "ETL engineer",
+      "data platform engineer",
       "data architect",
-      "data infrastructure engineer",
-      "dbt",
-      "Apache Airflow",
-      "BigQuery data engineer",
-      "GCP data engineer",
-      "AWS data engineer",
-      "Spark data engineer",
-      "data warehouse engineer",
+      "ETL developer",
       "DataOps engineer"
     ],
     "indeed": [
@@ -137,11 +125,6 @@
         "location": "United Kingdom",
         "geoId": "101165590",
         "remote": true
-      },
-      {
-        "name": "Jakarta",
-        "location": "Jakarta, Indonesia",
-        "geoId": ""
       },
       {
         "name": "Indonesia",
