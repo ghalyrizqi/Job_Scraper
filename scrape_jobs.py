@@ -382,6 +382,39 @@ _US_ABBR_RE = re.compile(r",\s*(?:" + "|".join(_US_STATE_CODES.split()) + r")\b"
 _US_COUNTRY_RE = re.compile(r"\b(?:united states|usa|u\.s\.a?\.?)(?:\W|$)|\bus\b")
 
 
+# location_filter.home_terms: roles there pass on location alone; anywhere else
+# (even in a targeted country) a role must be clearly remote. LinkedIn's
+# remote-only filter also returns hybrid and onsite roles in other cities.
+# Unset (the upstream default) = no extra check.
+HOME_TERMS = [str(t).lower() for t in _cfg("location_filter.home_terms", [])]
+_REMOTE_LOCATION_RE = re.compile(
+    r"\bremote\b|^\s*(?:united kingdom|uk|england|scotland|wales|great britain)\s*$")
+_REMOTE_TEXT_RE = re.compile(
+    r"\bremote\b|\bwork(?:ing)? from home\b|\bwork(?:ing)? remotely\b|\bhome[- ]based\b")
+_NOT_REMOTE_TEXT_RE = re.compile(
+    r"\bhybrid\b|\bon[- ]?site\b|\bin[- ]office\b|\boffice[- ]based\b|\bin the office\b"
+    r"|\b\d\s*(?:-|to)?\s*\d?\s*days?\s+(?:a|per|each)\s+week\b")
+
+
+def fits_home_or_remote(job: dict) -> bool:
+    """True when the role is in the home area, or clearly remote."""
+    if not HOME_TERMS:
+        return True
+    loc = (job.get("location") or "").lower()
+    if any(term in loc for term in HOME_TERMS):
+        return True
+    if job.get("remote_query") is False and job.get("ats") != "LinkedIn":
+        return True   # Indeed/Glassdoor home search: its radius already enforces the area
+                      # (LinkedIn's geo search also returns other cities, so it gets checked)
+    if _REMOTE_LOCATION_RE.search(loc):
+        return True   # "Remote, UK", or a country-level listing
+    description = job.get("description") or ""
+    if not description.strip():
+        return bool(job.get("remote_query"))   # sparse card: trust the remote-only search
+    text = f"{job.get('title') or ''} {description}".lower()
+    return bool(_REMOTE_TEXT_RE.search(text)) and not _NOT_REMOTE_TEXT_RE.search(text)
+
+
 def is_target_location(location: str) -> bool:
     if not location:
         return False
@@ -1230,7 +1263,7 @@ def _ensure_work_arrangement(job: dict) -> dict:
 
 
 def _ingest_jobspy_df(df, *, label: str, jobs_by_id: dict[str, dict],
-                      filter_titles: bool = True) -> int:
+                      filter_titles: bool = True, remote_query: bool | None = None) -> int:
     """Normalize a JobSpy dataframe into this repo's jobs_by_id dict. Returns raw row count."""
     if df is None or df.empty:
         return 0
@@ -1246,6 +1279,8 @@ def _ingest_jobspy_df(df, *, label: str, jobs_by_id: dict[str, dict],
             continue
         ident = _job_identity(url)
         if ident in jobs_by_id:
+            if remote_query is False:  # also found by a home-area search
+                jobs_by_id[ident]["remote_query"] = False
             continue
         loc = str(row.get("location", "") or "")
         if not loc:
@@ -1258,6 +1293,7 @@ def _ingest_jobspy_df(df, *, label: str, jobs_by_id: dict[str, dict],
             "company": str(row.get("company", "") or "Unknown"),
             "title": title,
             "location": loc,
+            "remote_query": remote_query,
             "url": url,
             "direct_url": str(row.get("job_url_direct", "") or ""),
             "company_url": str(row.get("company_url", "") or ""),
@@ -1338,7 +1374,8 @@ def _scrape_jobspy_board(*, label: str, site_name: str, geos: list, terms: list,
             continue
         ok_terms += 1
         count = _ingest_jobspy_df(df, label=label, jobs_by_id=jobs_by_id,
-                                  filter_titles=filter_titles)
+                                  filter_titles=filter_titles,
+                                  remote_query=bool(geo.get("remote")))
         raw_rows += count
         health["raw"] += count
         health["succeeded" if count else "failed"] += 1
@@ -3131,6 +3168,10 @@ def save_jobs_output(jobs: list, *, basename: str, title: str, subtitle: str,
     jobs = [j for j in jobs if not _is_excluded_company(j.get("company", ""))]
     if len(jobs) < before:
         print(f"  🚫 Dropped {before - len(jobs)} excluded role(s)")
+    before = len(jobs)
+    jobs = [j for j in jobs if fits_home_or_remote(j)]
+    if len(jobs) < before:
+        print(f"  🏠 Dropped {before - len(jobs)} role(s) outside the home area that aren't remote")
     for job in jobs:
         _ensure_work_arrangement(job)
 
