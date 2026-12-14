@@ -1891,9 +1891,9 @@
 
   // ---------- Map view (Leaflet) ----------
   // Client-side geocoding via a static city/region → [lat,lng] table covering
-  // California, Oregon, and Australia (no API key, no network). Jobs cluster by
-  // location; the view auto-fits to wherever they are. Remote/unknown roles get
-  // a single marker at the California center.
+  // California, Oregon, Australia, the UK, Singapore and Indonesia (no API key,
+  // no network). Jobs cluster by location; the view auto-fits to wherever they
+  // are. Remote/unknown roles share one marker at config.map.remote_at.
   const CITY_COORDS = {
     'sacramento': [38.5816, -121.4944], 'west sacramento': [38.5805, -121.5302],
     'davis': [38.5449, -121.7405], 'rancho cordova': [38.5891, -121.3027],
@@ -1997,6 +1997,61 @@
     'anchorage': [61.2181, -149.9003], 'honolulu': [21.3069, -157.8583],
   };
   const CA_CENTER = [37.4, -119.5];
+
+  // Countries outside the US: checked first, so "Richmond, ENG, UK" is not
+  // Richmond, California. Each: [location regex, place table, fallback point].
+  const UK_COORDS = {
+    'london': [51.5072, -0.1276], 'city of london': [51.5155, -0.0922], 'westminster': [51.4975, -0.1357],
+    'canary wharf': [51.5054, -0.0235], 'shoreditch': [51.5265, -0.078], 'whitechapel': [51.5196, -0.0612],
+    'stratford': [51.5413, -0.0032], 'camden': [51.539, -0.1426], 'islington': [51.5362, -0.1033],
+    'hammersmith': [51.4927, -0.224], 'wimbledon': [51.4214, -0.2064], 'croydon': [51.3762, -0.0982],
+    'hendon': [51.5869, -0.2295], 'romford': [51.5768, 0.1801], 'richmond': [51.4613, -0.3037],
+    'ealing': [51.513, -0.3089], 'harrow': [51.5806, -0.342], 'uxbridge': [51.5463, -0.4786],
+    'heathrow': [51.47, -0.4543], 'kingston upon thames': [51.4123, -0.3007], 'sutton': [51.3618, -0.1945],
+    'bromley': [51.4039, 0.0198], 'dartford': [51.4462, 0.2169], 'watford': [51.6565, -0.3903],
+    'woking': [51.319, -0.558], 'wokingham': [51.4112, -0.8339], 'weybridge': [51.3717, -0.4577],
+    'staines': [51.434, -0.511], 'leatherhead': [51.297, -0.33], 'epsom': [51.336, -0.267],
+    'guildford': [51.2362, -0.5704], 'crawley': [51.1091, -0.1872], 'reading': [51.4543, -0.9781],
+    'slough': [51.5105, -0.595], 'maidenhead': [51.5218, -0.7177], 'cookham': [51.5605, -0.7085],
+    'bracknell': [51.4136, -0.7505], 'farnborough': [51.2869, -0.7526], 'basingstoke': [51.2665, -1.0924],
+    'ashford': [51.1465, 0.875], 'sittingbourne': [51.3403, 0.7316], 'witham': [51.8007, 0.6407],
+    'chelmsford': [51.7356, 0.4685], 'luton': [51.8787, -0.42], 'kempston': [52.1159, -0.5003],
+    'st albans': [51.752, -0.336], 'hemel hempstead': [51.7526, -0.4692], 'stevenage': [51.9038, -0.1966],
+    'milton keynes': [52.0406, -0.7594], 'cambridge': [52.2053, 0.1218], 'oxford': [51.752, -1.2577],
+    'swindon': [51.5558, -1.7797], 'brighton': [50.8225, -0.1372], 'southampton': [50.9097, -1.4044],
+    'portsmouth': [50.8198, -1.088], 'bristol': [51.4545, -2.5879], 'bath': [51.3811, -2.359],
+    'exeter': [50.7184, -3.5339], 'cardiff': [51.4816, -3.1791], 'birmingham': [52.4862, -1.8904],
+    'coventry': [52.4068, -1.5197], 'warwick': [52.282, -1.5849], 'leicester': [52.6369, -1.1398],
+    'nottingham': [52.9548, -1.1581], 'norwich': [52.6309, 1.2974], 'ipswich': [52.0567, 1.1482],
+    'manchester': [53.4808, -2.2426], 'liverpool': [53.4084, -2.9916], 'leeds': [53.8008, -1.5491],
+    'sheffield': [53.3811, -1.4701], 'york': [53.96, -1.0873], 'newcastle': [54.9783, -1.6178],
+    'edinburgh': [55.9533, -3.1883], 'glasgow': [55.8642, -4.2518], 'belfast': [54.5973, -5.9301],
+  };
+  const ID_COORDS = {
+    'jakarta': [-6.2088, 106.8456], 'cempaka putih': [-6.1781, 106.869], 'jakarta selatan': [-6.2615, 106.8106],
+    'south jakarta': [-6.2615, 106.8106], 'tangerang': [-6.1783, 106.6319], 'tangerang selatan': [-6.3024, 106.6522],
+    'bsd': [-6.3024, 106.6522], 'bekasi': [-6.2383, 106.9756], 'depok': [-6.4025, 106.7942],
+    'bogor': [-6.5971, 106.806], 'bandung': [-6.9175, 107.6191], 'semarang': [-6.9667, 110.4167],
+    'yogyakarta': [-7.7956, 110.3695], 'surabaya': [-7.2575, 112.7521], 'malang': [-7.9666, 112.6326],
+    'denpasar': [-8.6705, 115.2126], 'bali': [-8.4095, 115.1889], 'medan': [3.5952, 98.6722],
+  };
+  const COUNTRY_GEO = [
+    [/\b(uk|united kingdom|england|eng|scotland|wales|northern ireland)\b/, UK_COORDS, [52.6, -1.5]],
+    [/\bsingapore\b/, {}, [1.3521, 103.8198]],
+    [/\bindonesia\b/, ID_COORDS, [-6.2088, 106.8456]],
+  ];
+  // Where the map opens and where the purple "Remote" bubble sits. Override in
+  // config.json → "map": {"home": [lat, lng], "zoom": 6, "remote_at": [lat, lng]}.
+  function mapCfg() {
+    const m = (CONFIG && CONFIG.map) || {};
+    const home = Array.isArray(m.home) ? m.home : CA_CENTER;
+    return { home, zoom: m.zoom || 6, remote: Array.isArray(m.remote_at) ? m.remote_at : home };
+  }
+  function longestMatch(s, table) {
+    let best = null, bestLen = 0;
+    for (const k in table) if (k.length > bestLen && new RegExp('\\b' + k + '\\b').test(s)) { best = table[k]; bestLen = k.length; }
+    return best;
+  }
   const US_CENTROID = [39.5, -98.0];
   // Full US state names (USAJOBS uses these) → fall back to the US centroid
   // when no city matched, so federal roles don't pile onto California.
@@ -2008,6 +2063,10 @@
   // (→ remote/statewide bucket).
   function geocodeJob(loc) {
     const s = (loc || '').toLowerCase();
+    if (/^\s*remote\b/.test(s)) return null;               // "Remote, UK" → remote bubble
+    for (const [re, table, fallback] of COUNTRY_GEO) {
+      if (re.test(s)) return longestMatch(s, table) || fallback;
+    }
     let best = null, bestLen = 0;
     for (const city in CITY_COORDS) {
       if (s.includes(city) && city.length > bestLen) { best = CITY_COORDS[city]; bestLen = city.length; }
@@ -2027,7 +2086,7 @@
       return;
     }
     if (!_map) {
-      _map = L.map('map', { scrollWheelZoom: true }).setView(CA_CENTER, 6);
+      _map = L.map('map', { scrollWheelZoom: true }).setView(mapCfg().home, mapCfg().zoom);
       L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
         maxZoom: 18, attribution: '© OpenStreetMap'
       }).addTo(_map);
@@ -2043,7 +2102,7 @@
       const c = geocodeJob(j.location);
       if (!c) { remoteCount++;
         const k = 'remote';
-        if (!buckets.has(k)) buckets.set(k, { lat: CA_CENTER[0], lng: CA_CENTER[1], remote: true, jobs: [] });
+        if (!buckets.has(k)) buckets.set(k, { lat: mapCfg().remote[0], lng: mapCfg().remote[1], remote: true, jobs: [] });
         buckets.get(k).jobs.push(j); return;
       }
       const k = c[0] + ',' + c[1];
@@ -2061,7 +2120,7 @@
         `<div style="margin:3px 0">${j._star ? '<span style="color:#d97706">★</span> ' : ''}`
         + `<a href="${escape(j.url)}" target="_blank" rel="noopener">${escape(j.title)}</a> <span style="color:#888">· score ${rankScore(j).value}</span>`
         + `<br><span style="color:#666">${escape(j.company)}${j._salDisp ? ' · ' + escape(j._salDisp) : ''}</span></div>`).join('');
-      const where = b.remote ? 'Remote / Statewide' : escape(top[0].location || 'California');
+      const where = b.remote ? 'Remote / unplaced' : escape(top[0].location || '');
       const m = L.circleMarker([b.lat, b.lng], {
         radius: r, color: b.remote ? '#a78bfa' : '#34d399',
         fillColor: b.remote ? '#a78bfa' : '#34d399', fillOpacity: 0.55, weight: 1.5,
@@ -2072,20 +2131,24 @@
         { maxWidth: 320 });
     });
 
-    // Auto-fit to wherever the jobs are (CA + Oregon + Australia). Only refit
+    // Auto-fit to wherever the jobs are. Only refit
     // when the extent actually changes, so dragging the salary slider etc.
     // doesn't keep snapping the view.
+    // config.map.fit = "home" keeps the view on map.home instead (zoom out for the rest).
     const pts = [...buckets.values()].map(b => [b.lat, b.lng]);
     const key = pts.map(p => p.join(',')).sort().join('|');
-    if (pts.length && key !== _lastFitKey) {
+    const fitHome = ((CONFIG && CONFIG.map) || {}).fit === 'home';
+    if (fitHome) {
+      if (_lastFitKey !== 'home') { _map.setView(mapCfg().home, mapCfg().zoom); _lastFitKey = 'home'; }
+    } else if (pts.length && key !== _lastFitKey) {
       _map.fitBounds(pts, { padding: [34, 34], maxZoom: 9 });
       _lastFitKey = key;
     } else if (!pts.length) {
-      _map.setView(CA_CENTER, 5); _lastFitKey = '';
+      _map.setView(mapCfg().home, mapCfg().zoom); _lastFitKey = '';
     }
 
     note.hidden = false;
-    note.textContent = `${jobs.length} role(s) mapped · green = located, purple = remote/statewide (${remoteCount}). `
+    note.textContent = `${jobs.length} role(s) mapped · green = located, purple = remote/unplaced (${remoteCount}). `
       + 'Hover a dot for the location, click for the roles (★ = priority topic).';
   }
 

@@ -374,10 +374,25 @@ _US_STATE_NAMES = [
 ]
 
 
+# location_filter.allow_us = false: a non-US search drops US roles instead of
+# accepting every US state (the upstream default, kept when the key is absent).
+ALLOW_US = bool(_cfg("location_filter.allow_us", True))
+_US_STATE_CODES = "AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY DC"
+_US_ABBR_RE = re.compile(r",\s*(?:" + "|".join(_US_STATE_CODES.split()) + r")\b")
+_US_COUNTRY_RE = re.compile(r"\b(?:united states|usa|u\.s\.a?\.?)(?:\W|$)|\bus\b")
+
+
 def is_target_location(location: str) -> bool:
     if not location:
         return False
     loc = location.lower()
+    if not ALLOW_US:
+        # Targeted countries first, so "Washington, Tyne and Wear, UK" stays British.
+        if _TARGETED_COUNTRY_RE and _TARGETED_COUNTRY_RE.search(loc):
+            return any(place in loc for place in TARGET_LOCATIONS)
+        if (any(state in loc for state in _US_STATE_NAMES)
+                or _US_ABBR_RE.search(location) or _US_COUNTRY_RE.search(loc)):
+            return False
     # If a US state full name matches, accept immediately — this handles
     # "New Mexico" (contains "mexico") and "Indiana" (contains "india")
     # which would otherwise be rejected by the country check below.
@@ -395,8 +410,7 @@ def is_target_location(location: str) -> bool:
     if _NON_US_COUNTRY_RE and _NON_US_COUNTRY_RE.search(loc):
         return False
     # State abbreviations require city/comma context, not substrings (CA != Canada).
-    codes = "AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY DC"
-    if re.search(r",\s*(?:" + "|".join(codes.split()) + r")\b", location):
+    if _US_ABBR_RE.search(location):
         return True
     return any(place in loc for place in TARGET_LOCATIONS)
 

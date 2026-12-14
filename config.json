@@ -213,6 +213,7 @@
       "london, united kingdom",
       "london, england",
       "london, uk",
+      "eng, uk",
       "indonesia",
       "jakarta",
       "south jakarta",
@@ -243,7 +244,8 @@
       "apac",
       "asia pacific",
       "southeast asia"
-    ]
+    ],
+    "allow_us": false
   },
   "google_jobs": {
     "queries": [],
@@ -392,5 +394,18 @@
       "enabled": false,
       "days": 7
     }
+  },
+  "map": {
+    "_comment": "Dashboard map: opens on home (London); purple Remote bubble sits at remote_at (North Sea, so it doesn't cover London). fit=home keeps the view on London instead of zooming out to every job.",
+    "home": [
+      51.5072,
+      -0.1276
+    ],
+    "zoom": 6,
+    "remote_at": [
+      52.3,
+      2.3
+    ],
+    "fit": "home"
   }
 }
