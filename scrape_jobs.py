@@ -1316,6 +1316,8 @@ def _scrape_jobspy_board(*, label: str, site_name: str, geos: list, terms: list,
             # JobSpy gotcha: hours_old / is_remote / job_type / easy_apply
             # are mutually exclusive — only one may be set, or the time filter
             # silently breaks. Keep hours_old; do not add the others.
+            # Optional per-geo search radius in miles (JobSpy defaults to 50).
+            extra = {"distance": int(geo["distance"])} if geo.get("distance") else {}
             df = jobspy_scrape(
                 site_name=[site_name],
                 search_term=term,
@@ -1327,6 +1329,7 @@ def _scrape_jobspy_board(*, label: str, site_name: str, geos: list, terms: list,
                 proxies=None if strict else _jobspy_proxies(),
                 user_agent=None if strict else _jobspy_user_agent(),
                 verbose=0,
+                **extra,
             )
         except Exception as e:
             errored_terms += 1
@@ -3597,6 +3600,12 @@ if __name__ == "__main__":
             print(f"  Recommended action: re-run those partitions with a shorter")
             print(f"  time window (e.g. 30 min).")
         print()
+        # Term files keep the location rules of the run that made them; apply
+        # today's config so a narrowed search doesn't merge stale regions.
+        before = len(all_jobs)
+        all_jobs = [j for j in all_jobs if is_target_location(j.get("location", ""))]
+        if len(all_jobs) != before:
+            print(f"  📍 Location filter: {before} → {len(all_jobs)} roles")
         save_linkedin_results(all_jobs)
         print(f"  ✅ Merge complete: {len(all_jobs)} jobs in linkedin_jobs.json + all_jobs.json")
         for tf in all_files:
