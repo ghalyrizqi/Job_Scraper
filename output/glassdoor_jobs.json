@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-14 18:17 UTC",
+  "scraped_at": "2026-12-14 19:17 UTC",
   "total": 2,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "Zable",
@@ -42,25 +42,5 @@
       "ats": "Glassdoor"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Wild Cosmetics",
-      "title": "Analytics Engineer",
-      "location": "London, England, UK",
-      "remote_query": false,
-      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010353909805",
-      "direct_url": "",
-      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE6370474.htm",
-      "date_posted": "2026-12-14",
-      "description": "",
-      "salary": "£36k–£90k/yr",
-      "salary_source": "estimated",
-      "salary_currency": "GBP",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Glassdoor"
-    }
-  ]
+  "new_jobs": []
 }
