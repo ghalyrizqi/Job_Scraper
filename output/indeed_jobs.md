@@ -1,10 +1,6 @@
 # 🟦 Indeed — Data Engineering Roles
-*Last updated: 2026-12-14 18:17 UTC*
+*Last updated: 2026-12-14 19:17 UTC*
 
-**1 new role(s)** since last run · 4 total in last 24h
+**0 new role(s)** since last run · 3 total in last 24h
 
-### [Senior Data Architect ( SC Eligible/ SC Cleared )](https://uk.indeed.com/viewjob?jk=232d87982f4cf4f0) — Scrumconnect Consulting
-- 📍 **Location:** London, ENG, UK
-- 💰 **Salary:** £90k/yr
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-14
+No new roles since the last run.
