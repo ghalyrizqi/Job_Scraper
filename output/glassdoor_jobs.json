@@ -1,26 +1,7 @@
 {
   "scraped_at": "2026-12-14 15:17 UTC",
-  "total": 1,
+  "total": 0,
   "new_count": 0,
-  "jobs": [
-    {
-      "company": "MAS Monetary Authority of Singapore",
-      "title": "Senior Data Engineer (Investment Management) (Contract)",
-      "location": "Singapore",
-      "url": "https://www.glassdoor.sg/job-listing/j?jl=1010353761075",
-      "direct_url": "",
-      "company_url": "https://www.glassdoor.sg/Overview/W-EI_IE138852.htm",
-      "date_posted": "2026-12-14",
-      "description": "",
-      "salary": "",
-      "salary_source": "",
-      "salary_currency": "",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Glassdoor"
-    }
-  ],
+  "jobs": [],
   "new_jobs": []
 }
