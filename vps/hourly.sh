@@ -74,8 +74,9 @@ fi
 backfill_running=false
 tmux has-session -t "$BACKFILL_SESSION" 2>/dev/null && backfill_running=true
 
-# A finished backfill: merge its per-term files into linkedin_jobs.json / all_jobs.json.
-if ! $backfill_running && compgen -G "$BACKFILL_DONE_DIR/linkedin_backfill_*.json" >/dev/null; then
+# Finished backfill terms (even while later terms still run): merge them into
+# all_jobs.json, which accumulates, so each term reaches the dashboard within the hour.
+if compgen -G "$BACKFILL_DONE_DIR/linkedin_backfill_*.json" >/dev/null; then
   log "merging LinkedIn backfill from $BACKFILL_DONE_DIR"
   mv "$BACKFILL_DONE_DIR"/linkedin_backfill_*.json output/
   if "$PY" scrape_jobs.py --linkedin-merge-backfill; then
