@@ -1,7 +1,7 @@
 """Serve the triage dashboard from this clone behind HTTP basic auth (stdlib only).
 
 The hourly runner keeps this clone current with `git pull`, so the page always
-shows the latest scrape. Any username is accepted; only the password counts.
+shows the latest scrape. Username comes from DASHBOARD_USER (if unset, any username works).
 
     DASHBOARD_PASSWORD=... python3 vps/serve.py --port 80
 
@@ -24,16 +24,18 @@ ROOT = Path(__file__).resolve().parent.parent
 
 class AuthHandler(SimpleHTTPRequestHandler):
     password: bytes = b""
+    username: bytes | None = None
 
     def _authorized(self) -> bool:
         header = self.headers.get("Authorization", "")
         if not header.startswith("Basic "):
             return False
         try:
-            _, _, pw = base64.b64decode(header[6:]).partition(b":")
+            user, _, pw = base64.b64decode(header[6:]).partition(b":")
         except ValueError:
             return False
-        return hmac.compare_digest(pw, self.password)
+        user_ok = self.username is None or hmac.compare_digest(user, self.username)
+        return hmac.compare_digest(pw, self.password) and user_ok
 
     def _deny(self) -> None:
         self.send_response(401)
@@ -77,6 +79,7 @@ def main() -> None:
     if not password:
         raise SystemExit("Set DASHBOARD_PASSWORD")
     AuthHandler.password = password.encode()
+    AuthHandler.username = os.environ.get("DASHBOARD_USER", "").encode() or None
     handler = partial(AuthHandler, directory=str(ROOT))
     server = ThreadingHTTPServer((args.bind, args.port), handler)
     print(f"Serving {ROOT} on http://{args.bind}:{args.port}/ (basic auth)", flush=True)
