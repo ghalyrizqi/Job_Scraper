@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-14 14:51 UTC",
+  "scraped_at": "2026-12-14 14:53 UTC",
   "total": 1,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "MAS Monetary Authority of Singapore",
@@ -22,24 +22,5 @@
       "ats": "Indeed"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "MAS Monetary Authority of Singapore",
-      "title": "Senior Data Engineer (Investment Management) (Contract)",
-      "location": "Singapore",
-      "url": "https://sg.indeed.com/viewjob?jk=b10de5288a593690",
-      "direct_url": "https://sggovterp.wd102.myworkdayjobs.com/en-US/PublicServiceCareers/job/MAS-MAS-Building/Senior-Data-Engineer--Investment-Management---Contract-_JR-10000058445",
-      "company_url": "https://sg.indeed.com/cmp/Mas-Monetary-Authority-of-Singapore",
-      "date_posted": "2026-12-14",
-      "description": "**[What the role is]**\n\nWe are looking for a senior, hands-on Data Engineer to build and implement a trusted investment data platform that supports portfolio managers in making investment decisions. You will personally develop, test, deploy and improve production-grade data pipelines, warehouse structures, reconciliation controls and data services, with a focus on accuracy, timeliness, reliability and maintainability.\n  \n  \nYou will join at the start of the build phase, as part of a four-person delivery team with the Data Product Manager, the Senior Investment Data Business Analyst and the Lead Data Architect. You will implement three unified data layers against confirmed user stories and approved designs: portfolio holdings; structured market and economic data; and unstructured research, news and sell-side content. Together, these layers will enable AI-assisted investment decision support.\n\n**[What you will be working on]**\n\nKey responsibilities include:\n\n  \n\n**Data ingestion, integration and transformation**\n\n* Build and maintain automated ETL/ELT pipelines to ingest investment data from SimCorp Dimension, market and reference data vendors, custodians and other approved internal and external sources, using batch, API or file-based interfaces as appropriate\n* Profile source datasets, implement source-to-target mappings, standardise identifiers and formats, and handle schema changes, missing data, late-arriving records and source corrections without compromising data integrity\n* Implement incremental processing, dependency management, scheduling, retries, controlled re-runs and historical backfills to support reliable data delivery and efficient onboarding of additional data sources\n  \n\n  \n\n**Data warehouse implementation and data modelling**\n\n* Build and deploy database schemas, tables, views and reusable transformation logic from the approved logical and physical models for holdings, transactions, security/reference data, valuations, pricing, benchmarks and other prioritised investment domains\n* Implement historical and as-of views, effective-dated reference data, portfolio hierarchies and entity mappings to support consistent analysis across portfolios and the investment and accounting books of record (IBOR/ABOR)\n* Build reusable, governed datasets and interfaces for investment analytics and the initial AI-assisted market surveillance and investment strategy use cases; tune queries, storage and processing for agreed performance, scalability and cost objectives\n  \n\n  \n\n**Unstructured data and AI-ready data services**\n\n* Build ingestion and processing pipelines for approved research, news, sell-side reports and internal knowledge assets, handling different document formats and preserving source, publication time, document structure and version information, and load them into the agreed data store\n* Implement metadata enrichment, classification and entity-linkage rules that connect research and market information with securities, portfolios and exposures, in accordance with the approved data design\n* Implement approved document extraction, indexing and data-side retrieval components, including vector or hybrid search where required; expose governed structured and unstructured data services for AI-assisted use cases, preserving source attribution, access rights and traceability\n  \n\n  \n\n**Data quality, reconciliation and governance**\n\n* Implement automated checks for completeness, accuracy, consistency, timeliness and duplicate records, and develop reconciliation routines across source systems, custodians and curated datasets using agreed matching rules and tolerances\n* Build exception handling and reporting to identify, investigate and resolve reconciliation breaks and stale or incomplete data with the Senior Investment Data Business Analyst and data owners; retain auditable records of corrections and reprocessing\n* Instrument pipelines to measure data freshness and coverage, contributing to the product target of portfolio holdings data, and report results against the agreed target\n* Apply the approved platform controls for access, encryption, credentials, audit logging and retention, and capture technical lineage and metadata, in line with approved governance, data classification, vendor entitlements, MAS technology standards and Whole of Government compliance requirements\n  \n\n  \n\n**Engineering quality, deployment and operational readiness**\n\n* Write maintainable, version-controlled code and automated unit, integration, data-quality and regression tests; participate in design and code reviews and implement automated build and deployment processes using approved CI/CD practices\n* Implement pipeline monitoring, alerting and run-level diagnostics; design for safe recovery and reprocessing, and investigate incidents and performance issues through root-cause analysis\n* Maintain implementation documentation, data mappings, pipeline dependencies, and operational runbooks; work with infrastructure and security teams to establish production readiness and operational support\n  \n\n  \n\n**Collaboration and incremental delivery**\n\n* Translate approved designs and user stories into implementable increments with the Lead Data Architect and Senior Investment Data Business Analyst; surface design gaps and delivery trade-offs early\n* Estimate engineering effort, demonstrate working capabilities and resolve defects with the Data Product Manager, data owners and consuming teams against agreed acceptance criteria\n\n**[What we are looking for]**\n\n**Must have**\n\n* At least 6 years of hands-on data engineering or data-intensive software engineering experience, or equivalent demonstrable depth\n* Strong SQL and Python skills for complex transformations, query optimisation, testable code and production debugging\n* Hands-on experience implementing relational and dimensional models, ETL/ELT, incremental loads, historical data and mappings across multiple structured or semi-structured sources\n* Hands-on experience inges",
-      "salary": "",
-      "salary_source": "",
-      "salary_currency": "",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Indeed"
-    }
-  ]
+  "new_jobs": []
 }
