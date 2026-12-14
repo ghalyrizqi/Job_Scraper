@@ -1303,6 +1303,7 @@ def _ingest_jobspy_df(df, *, label: str, jobs_by_id: dict[str, dict],
                 row.get("min_amount", ""),
                 row.get("max_amount", ""),
                 row.get("interval", ""),
+                currency=str(row.get("currency", "") or "USD"),
             ),
             "salary_source": str(row.get("salary_source", "") or ""),
             "salary_currency": str(row.get("currency", "") or ""),
@@ -2670,11 +2671,15 @@ def save_csucareers_results(jobs: list):
     )
 
 
-def format_salary(min_amount, max_amount, interval) -> str:
+_CURRENCY_SYMBOLS = {"USD": "$", "GBP": "£", "EUR": "€", "AUD": "A$", "CAD": "C$", "SGD": "S$"}
+
+
+def format_salary(min_amount, max_amount, interval, currency: str = "USD") -> str:
     """
-    Display string for jobspy's Indeed pay fields, e.g. "$150k–$190k/yr" or
-    "$62.50/hr". Returns "" when neither bound is present.
+    Display string for jobspy's Indeed pay fields, e.g. "$150k–$190k/yr",
+    "£62.50/hr". Returns "" when neither bound is present.
     """
+    sym = _CURRENCY_SYMBOLS.get(str(currency or "USD").upper(), "$")
     def _num(v):
         try:
             f = float(v)
@@ -2684,10 +2689,10 @@ def format_salary(min_amount, max_amount, interval) -> str:
 
     def _fmt(n):
         if n >= 10000:
-            return f"${round(n / 1000)}k"
+            return f"{sym}{round(n / 1000)}k"
         if n == int(n):
-            return f"${int(n)}"
-        return f"${n:.2f}"
+            return f"{sym}{int(n)}"
+        return f"{sym}{n:.2f}"
 
     lo, hi = _num(min_amount), _num(max_amount)
     if lo is None and hi is None:
@@ -2697,6 +2702,52 @@ def format_salary(min_amount, max_amount, interval) -> str:
     if lo is not None and hi is not None and lo != hi:
         return f"{_fmt(lo)}–{_fmt(hi)}{suffix}"
     return f"{_fmt(lo if lo is not None else hi)}{suffix}"
+
+
+# Pay stated in the job description (most LinkedIn cards carry no salary field).
+# Only £/€ amounts: "$" figures in prose are too often 401k/budgets, and
+# US roles are filtered out for this search anyway.
+_PAY_AMOUNT = r"([£€])\s?(\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?)\s?([kK])?"
+_PAY_RE = re.compile(_PAY_AMOUNT + r"(?:\s*(?:-|–|—|to)\s*(?:[£€])?\s?(\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?)\s?([kK])?)?")
+_PAY_PERIODS = [
+    (re.compile(r"^\W{0,3}(?:per|a|/|p\.?)\s*(?:hour|hr)\b|^\W{0,3}(?:ph|p/h)\b"), "hourly"),
+    (re.compile(r"^\W{0,3}(?:per|a|/|p\.?)\s*(?:day|d)\b|^\W{0,3}(?:pd|p/d|daily|day rate)\b"), "daily"),
+    (re.compile(r"^\W{0,3}(?:per|a|/)\s*(?:month|mo)\b"), "monthly"),
+    (re.compile(r"^\W{0,3}(?:per|a|/|p\.?)\s*(?:annum|year|yr|a)\b|^\W{0,3}(?:pa|p\.a\.|annually|yearly)\b"), "yearly"),
+]
+_PAY_CUE_RE = re.compile(r"salary|compensation|package|base pay|pay range|day rate|daily rate|rate:|per annum|\bup to\b|\bOTE\b", re.I)
+_PAY_BOUNDS = {"yearly": (18000, 600000), "daily": (150, 3000), "hourly": (15, 400), "monthly": (1500, 50000)}
+
+
+def salary_from_text(text: str) -> str:
+    """Best-guess pay string from free text, e.g. '£70k–£105k/yr' or '£550/day'. '' if none."""
+    if not text or not re.search(r"[£€]\s?\d", text):
+        return ""
+    best, best_rank = "", -1
+    for m in _PAY_RE.finditer(text):
+        sym = m.group(1)
+        nums = []
+        for num, k in ((m.group(2), m.group(3)), (m.group(4), m.group(5))):
+            if num:
+                n = float(num.replace(",", ""))
+                nums.append(n * 1000 if k else n)
+        after = text[m.end():m.end() + 14].lower()
+        period = next((p for rx, p in _PAY_PERIODS if rx.search(after)), None)
+        if period is None:  # no stated period: only a salary-sized figure counts
+            # (bare £300 / £1,500 are perks: home-office budgets, referral bonuses)
+            period = "yearly" if max(nums) >= 18000 else None
+        if period is None:
+            continue
+        lo_b, hi_b = _PAY_BOUNDS[period]
+        if not all(lo_b <= n <= hi_b for n in nums):
+            continue
+        context = text[max(0, m.start() - 80):m.end() + 20]
+        rank = (2 if _PAY_CUE_RE.search(context) else 0) + (1 if len(nums) == 2 else 0)
+        if rank > best_rank:
+            cur = "GBP" if sym == "£" else "EUR"
+            best = format_salary(min(nums), max(nums), period, currency=cur)
+            best_rank = rank
+    return best
 
 
 def _iso_to_ts(iso: str) -> float:
@@ -3174,6 +3225,10 @@ def save_jobs_output(jobs: list, *, basename: str, title: str, subtitle: str,
         print(f"  🏠 Dropped {before - len(jobs)} role(s) outside the home area that aren't remote")
     for job in jobs:
         _ensure_work_arrangement(job)
+        if not (job.get("salary") or "").strip():
+            found = salary_from_text(f"{job.get('title') or ''}\n{job.get('description') or ''}")
+            if found:
+                job["salary"], job["salary_source"] = found, "description"
 
     json_path = os.path.join(OUTPUT_DIR, f"{basename}.json")
     md_path = os.path.join(OUTPUT_DIR, f"{basename}.md")
