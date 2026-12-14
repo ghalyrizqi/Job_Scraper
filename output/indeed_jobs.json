@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-14 21:17 UTC",
-  "total": 6,
+  "scraped_at": "2026-12-14 22:17 UTC",
+  "total": 5,
   "new_count": 0,
   "jobs": [
     {
@@ -55,25 +55,6 @@
       "salary_source": "direct_data",
       "salary_currency": "GBP",
       "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Indeed"
-    },
-    {
-      "company": "Wild Cosmetics",
-      "title": "Analytics Engineer",
-      "location": "London, ENG, UK",
-      "remote_query": false,
-      "url": "https://uk.indeed.com/viewjob?jk=dc70ab4944b7d964",
-      "direct_url": "https://careers.wearewild.com/jobs/8881357-analytics-engineer",
-      "company_url": "https://uk.indeed.com/cmp/Wild-Cosmetics",
-      "date_posted": "2026-12-14",
-      "description": "#### **About us**\n\nHi there We're Wild. We set out to remove single-use plastic from the bathroom and ended up building one of the fastest-growing personal care brands in Europe. Our refillable, natural deodorant is now in millions of hands, our cases are collected like accessories, and our collaborations - from Disney to seasonal scent drops - keep the brand fresh, playful and impossible to ignore. Now part of the Unilever family, we have the backing to go global while keeping the pace, ambition and mischief of a start-up.\n\n#### **The Role**\n\n**What you will do**  \n*Make Wild’s data the foundation our AI runs on.* We’re automating our operational and finance work with agents and code. Agents are only as good as the data under them, and this role owns that layer.\n\n* Build and maintain our data ingestion and modelling in dbt, turning raw Shopify, ERP and other source data into clean, reliable tables that people and agents can both trust\n* Own the semantic layer in Snowflake, so the business gets accurate answers from Claude and ThoughtSpot without asking the data team\n* Encode business logic in code, so every key metric is defined once and means the same thing everywhere\n* Make data from across the business talk to each other, and make it legible to people outside the data team\n* Build Claude skills and automations that take manual work off people’s plates, and ship them to the people who actually use them\n* Spot clunky or broken processes and fix them at the source, not around the edges\n* Keep the codebase healthy, including bug fixing along the whole pipeline\n* Support reporting across DTC, Retail, Finance and Ops\n\n**Why this role is different**\n\n* You’ll work directly with the people who run the business, and see your work change how they spend their week\n* AI is how Wild operates, not a side project: your models and semantic layer are what our agents query\n* Real ownership early. You’ll shape how data and AI work together at Wild, not maintain someone else’s design\n\n#### **What we need from you**\n\nWe welcome applications from candidates who may not hit every single bullet point below. If you’re passionate about our mission and feel you have relevant skills and experience to add value to this role, please apply!\n\n* 3-5 years experience in an Analytics Engineer or similar role\n* Deep, hands-on experience with Snowflake and dbt, ideally with CI/CD for data, and good experience with GCP or other Cloud infrastructure\n* You use AI every day and have changed how your team works because of it. You have a clear point of view on where AI and automation are heading, and a record of bringing others with you (training, playbooks, talks or internal adoption)\n* A commercial mindset, with a clear understanding of margin and unit economics (LTV, CAC, payback) in a DTC and retail business\n* The ability to work at pace and juggle a lot at once\n\n#### **️What you’ll get from us:**\n\n* 25 days holidays + bank holidays + 9 extra remote working days\n* Hybrid working, 3 days a week in our shiny new London office\n* Enhanced maternity, paternity & parental leave\n* 4% Company Pension\n* Mental well-being support through Spill\n* Private healthcare through Vitality\n* Weekly early finishes and social events\n* Annual L&D budget\n* Free breakfast\n* Free & discounted Wild products\n* 2 x team volunteering days and 2 x personal volunteering days\n* Access to cycle to work & cycle saver scheme\n* Nursery benefit\n\n**Ready to become a Wild thing?!**\n\nAt Wild, our mission to eliminate single-use culture needs fresh thinking, varied perspectives and bold ideas. We are committed to a just, equitable, diverse and inclusive workplace where everyone feels valued, respected and empowered to bring their authentic selves to work.\n\nWe recognise that diversity goes beyond visible differences such as race, gender, age and ethnicity. It includes sexual orientation, neurodiversity, physical ability, socioeconomic background, religion, thought and experience. We encourage people from all backgrounds to apply.\n\nIf we can make any adjustments to help you perform your best in the process, please let us know! You can read our full JEDI Commitments on our careers page.",
-      "salary": "",
-      "salary_source": "",
-      "salary_currency": "",
-      "job_type": "",
       "is_remote": false,
       "work_arrangement": "On-site",
       "emails": "",
