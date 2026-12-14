@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Hourly scrape on a server, pushing results to GitHub.
 #
-# Replaces the GitHub Actions schedules for LinkedIn and Indeed: on this fork
+# Replaces the GitHub Actions schedules for LinkedIn, Indeed and Glassdoor: on this fork
 # GitHub fires them unreliably, and LinkedIn throttles GitHub's runners so much
 # that one LinkedIn run blocks the shared commit queue for hours.
 #
@@ -25,7 +25,8 @@ flock -n 9 || { echo "$(date -u +%FT%TZ) previous run still going, skipping"; ex
 
 [ -f "$HOME/.job-scraper.env" ] && { set -a; . "$HOME/.job-scraper.env"; set +a; }
 PY=${PY:-$HOME/.venvs/job-scraper/bin/python}
-SOURCES=${SOURCES:-"linkedin indeed"}
+SOURCES=${SOURCES:-"linkedin indeed glassdoor"}  # google_jobs needs SERPAPI_API_KEY; glassdoor works here but 403s on GitHub
+export PYTHONWARNINGS=${PYTHONWARNINGS:-ignore}  # pandas fillna warnings flood the log
 BACKFILL_SESSION=${BACKFILL_SESSION:-li-backfill}          # tmux session of a running LinkedIn backfill
 BACKFILL_DONE_DIR=${BACKFILL_DONE_DIR:-$HOME/li-backfill-done}  # finished per-term backfill files
 
