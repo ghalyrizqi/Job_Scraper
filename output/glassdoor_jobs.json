@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-15 20:17 UTC",
+  "scraped_at": "2026-12-15 21:17 UTC",
   "total": 9,
-  "new_count": 2,
+  "new_count": 0,
   "jobs": [
     {
       "company": "UnderwriteMe",
@@ -175,44 +175,5 @@
       "ats": "Glassdoor"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "UnderwriteMe",
-      "title": "Data Engineer",
-      "location": "London, England, UK",
-      "remote_query": false,
-      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010355015870",
-      "direct_url": "",
-      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE1996641.htm",
-      "date_posted": "2026-12-15",
-      "description": "",
-      "salary": "£74k–£90k/yr",
-      "salary_source": "estimated",
-      "salary_currency": "GBP",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Glassdoor"
-    },
-    {
-      "company": "UnderwriteMe",
-      "title": "Data Engineering Manager",
-      "location": "London, England, UK",
-      "remote_query": false,
-      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010355015871",
-      "direct_url": "",
-      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE1996641.htm",
-      "date_posted": "2026-12-15",
-      "description": "",
-      "salary": "£74k–£90k/yr",
-      "salary_source": "estimated",
-      "salary_currency": "GBP",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Glassdoor"
-    }
-  ]
+  "new_jobs": []
 }
