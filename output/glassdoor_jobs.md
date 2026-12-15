@@ -1,5 +1,5 @@
 # 🟩 Glassdoor — Data Engineering Roles
-*Last updated: 2026-12-15 10:07 UTC*
+*Last updated: 2026-12-15 11:07 UTC*
 
 **0 new role(s)** since last run · 2 total in last 24h
 
