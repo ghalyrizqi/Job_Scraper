@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-15 18:17 UTC",
+  "scraped_at": "2026-12-15 19:17 UTC",
   "total": 9,
-  "new_count": 4,
+  "new_count": 0,
   "jobs": [
     {
       "company": "NBCUniversal",
@@ -175,82 +175,5 @@
       "ats": "Glassdoor"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "NBCUniversal",
-      "title": "Data Engineer",
-      "location": "London, England, UK",
-      "remote_query": false,
-      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010354631296",
-      "direct_url": "",
-      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE32038.htm",
-      "date_posted": "2026-12-15",
-      "description": "",
-      "salary": "£62k–£75k/yr",
-      "salary_source": "estimated",
-      "salary_currency": "GBP",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Glassdoor"
-    },
-    {
-      "company": "Cognizant",
-      "title": "Microsoft Fabric Data Engineer",
-      "location": "London, England, UK",
-      "remote_query": false,
-      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010354796954",
-      "direct_url": "",
-      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE8014.htm",
-      "date_posted": "2026-12-15",
-      "description": "",
-      "salary": "£40k–£68k/yr",
-      "salary_source": "estimated",
-      "salary_currency": "GBP",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Glassdoor"
-    },
-    {
-      "company": "Medicines and Healthcare Products Regulatory Agency",
-      "title": "Senior Data Engineer (Real World Data)",
-      "location": "London, England, UK",
-      "remote_query": false,
-      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010354944953",
-      "direct_url": "",
-      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE400904.htm",
-      "date_posted": "2026-12-15",
-      "description": "",
-      "salary": "£63k–£71k/yr",
-      "salary_source": "direct_data",
-      "salary_currency": "GBP",
-      "job_type": "fulltime, temporary",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Glassdoor"
-    },
-    {
-      "company": "S&P Global",
-      "title": "Senior Technical Product Manager, Data Engineering Solutions",
-      "location": "London, England, UK",
-      "remote_query": false,
-      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010354323634",
-      "direct_url": "",
-      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE1259396.htm",
-      "date_posted": "2026-12-15",
-      "description": "",
-      "salary": "£65k–£92k/yr",
-      "salary_source": "direct_data",
-      "salary_currency": "GBP",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Glassdoor"
-    }
-  ]
+  "new_jobs": []
 }
