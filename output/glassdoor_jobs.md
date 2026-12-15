@@ -1,39 +1,32 @@
 # 🟩 Glassdoor — Data Engineering Roles
-*Last updated: 2026-12-15 17:17 UTC*
+*Last updated: 2026-12-15 18:17 UTC*
 
-**5 new role(s)** since last run · 5 total in last 24h
+**4 new role(s)** since last run · 9 total in last 24h
 
-### [Senior Data Engineer, AI & Data Platform](https://www.glassdoor.co.uk/job-listing/j?jl=1010354730591) — Greystar
+### [Data Engineer](https://www.glassdoor.co.uk/job-listing/j?jl=1010354631296) — NBCUniversal
 - 📍 **Location:** London, England, UK
-- 💰 **Salary:** £47k–£90k/yr
+- 💰 **Salary:** £62k–£75k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-15
 
-### [Senior BI Engineer](https://www.glassdoor.co.uk/job-listing/j?jl=1010354826596) — EXL Service
+### [Microsoft Fabric Data Engineer](https://www.glassdoor.co.uk/job-listing/j?jl=1010354796954) — Cognizant
 - 📍 **Location:** London, England, UK
-- 💰 **Salary:** £48k–£71k/yr
+- 💰 **Salary:** £40k–£68k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-15
 
-### [Lead Data Engineer](https://www.glassdoor.co.uk/job-listing/j?jl=1010354047262) — Lloyds Banking Group
+### [Senior Data Engineer (Real World Data)](https://www.glassdoor.co.uk/job-listing/j?jl=1010354944953) — Medicines and Healthcare Products Regulatory Agency
 - 📍 **Location:** London, England, UK
-- 💰 **Salary:** £86k–£95k/yr
+- 💰 **Salary:** £63k–£71k/yr
 - **Work mode:** On-site
-- **Job type:** fulltime
+- **Job type:** fulltime, temporary
 - 🕒 **Posted:** 2026-12-15
 
-### [Senior Analytics Engineer](https://www.glassdoor.co.uk/job-listing/j?jl=1010354047244) — Lloyds Banking Group
+### [Senior Technical Product Manager, Data Engineering Solutions](https://www.glassdoor.co.uk/job-listing/j?jl=1010354323634) — S&P Global
 - 📍 **Location:** London, England, UK
-- 💰 **Salary:** £86k–£95k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-15
-
-### [Senior Data Engineer](https://www.glassdoor.co.uk/job-listing/j?jl=1010354634057) — Fastmarkets
-- 📍 **Location:** London, England, UK
-- 💰 **Salary:** £58k–£71k/yr
+- 💰 **Salary:** £65k–£92k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-15
