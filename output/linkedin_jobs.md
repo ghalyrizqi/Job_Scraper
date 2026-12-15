@@ -1,249 +1,375 @@
 # 🔥 LinkedIn — Data Engineering Roles
-*Last updated: 2026-12-15 22:17 UTC*
+*Last updated: 2026-12-15 23:17 UTC*
 
-**56 new role(s)** since last run · 396 total in last 3h
+**85 new role(s)** since last run · 379 total in last 3h
 
-### [Senior Analytics Engineer](https://www.linkedin.com/jobs/view/4500747549/) — Sony Interactive Entertainment
+### [Senior Data Engineer (Real World Data)](https://www.linkedin.com/jobs/view/4501808348/) — Medicines and Healthcare products Regulatory Agency
 - 📍 **Location:** London, England, United Kingdom
+- 💰 **Salary:** £20k/yr
 - 🕒 **Posted:** 2026-12-15
 
-### [Data Engineer](https://www.linkedin.com/jobs/view/4502694993/) — UnderwriteMe
-- 📍 **Location:** London, England, United Kingdom
-- 🕒 **Posted:** 2026-12-15
-
-### [Analytics Engineer - Strong SQL/Excel/PowerBI Essential](https://www.linkedin.com/jobs/view/4501464998/) — Datatech Analytics
+### [Senior Engineer – Data Platform Team | C#/.NET, Kafka, Event-Driven / Streaming | Up to £130,000 + Bonus + Benefits | Hybrid | FX Trading Firm | London](https://www.linkedin.com/jobs/view/4500752183/) — VirtueTech Recruitment Group
 - 📍 **Location:** London Area, United Kingdom
-- 💰 **Salary:** £45k/yr
+- 💰 **Salary:** £130k/yr
 - 🕒 **Posted:** 2026-12-15
 
-### [Data Engineer](https://www.linkedin.com/jobs/view/4501807939/) — Pacific Life Re
-- 📍 **Location:** London, England, United Kingdom
-- 🕒 **Posted:** 2026-12-15
-
-### [Microsoft Fabric Data Engineer](https://www.linkedin.com/jobs/view/4501803406/) — Cognizant
-- 📍 **Location:** London, England, United Kingdom
-- 🕒 **Posted:** 2026-12-15
-
-### [Analytics Engineer](https://www.linkedin.com/jobs/view/4405357338/) — Fitch Ratings
-- 📍 **Location:** London, England, United Kingdom
-- 🕒 **Posted:** 2026-12-15
-
-### [Data Architect](https://www.linkedin.com/jobs/view/4502694797/) — Collage Recruitment
+### [Lead Data Engineer - Professional Services - TWE48320](https://www.linkedin.com/jobs/view/4501373563/) — twentyAI
 - 📍 **Location:** London Area, United Kingdom
 - 🕒 **Posted:** 2026-12-15
 
-### [Data Engineer/ Data Scientist](https://www.linkedin.com/jobs/view/4488945470/) — SGI
+### [Senior DataOps Engineer — Data Platform Reliability](https://www.linkedin.com/jobs/view/4483538746/) — Valarian
 - 📍 **Location:** London Area, United Kingdom
 - 🕒 **Posted:** 2026-12-15
 
-### [Microsoft Fabric Data Architect](https://www.linkedin.com/jobs/view/4500743223/) — Sellick Partnership
-- 📍 **Location:** London Area, United Kingdom
-- 🕒 **Posted:** 2026-12-15
-
-### [BI Engineer](https://www.linkedin.com/jobs/view/4501944235/) — Lloyds Banking Group
+### [Data Platform Engineer - Azure / Databricks - Insurance](https://www.linkedin.com/jobs/view/4501471202/) — Robert Walters
 - 📍 **Location:** London, England, United Kingdom
-- 💰 **Salary:** £87k/yr
+- 🕒 **Posted:** 2026-12-15
+
+### [Senior DataOps Engineer, Data Platform Reliability (up to £130k)](https://www.linkedin.com/jobs/view/4502607932/) — Dex
+- 📍 **Location:** London, England, United Kingdom
+- 💰 **Salary:** £130k/yr
+- 🕒 **Posted:** 2026-12-15
+
+### [Lead Data Architect - Data & AI](https://www.linkedin.com/jobs/view/4500704285/) — Anson McCade
+- 📍 **Location:** London Area, United Kingdom
+- 💰 **Salary:** £150k/yr
+- 🕒 **Posted:** 2026-12-15
+
+### [Senior Data Architect - Wealth & Asset Management](https://www.linkedin.com/jobs/view/4500711175/) — Women in Data®
+- 📍 **Location:** London Area, United Kingdom
+- 🕒 **Posted:** 2026-12-15
+
+### [Lead Data Engineer](https://www.linkedin.com/jobs/view/4501964857/) — Harnham
+- 📍 **Location:** London Area, United Kingdom
+- 💰 **Salary:** £130k/yr
 - 🕒 **Posted:** 2026-12-14
 
-### [Senior Data Architect](https://www.linkedin.com/jobs/view/4499947993/) — Euro Car Parks
+### [Data Engineer](https://www.linkedin.com/jobs/view/4499986183/) — Anson McCade
 - 📍 **Location:** London Area, United Kingdom
-- 💰 **Salary:** £75k–£90k/yr
+- 💰 **Salary:** £120k/yr
 - 🕒 **Posted:** 2026-12-14
 
-### [Azure Data Architect](https://www.linkedin.com/jobs/view/4501946061/) — TESTQ Technologies
-- 📍 **Location:** London Area, United Kingdom
-- 🕒 **Posted:** 2026-12-14
-
-### [Data Engineering Lead](https://www.linkedin.com/jobs/view/4501237801/) — emagine
+### [Lead Data Platform Engineer - AWS, Spark](https://www.linkedin.com/jobs/view/4493678112/) — Experian
 - 📍 **Location:** London, England, United Kingdom
-- 💰 **Salary:** £600–£650/day
 - 🕒 **Posted:** 2026-12-14
 
-### [Data Architect](https://www.linkedin.com/jobs/view/4500117125/) — Archer
+### [Data Architect](https://www.linkedin.com/jobs/view/4501981186/) — WSS Associates
+- 📍 **Location:** London Area, United Kingdom
+- 🕒 **Posted:** 2026-12-14
+
+### [Data Architect - Data & AI](https://www.linkedin.com/jobs/view/4499980902/) — Anson McCade
+- 📍 **Location:** London Area, United Kingdom
+- 💰 **Salary:** £130k–£140k/yr
+- 🕒 **Posted:** 2026-12-14
+
+### [Data Engineer | Python | PySpark | ETL/ELT | Energy & Commodities Trading | Data & AI Platform | Upto £600/day Outside IR35 | 12 Month Rolling Contract](https://www.linkedin.com/jobs/view/4499967831/) — VirtueTech Recruitment Group
+- 📍 **Location:** London Area, United Kingdom
+- 💰 **Salary:** £600/day
+- 🕒 **Posted:** 2026-12-14
+
+### [Data Architect](https://www.linkedin.com/jobs/view/4448778650/) — Methods
+- 📍 **Location:** London, England, United Kingdom
+- 🕒 **Posted:** 2026-12-13
+
+### [Databricks Data Engineer](https://www.linkedin.com/jobs/view/4457296793/) — NTT DATA, Inc.
+- 📍 **Location:** London, England, United Kingdom
+- 🕒 **Posted:** 2026-12-12
+
+### [Member of Technical Staff (Search Core, Indexing & Data Pipeline Stream)](https://www.linkedin.com/jobs/view/4468004589/) — Perplexity
+- 📍 **Location:** London, England, United Kingdom
+- 🕒 **Posted:** 2026-12-12
+
+### [Senior Quantexa Data Engineer](https://www.linkedin.com/jobs/view/4501354173/) — Noir
+- 📍 **Location:** London Area, United Kingdom
+- 💰 **Salary:** £60k–£80k/yr
+- 🕒 **Posted:** 2026-12-11
+
+### [Senior Data Engineer – Databricks / Energy & Commodities Trading](https://www.linkedin.com/jobs/view/4501399464/) — Strike IT Recruitment Services
+- 📍 **Location:** London Area, United Kingdom
+- 🕒 **Posted:** 2026-12-11
+
+### [Principal Data Engineer (Databricks, SAP & Qlik Replicate)](https://www.linkedin.com/jobs/view/4500167625/) — EPAM Systems
 - 📍 **Location:** London, England, United Kingdom
 - 🕒 **Posted:** 2026-12-11
 
-### [Data Engineer](https://www.linkedin.com/jobs/view/4501334553/) — Accelero
+### [Staff Software Engineer, Data Infrastructure](https://www.linkedin.com/jobs/view/4475791580/) — Lovable
 - 📍 **Location:** London Area, United Kingdom
-- 💰 **Salary:** £50k/yr
 - 🕒 **Posted:** 2026-12-11
 
-### [Analytics Engineer III - FMX](https://www.linkedin.com/jobs/view/4498793031/) — Fanatics
-- 📍 **Location:** London, England, United Kingdom
-- 🕒 **Posted:** 2026-12-10
+### [Data Architect](https://www.linkedin.com/jobs/view/4492916458/) — Sure Exec Search
+- 📍 **Location:** London Area, United Kingdom
+- 💰 **Salary:** £90k–£100k/yr
+- 🕒 **Posted:** 2026-12-11
 
-### [Analytics Engineer](https://www.linkedin.com/jobs/view/4497631177/) — Dataiku
-- 📍 **Location:** London, England, United Kingdom
-- 🕒 **Posted:** 2026-12-10
-
-### [Analytics Engineer - Tag Manager](https://www.linkedin.com/jobs/view/4498793176/) — Royal Mail
-- 📍 **Location:** London, England, United Kingdom
-- 🕒 **Posted:** 2026-12-10
-
-### [Forward Deployed Data Engineer Expert](https://www.linkedin.com/jobs/view/4498736092/) — SAP
-- 📍 **Location:** London, England, United Kingdom
-- 🕒 **Posted:** 2026-12-10
-
-### [Data Engineer](https://www.linkedin.com/jobs/view/4498709589/) — Stott and May
+### [Lead Data Engineer](https://www.linkedin.com/jobs/view/4498770114/) — Linklaters
 - 📍 **Location:** London Area, United Kingdom
 - 🕒 **Posted:** 2026-12-10
 
-### [Technical Lead – Azure Databricks Data Platform](https://www.linkedin.com/jobs/view/4439406143/) — Deloitte
+### [DataOps Engineering Lead](https://www.linkedin.com/jobs/view/4498774029/) — Heathrow
 - 📍 **Location:** London, England, United Kingdom
-- 💰 **Salary:** £140k/yr
 - 🕒 **Posted:** 2026-12-10
 
-### [Business Intelligence Engineer, RSI](https://www.linkedin.com/jobs/view/4494401347/) — Amazon
-- 📍 **Location:** London, England, United Kingdom
-- 🕒 **Posted:** 2026-12-09
-
-### [Data Warehouse & BI Architect](https://www.linkedin.com/jobs/view/4497983283/) — Understanding Recruitment NFP
+### [Senior Data Engineer](https://www.linkedin.com/jobs/view/4499712699/) — Retelligence
 - 📍 **Location:** London Area, United Kingdom
-- 💰 **Salary:** £70k–£80k/yr
-- 🕒 **Posted:** 2026-12-09
+- 💰 **Salary:** £500–£600/day
+- 🕒 **Posted:** 2026-12-10
 
-### [Data Engineer](https://www.linkedin.com/jobs/view/4500235911/) — Adecco
+### [Senior Data Engineer](https://www.linkedin.com/jobs/view/4499366174/) — Trust In SODA
 - 📍 **Location:** Greater London, England, United Kingdom
-- 💰 **Salary:** £50/hr
 - 🕒 **Posted:** 2026-12-09
 
-### [Analytics Engineer](https://www.linkedin.com/jobs/view/4489785387/) — Global
+### [Senior Data Engineer](https://www.linkedin.com/jobs/view/4500488598/) — NatWest Group
 - 📍 **Location:** London, England, United Kingdom
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-09
 
-### [Data Architect & Delivery Manager](https://www.linkedin.com/jobs/view/4499848686/) — International SOS
+### [Senior Data Engineer - Platform](https://www.linkedin.com/jobs/view/4497993216/) — Data Idols
+- 📍 **Location:** London, England, United Kingdom
+- 💰 **Salary:** £80k–£95k/yr
+- 🕒 **Posted:** 2026-12-09
+
+### [Senior MLOps Engineer](https://www.linkedin.com/jobs/view/4480651729/) — Elsevier
 - 📍 **Location:** London Area, United Kingdom
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-09
 
-### [DBT Data Engineer (Snowflake)](https://www.linkedin.com/jobs/view/4497453442/) — Robert Half
+### [Data Engineer - AI](https://www.linkedin.com/jobs/view/4499368601/) — Huxley
+- 📍 **Location:** London, England, United Kingdom
+- 🕒 **Posted:** 2026-12-09
+
+### [Data Engineer](https://www.linkedin.com/jobs/view/4497957448/) — Bearcroft
 - 📍 **Location:** London Area, United Kingdom
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-09
 
-### [Data Engineer](https://www.linkedin.com/jobs/view/4497456741/) — Kennedy Pearce Consulting
+### [Data Architect](https://www.linkedin.com/jobs/view/4491164465/) — Quantum
 - 📍 **Location:** London Area, United Kingdom
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-09
 
-### [Senior Data Engineer](https://www.linkedin.com/jobs/view/4499893450/) — Synchro
-- 📍 **Location:** London Area, United Kingdom
-- 💰 **Salary:** £375–£425/day
-- 🕒 **Posted:** 2026-12-08
-
-### [Senior Analytics Engineer](https://www.linkedin.com/jobs/view/4498084972/) — Pioneer Search
+### [Data Engineer-Immediate Start](https://www.linkedin.com/jobs/view/4500270111/) — Principle
 - 📍 **Location:** City Of London, England, United Kingdom
-- 💰 **Salary:** £80k–£90k/yr
-- 🕒 **Posted:** 2026-12-07
+- 💰 **Salary:** £104k/yr
+- 🕒 **Posted:** 2026-12-09
 
-### [Principal Data Engineer](https://www.linkedin.com/jobs/view/4498629399/) — Harnham
+### [Principal Data Engineer - Python / Spark](https://www.linkedin.com/jobs/view/4484687229/) — Oliver Bernard
+- 📍 **Location:** London Area, United Kingdom
+- 💰 **Salary:** £800/day
+- 🕒 **Posted:** 2026-12-09
+
+### [Lead Data Engineer](https://www.linkedin.com/jobs/view/4498310868/) — Oliver Bernard
+- 📍 **Location:** London Area, United Kingdom
+- 💰 **Salary:** £750–£800/day
+- 🕒 **Posted:** 2026-12-09
+
+### [Senior ETL Developer – DataStage](https://www.linkedin.com/jobs/view/4497947787/) — Pontoon Solutions
+- 📍 **Location:** London Area, United Kingdom
+- 🕒 **Posted:** 2026-12-09
+
+### [Senior Data Engineer](https://www.linkedin.com/jobs/view/4500022306/) — Harvey Nash
+- 📍 **Location:** London Area, United Kingdom
+- 💰 **Salary:** £100k/yr
+- 🕒 **Posted:** 2026-12-08
+
+### [Senior Staff Data Engineer](https://www.linkedin.com/jobs/view/4490123683/) — Boehringer Ingelheim
 - 📍 **Location:** London, England, United Kingdom
-- 💰 **Salary:** £90k–£110k/yr
+- 🕒 **Posted:** 2026-12-08
+
+### [Principal Data Engineer](https://www.linkedin.com/jobs/view/4496706312/) — Link Xperts
+- 📍 **Location:** London Area, United Kingdom
+- 💰 **Salary:** £90k–£115k/yr
+- 🕒 **Posted:** 2026-12-08
+
+### [Data Platform Engineer](https://www.linkedin.com/jobs/view/4497438263/) — Tenth Revolution Group
+- 📍 **Location:** London Area, United Kingdom
+- 💰 **Salary:** £90k/yr
+- 🕒 **Posted:** 2026-12-08
+
+### [Data Architect - FTC](https://www.linkedin.com/jobs/view/4499877084/) — SmartestEnergy
+- 📍 **Location:** London, England, United Kingdom
+- 🕒 **Posted:** 2026-12-08
+
+### [Platform Engineer - Data Infrastructure & Edge Compute](https://www.linkedin.com/jobs/view/4499256816/) — Ferry
+- 📍 **Location:** London, England, United Kingdom
 - 🕒 **Posted:** 2026-12-07
 
-### [Contract - Senior Databricks Analytics Engineer](https://www.linkedin.com/jobs/view/4499255180/) — Morson Edge (Technology)
+### [Contract - Senior Data Engineer - Databricks](https://www.linkedin.com/jobs/view/4499250278/) — Morson Edge (Technology)
 - 📍 **Location:** London Area, United Kingdom
 - 🕒 **Posted:** 2026-12-07
 
-### [Marketing Analytics Engineer](https://www.linkedin.com/jobs/view/4499248801/) — E-Resourcing Ltd - Specialist I.T. Recruitment
-- 📍 **Location:** London Area, United Kingdom
-- 💰 **Salary:** £400–£450/day
+### [Data Engineer](https://www.linkedin.com/jobs/view/4486774658/) — Talent
+- 📍 **Location:** London, England, United Kingdom
+- 💰 **Salary:** £500–£600/day
 - 🕒 **Posted:** 2026-12-07
 
-### [Analytics Engineer](https://www.linkedin.com/jobs/view/4481629074/) — Lovable
-- 📍 **Location:** London Area, United Kingdom
-- 💰 **Salary:** $141,500.00/yr - $192,000.00/yr
-- 🕒 **Posted:** 2026-12-05
+### [Data Engineer](https://www.linkedin.com/jobs/view/4486769881/) — Talent
+- 📍 **Location:** London, England, United Kingdom
+- 💰 **Salary:** £400–£420/day
+- 🕒 **Posted:** 2026-12-07
 
-### [Data Architect (Snowflake)](https://www.linkedin.com/jobs/view/4490364456/) — AND Digital
+### [Senior Software Engineer (Data Platform, C++)](https://www.linkedin.com/jobs/view/4437665521/) — Nebius
+- 📍 **Location:** London Area, United Kingdom
+- 🕒 **Posted:** 2026-12-06
+
+### [Senior Data Platform Engineer](https://www.linkedin.com/jobs/view/4481373769/) — Humanoid
 - 📍 **Location:** London, England, United Kingdom
 - 🕒 **Posted:** 2026-12-04
 
-### [Data Architect](https://www.linkedin.com/jobs/view/4494494983/) — Tiro Partners Limited
+### [Senior Databricks Data Engineer](https://www.linkedin.com/jobs/view/4495453945/) — HCLTech
+- 📍 **Location:** London Area, United Kingdom
+- 🕒 **Posted:** 2026-12-03
+
+### [Sr Tech DevOps Engineer Data Platform (Matillion)](https://www.linkedin.com/jobs/view/4498184423/) — Philip Morris International
+- 📍 **Location:** London, England, United Kingdom
+- 🕒 **Posted:** 2026-12-03
+
+### [Research Engineer, Data Infrastructure](https://www.linkedin.com/jobs/view/4498260304/) — Mistral
+- 📍 **Location:** London, England, United Kingdom
+- 🕒 **Posted:** 2026-12-03
+
+### [Staff Data Engineer](https://www.linkedin.com/jobs/view/4498211092/) — Harnham
 - 📍 **Location:** London Area, United Kingdom
 - 💰 **Salary:** £100k/yr
-- 🕒 **Posted:** 2026-12-04
+- 🕒 **Posted:** 2026-12-03
 
-### [Graduate Data Engineer](https://www.linkedin.com/jobs/view/4495186768/) — Reply
-- 📍 **Location:** London Area, United Kingdom
-- 🕒 **Posted:** 2026-12-02
-
-### [Data Architect](https://www.linkedin.com/jobs/view/4495197131/) — Reply
-- 📍 **Location:** London Area, United Kingdom
-- 🕒 **Posted:** 2026-12-02
-
-### [Senior Analytics Engineer - Outside IR35](https://www.linkedin.com/jobs/view/4495188963/) — Oliver Bernard
-- 📍 **Location:** London Area, United Kingdom
-- 🕒 **Posted:** 2026-12-02
-
-### [Data Engineer](https://www.linkedin.com/jobs/view/4495156913/) — Cedar
+### [Senior Azure Data Engineer – Energy & Utilities](https://www.linkedin.com/jobs/view/4495412422/) — IBM
 - 📍 **Location:** London, England, United Kingdom
 - 🕒 **Posted:** 2026-12-02
 
-### [Data Architect](https://www.linkedin.com/jobs/view/4496313983/) — Formula.
+### [Senior Data Engineer](https://www.linkedin.com/jobs/view/4497621855/) — Mirai Talent
+- 📍 **Location:** London, England, United Kingdom
+- 💰 **Salary:** £90k–£100k/yr
+- 🕒 **Posted:** 2026-12-02
+
+### [Data Engineer](https://www.linkedin.com/jobs/view/4497625058/) — Searchability NS&D
 - 📍 **Location:** London Area, United Kingdom
-- 💰 **Salary:** £100k/yr
+- 💰 **Salary:** £85k/yr
+- 🕒 **Posted:** 2026-12-02
+
+### [Senior Data Architect](https://www.linkedin.com/jobs/view/4489463955/) — Automat-it
+- 📍 **Location:** London, England, United Kingdom
+- 🕒 **Posted:** 2026-12-02
+
+### [Principal Data Scientist (ML & Data Platform)](https://www.linkedin.com/jobs/view/4497860017/) — Fleek
+- 📍 **Location:** London, England, United Kingdom
+- 💰 **Salary:** £120k–£150k/yr
+- 🕒 **Posted:** 2026-12-02
+
+### [Principal Data Engineer, Data Warehouse](https://www.linkedin.com/jobs/view/4496740958/) — Engelhart
+- 📍 **Location:** London, England, United Kingdom
+- 🕒 **Posted:** 2026-12-01
+
+### [Data Engineer](https://www.linkedin.com/jobs/view/4484648705/) — Anson McCade
+- 📍 **Location:** London Area, United Kingdom
+- 🕒 **Posted:** 2026-12-01
+
+### [Senior Data Architect](https://www.linkedin.com/jobs/view/4488862125/) — UBDS Digital
+- 📍 **Location:** London, England, United Kingdom
+- 🕒 **Posted:** 2026-12-01
+
+### [Team Lead AI Data Engineer - Azure OpenAI, Azure AI Foundry, Databricks - 6 t0 24 month Contract](https://www.linkedin.com/jobs/view/4496720839/) — Templeton & Partners - Innovative & Inclusive Hiring Solutions
+- 📍 **Location:** Greater London, England, United Kingdom
+- 🕒 **Posted:** 2026-12-01
+
+### [Data Architect](https://www.linkedin.com/jobs/view/4487946262/) — PA Consulting
+- 📍 **Location:** London, England, United Kingdom
+- 🕒 **Posted:** 2026-12-01
+
+### [Data Architect](https://www.linkedin.com/jobs/view/4487944306/) — PA Consulting
+- 📍 **Location:** London, England, United Kingdom
+- 🕒 **Posted:** 2026-12-01
+
+### [Staff Data Engineer](https://www.linkedin.com/jobs/view/4494209306/) — RLDatix UK & Ireland
+- 📍 **Location:** London, England, United Kingdom
 - 🕒 **Posted:** 2026-11-30
 
-### [Data Architect Principal](https://www.linkedin.com/jobs/view/4494238799/) — BT Group
+### [Member of Technical Staff - Engineering Lead, Data Platform](https://www.linkedin.com/jobs/view/4453578985/) — Reflection
+- 📍 **Location:** London, England, United Kingdom
+- 🕒 **Posted:** 2026-11-30
+
+### [Azure Data Platform Architect, Technology Consulting- London, Leeds, Manchester or Newcastle](https://www.linkedin.com/jobs/view/4487310857/) — Credera
+- 📍 **Location:** London, England, United Kingdom
+- 💰 **Salary:** £82k–£95k/yr
+- 🕒 **Posted:** 2026-11-28
+
+### [Lead Data Architect - News Engineering](https://www.linkedin.com/jobs/view/4434142347/) — LSEG
 - 📍 **Location:** London, England, United Kingdom
 - 🕒 **Posted:** 2026-11-28
 
-### [Equities Quant Developer - Data Engineering – Python – VP](https://www.linkedin.com/jobs/view/4495313737/) — Citi
-- 📍 **Location:** London, England, United Kingdom
+### [Contract Senior Data Engineer](https://www.linkedin.com/jobs/view/4495861048/) — Burns Sheehan
+- 📍 **Location:** London Area, United Kingdom
+- 💰 **Salary:** £700–£750/day
 - 🕒 **Posted:** 2026-11-27
 
-### [Data Engineer (Genetics)](https://www.linkedin.com/jobs/view/4495515180/) — Our Future Health UK
-- 📍 **Location:** London, England, United Kingdom
-- 💰 **Salary:** £62k/yr
-- 🕒 **Posted:** 2026-11-26
-
-### [Senior Director, Reporting & Analytics Engineering](https://www.linkedin.com/jobs/view/4469984621/) — Sony Interactive Entertainment
-- 📍 **Location:** London, England, United Kingdom
-- 🕒 **Posted:** 2026-11-26
-
-### [Data Platform Architect](https://www.linkedin.com/jobs/view/4494980498/) — Darktrace
-- 📍 **Location:** London, England, United Kingdom
-- 🕒 **Posted:** 2026-11-26
-
-### [Marketing Data Engineer](https://www.linkedin.com/jobs/view/4494922031/) — Arrows
+### [Senior Data Engineer](https://www.linkedin.com/jobs/view/4493800891/) — i3
 - 📍 **Location:** London Area, United Kingdom
-- 💰 **Salary:** £500/day
-- 🕒 **Posted:** 2026-11-25
+- 🕒 **Posted:** 2026-11-26
 
-### [Senior Data Analytics Engineer](https://www.linkedin.com/jobs/view/4493094870/) — Explore Group
+### [Senior Data Engineer | AWS | Azure | SAP (Contract)](https://www.linkedin.com/jobs/view/4460634417/) — Deloitte
+- 📍 **Location:** City Of London, England, United Kingdom
+- 🕒 **Posted:** 2026-11-26
+
+### [Senior MLOps Engineer - AI Infrastructure](https://www.linkedin.com/jobs/view/4495292204/) — Harnham
+- 📍 **Location:** London Area, United Kingdom
+- 💰 **Salary:** £85k/yr
+- 🕒 **Posted:** 2026-11-26
+
+### [Senior Data Engineer](https://www.linkedin.com/jobs/view/4494651739/) — QualityAI
 - 📍 **Location:** London Area, United Kingdom
 - 🕒 **Posted:** 2026-11-25
 
-### [Principal Data Engineer](https://www.linkedin.com/jobs/view/4494119356/) — Burns Sheehan
+### [Senior Data Engineer](https://www.linkedin.com/jobs/view/4493422900/) — Oliver Bernard
 - 📍 **Location:** London Area, United Kingdom
-- 💰 **Salary:** £850/day
+- 🕒 **Posted:** 2026-11-25
+
+### [Data Architect](https://www.linkedin.com/jobs/view/4494929706/) — La Fosse
+- 📍 **Location:** London Area, United Kingdom
+- 💰 **Salary:** £80k–£90k/yr
+- 🕒 **Posted:** 2026-11-25
+
+### [Data Architect](https://www.linkedin.com/jobs/view/4493036376/) — develop
+- 📍 **Location:** London Area, United Kingdom
+- 💰 **Salary:** £110k/yr
 - 🕒 **Posted:** 2026-11-24
 
-### [Senior Data Engineer](https://www.linkedin.com/jobs/view/4494113613/) — Burns Sheehan
+### [Data Architect](https://www.linkedin.com/jobs/view/4493038438/) — develop
 - 📍 **Location:** London Area, United Kingdom
-- 💰 **Salary:** £750/day
 - 🕒 **Posted:** 2026-11-24
 
-### [Data Engineer](https://www.linkedin.com/jobs/view/4493771280/) — DGH Recruitment
+### [Data Engineer](https://www.linkedin.com/jobs/view/4483548195/) — RJC Group
 - 📍 **Location:** London Area, United Kingdom
 - 🕒 **Posted:** 2026-11-23
 
-### [Data Engineer – GCP/ BigQuery](https://www.linkedin.com/jobs/view/4493638879/) — SystemsAccountants
-- 📍 **Location:** London Area, United Kingdom
-- 💰 **Salary:** £80k–£85k/yr
-- 🕒 **Posted:** 2026-11-23
-
-### [Analytics Engineer](https://www.linkedin.com/jobs/view/4492903513/) — Registry Trust Ltd
-- 📍 **Location:** London Area, United Kingdom
+### [Lead Data Platform Engineer](https://www.linkedin.com/jobs/view/4488846716/) — CF
+- 📍 **Location:** London, England, United Kingdom
 - 🕒 **Posted:** 2026-11-20
 
-### [Senior Data Engineer - Outside IR35](https://www.linkedin.com/jobs/view/4491947047/) — Oliver Bernard
+### [Senior Azure Data Engineer (Databricks)](https://www.linkedin.com/jobs/view/4492424232/) — Capco
 - 📍 **Location:** London Area, United Kingdom
-- 🕒 **Posted:** 2026-11-20
+- 🕒 **Posted:** 2026-11-19
 
-### [Lead Data Architect – Data & Analytics Platforms](https://www.linkedin.com/jobs/view/4490864224/) — Capita
+### [Principal Data Engineer - AWS](https://www.linkedin.com/jobs/view/4492423123/) — Capco
+- 📍 **Location:** London Area, United Kingdom
+- 🕒 **Posted:** 2026-11-19
+
+### [Principal Azure Data Engineer (Databricks)](https://www.linkedin.com/jobs/view/4492408945/) — Capco
+- 📍 **Location:** London Area, United Kingdom
+- 🕒 **Posted:** 2026-11-19
+
+### [Senior Data Engineer (DataOps)](https://www.linkedin.com/jobs/view/4491853998/) — SF Partners
 - 📍 **Location:** London Area, United Kingdom
 - 🕒 **Posted:** 2026-11-18
 
-### [Contract Senior Analytics Engineer](https://www.linkedin.com/jobs/view/4491737474/) — Burns Sheehan
+### [Senior Data Engineer](https://www.linkedin.com/jobs/view/4489722900/) — Made Tech
 - 📍 **Location:** London Area, United Kingdom
-- 💰 **Salary:** £500–£550/day
-- 🕒 **Posted:** 2026-11-17
+- 💰 **Salary:** £60k–£75k/yr
+- 🕒 **Posted:** 2026-11-16
+
+### [Data Architect](https://www.linkedin.com/jobs/view/4491299565/) — Vallum Associates
+- 📍 **Location:** London Area, United Kingdom
+- 🕒 **Posted:** 2026-11-16
+
+### [Data Engineer](https://www.linkedin.com/jobs/view/4489722890/) — Made Tech
+- 📍 **Location:** London Area, United Kingdom
+- 🕒 **Posted:** 2026-11-16
+
+### [Senior MLOps Engineer](https://www.linkedin.com/jobs/view/4491501412/) — Searchability NS&D
+- 📍 **Location:** Brentford, England, United Kingdom
+- 💰 **Salary:** £95k/yr
+- 🕒 **Posted:** 2026-11-16
