@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-15 01:17 UTC",
-  "total": 5,
-  "new_count": 0,
+  "scraped_at": "2026-12-15 02:17 UTC",
+  "total": 6,
+  "new_count": 1,
   "jobs": [
     {
       "company": "Lloyds Banking Group",
@@ -80,6 +80,25 @@
       "ats": "Indeed"
     },
     {
+      "company": "Scrumconnect Consulting",
+      "title": "Senior Data Architect ( SC Eligible/ SC Cleared )",
+      "location": "London, ENG, UK",
+      "remote_query": false,
+      "url": "https://uk.indeed.com/viewjob?jk=232d87982f4cf4f0",
+      "direct_url": "https://scrumconnect.zohorecruit.eu/jobs/Careers/52781000022282625/Senior-Data-Architect-SC-Eligible-SC-Cleared-?source=CareerSite",
+      "company_url": "https://uk.indeed.com/cmp/Scrumconnect-Consulting",
+      "date_posted": "2026-12-14",
+      "description": "**Job Information**\n-------------------\n\n* Date Opened 14/12/2026\n* Job Type Permanent\n* Work Experience 5+ years\n* Industry Government & Public Sector\n* Salary 90K\n* City London\n* Province Greater London\n* Country United Kingdom\n* Postal Code EC1A\n\n**Job Description**\n-------------------\n\n### **About** **Scrumconnect Consulting**\n\nScrumconnect Consulting is a multi-award-winning UK public sector digital consultancy, positively influencing the lives of over forty million UK citizens. We bring deep expertise in agile delivery, digital transformation, and platform engineering across central government. With a team of over one hundred and twenty-five professionals — more than forty percent of whom are women — we are committed to building inclusive, diverse teams that reflect the communities we serve.\n\n**Role Overview:**\n\nWe are looking for a Data Architect to own the technical architecture for a defined area of the domain, shaping the target state and roadmap while supporting delivery teams through design assurance.\n\n**Key responsibilities**\n\n  \n\n* Own the target architecture and roadmap for the area.\n* Produce solution and integration designs and ADRs.\n* Guide delivery teams and assure designs before build.\n* Identify technical debt and plan improvements.\n* Work with enterprise architects to stay aligned with domain direction.\n\n**Essential skills and experience**\n\n  \n\n* Experience in data modelling and lineage.\n* Experience in legacy data migration, retention and disposal.\n* Strong knowledge of PostgreSQL.\n* Experience with event and data schemas.\n* Experience in MI and reporting.\n* Understanding of DPIA requirements.\n* Experience in a UK public sector or other regulated environment.\n* Ability to obtain SC clearance.\n\n**Desirable**\n\n  \n\n* DAMA or other data architecture certification.\n* Experience working with a public sector client.\n\n**Why join us**\n\nThis is an opportunity to shape technical solutions in a role with clear delivery impact. You will work on complex programmes, support modern data architecture, and contribute to meaningful work in a regulated environment.\n\n**Diversity and Inclusion**\n---------------------------\n\nAt Scrumconnect Consulting, we believe that diversity drives innovation and better outcomes. We are committed to fostering an inclusive environment where every individual is valued, respected, and supported.\n\nWe welcome applications from candidates of all backgrounds and actively encourage individuals from underrepresented groups, including women, people with disabilities, and diverse communities, as well as those seeking flexible working arrangements.\n\nAs a Disability Confident Level 1 employer, we are committed to providing reasonable adjustments throughout the recruitment process and during employment to ensure equal opportunities for all.\n\nBack to Job List\n\nI'm interested",
+      "salary": "£90k/yr",
+      "salary_source": "direct_data",
+      "salary_currency": "GBP",
+      "job_type": "",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Indeed"
+    },
+    {
       "company": "GE HealthCare",
       "title": "Data Engineer",
       "location": "Remote, UK",
@@ -99,5 +118,25 @@
       "ats": "Indeed"
     }
   ],
-  "new_jobs": []
+  "new_jobs": [
+    {
+      "company": "Scrumconnect Consulting",
+      "title": "Senior Data Architect ( SC Eligible/ SC Cleared )",
+      "location": "London, ENG, UK",
+      "remote_query": false,
+      "url": "https://uk.indeed.com/viewjob?jk=232d87982f4cf4f0",
+      "direct_url": "https://scrumconnect.zohorecruit.eu/jobs/Careers/52781000022282625/Senior-Data-Architect-SC-Eligible-SC-Cleared-?source=CareerSite",
+      "company_url": "https://uk.indeed.com/cmp/Scrumconnect-Consulting",
+      "date_posted": "2026-12-14",
+      "description": "**Job Information**\n-------------------\n\n* Date Opened 14/12/2026\n* Job Type Permanent\n* Work Experience 5+ years\n* Industry Government & Public Sector\n* Salary 90K\n* City London\n* Province Greater London\n* Country United Kingdom\n* Postal Code EC1A\n\n**Job Description**\n-------------------\n\n### **About** **Scrumconnect Consulting**\n\nScrumconnect Consulting is a multi-award-winning UK public sector digital consultancy, positively influencing the lives of over forty million UK citizens. We bring deep expertise in agile delivery, digital transformation, and platform engineering across central government. With a team of over one hundred and twenty-five professionals — more than forty percent of whom are women — we are committed to building inclusive, diverse teams that reflect the communities we serve.\n\n**Role Overview:**\n\nWe are looking for a Data Architect to own the technical architecture for a defined area of the domain, shaping the target state and roadmap while supporting delivery teams through design assurance.\n\n**Key responsibilities**\n\n  \n\n* Own the target architecture and roadmap for the area.\n* Produce solution and integration designs and ADRs.\n* Guide delivery teams and assure designs before build.\n* Identify technical debt and plan improvements.\n* Work with enterprise architects to stay aligned with domain direction.\n\n**Essential skills and experience**\n\n  \n\n* Experience in data modelling and lineage.\n* Experience in legacy data migration, retention and disposal.\n* Strong knowledge of PostgreSQL.\n* Experience with event and data schemas.\n* Experience in MI and reporting.\n* Understanding of DPIA requirements.\n* Experience in a UK public sector or other regulated environment.\n* Ability to obtain SC clearance.\n\n**Desirable**\n\n  \n\n* DAMA or other data architecture certification.\n* Experience working with a public sector client.\n\n**Why join us**\n\nThis is an opportunity to shape technical solutions in a role with clear delivery impact. You will work on complex programmes, support modern data architecture, and contribute to meaningful work in a regulated environment.\n\n**Diversity and Inclusion**\n---------------------------\n\nAt Scrumconnect Consulting, we believe that diversity drives innovation and better outcomes. We are committed to fostering an inclusive environment where every individual is valued, respected, and supported.\n\nWe welcome applications from candidates of all backgrounds and actively encourage individuals from underrepresented groups, including women, people with disabilities, and diverse communities, as well as those seeking flexible working arrangements.\n\nAs a Disability Confident Level 1 employer, we are committed to providing reasonable adjustments throughout the recruitment process and during employment to ensure equal opportunities for all.\n\nBack to Job List\n\nI'm interested",
+      "salary": "£90k/yr",
+      "salary_source": "direct_data",
+      "salary_currency": "GBP",
+      "job_type": "",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Indeed"
+    }
+  ]
 }
