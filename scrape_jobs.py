@@ -634,7 +634,9 @@ def scrape_curated_employers() -> list:
 
 LINKEDIN_SEARCH_TERMS = _cfg("search_terms.linkedin", [])
 
-LINKEDIN_LOOKBACK_SECONDS = 3600          # 1h — every-2h watcher only surfaces the freshest hour
+# Hourly window. config linkedin.lookback_hours > 1 gives overlap so a skipped or
+# slow run doesn't leave a gap; the URL dedupe absorbs the repeats.
+LINKEDIN_LOOKBACK_SECONDS = int(float(_cfg("linkedin.lookback_hours", 1)) * 3600)
 LINKEDIN_PRIORITY_LOOKBACK_SECONDS = 86400 # 24h — priority digest is a daily 8pm PT run
 
 # Geographies to search. geoId is LinkedIn's authoritative region filter; an
@@ -745,7 +747,8 @@ def _linkedin_search(terms: list[str], lookback_seconds: int,
                      geos: list[dict] | None = None,
                      max_results: int = 500, *, strict: bool = False,
                      health: dict | None = None,
-                     filter_titles: bool = True) -> tuple[list[dict], int]:
+                     filter_titles: bool = True,
+                     empty_pause: float = 60.0) -> tuple[list[dict], int]:
     """
     Per-geo, per-term, paginated LinkedIn guest-endpoint search. Dedupes by job
     ID across every geography and sorts by recency. Used by both the general
@@ -807,7 +810,7 @@ def _linkedin_search(terms: list[str], lookback_seconds: int,
                     # up on this term.
                     consecutive_empty += 1
                     if consecutive_empty == 1:
-                        wait = 60 + random.uniform(0, 30)
+                        wait = empty_pause + random.uniform(0, empty_pause / 2)
                         print(f"  ⏸  Empty response at start={start} for \"{term}\" in {geo['name']}; "
                               f"pausing {wait:.0f}s before one retry…")
                         time.sleep(wait)
@@ -1119,8 +1122,10 @@ def _enrich_linkedin_postings(jobs: list) -> tuple[int, int]:
 
 def scrape_linkedin_recent() -> list:
     print(f"🔎 Scraping LinkedIn (last {LINKEDIN_LOOKBACK_SECONDS // 3600}h)...")
+    # A quiet hour legitimately returns an empty first page, so don't sit out the
+    # backfill's 60-90s pause on each term x geo (that alone blew the 50m budget).
     jobs, raw_cards = _linkedin_search(LINKEDIN_SEARCH_TERMS, LINKEDIN_LOOKBACK_SECONDS,
-                                        max_results=100)
+                                        max_results=100, empty_pause=8.0)
     # Block guard (mirrors Indeed's): zero raw cards across every term means
     # LinkedIn gave us nothing — rate-limited or blocked, not a quiet hour.
     # Reuse the previous results so we don't clobber the dedupe baseline.
@@ -3644,8 +3649,15 @@ if __name__ == "__main__":
             print("ERROR: --linkedin-backfill-term requires a search term argument")
             sys.exit(1)
         backfill_s = LINKEDIN_BACKFILL_DAYS * 24 * 3600
-        print(f"🔁 LinkedIn backfill for \"{term}\" (last {LINKEDIN_BACKFILL_DAYS} days)…")
-        jobs, raw_cards = _linkedin_search([term], backfill_s)
+        # Optional env knobs for a targeted backfill: LINKEDIN_BACKFILL_GEOS
+        # (comma-separated geo names from config) and LINKEDIN_BACKFILL_MAX_RESULTS
+        # (the guest endpoint stops near 1000 cards per query; default 500).
+        geo_names = [g.strip().lower() for g in os.environ.get("LINKEDIN_BACKFILL_GEOS", "").split(",") if g.strip()]
+        geos = [g for g in LINKEDIN_GEOS if g.get("name", "").lower() in geo_names] if geo_names else None
+        max_results = int(os.environ.get("LINKEDIN_BACKFILL_MAX_RESULTS", "500"))
+        print(f"🔁 LinkedIn backfill for \"{term}\" (last {LINKEDIN_BACKFILL_DAYS} days, "
+              f"{', '.join(g['name'] for g in (geos or LINKEDIN_GEOS))}, up to {max_results} cards)…")
+        jobs, raw_cards = _linkedin_search([term], backfill_s, geos=geos, max_results=max_results)
         before = len(jobs)
         jobs = [j for j in jobs if is_target_location(j.get("location", ""))]
         print(f"  📍 Location filter: {before} → {len(jobs)} roles")

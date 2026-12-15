@@ -27,6 +27,7 @@ flock -n 9 || { echo "$(date -u +%FT%TZ) previous run still going, skipping"; ex
 PY=${PY:-$HOME/.venvs/job-scraper/bin/python}
 SOURCES=${SOURCES:-"linkedin indeed glassdoor"}  # google_jobs needs SERPAPI_API_KEY; glassdoor works here but 403s on GitHub
 export PYTHONWARNINGS=${PYTHONWARNINGS:-ignore}  # pandas fillna warnings flood the log
+export PYTHONUNBUFFERED=1  # so a run killed by timeout still leaves its progress in the log
 BACKFILL_SESSION=${BACKFILL_SESSION:-li-backfill}          # tmux session of a running LinkedIn backfill
 BACKFILL_DONE_DIR=${BACKFILL_DONE_DIR:-$HOME/li-backfill-done}  # finished per-term backfill files
 

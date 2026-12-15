@@ -74,6 +74,9 @@
     "fuzzy_domain": [],
     "fuzzy_exclude": []
   },
+  "linkedin": {
+    "lookback_hours": 3
+  },
   "search_terms": {
     "linkedin": [
       "data engineer",
