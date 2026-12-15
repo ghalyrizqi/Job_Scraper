@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-15 13:07 UTC",
-  "total": 9,
-  "new_count": 0,
+  "scraped_at": "2026-12-15 13:43 UTC",
+  "total": 11,
+  "new_count": 2,
   "jobs": [
     {
       "company": "NBCUniversal",
@@ -39,6 +39,25 @@
       "is_remote": false,
       "work_arrangement": "On-site",
       "emails": "",
+      "ats": "Indeed"
+    },
+    {
+      "company": "Greystar",
+      "title": "Senior Data Engineer, AI & Data Platform",
+      "location": "London, ENG, UK",
+      "remote_query": false,
+      "url": "https://uk.indeed.com/viewjob?jk=4ffd4a3163a74112",
+      "direct_url": "https://jobs.greystar.com/job/-/-/35302/104600866736",
+      "company_url": "https://uk.indeed.com/cmp/Greystar-1",
+      "date_posted": "2026-12-15",
+      "description": "**ABOUT GREYSTAR**\n\nGreystar is a leading, fully integrated global real estate platform offering expertise in property management, investment management, development, and construction services in institutional-quality rental housing. Headquartered in Charleston, South Carolina, Greystar manages and operates over $350 billion of real estate in more than 260 markets globally with offices throughout North America, Europe, South America, and the Asia-Pacific region. Greystar is the largest operator of apartments in the United States, managing over one million units/beds globally. Across its platforms, Greystar has nearly $79 billion of assets under management, including over $34 billion of development assets and over $36.5 billion of regulatory assets under management. Greystar was founded by Bob Faith in 1993 to become a provider of world-class service in the rental residential real estate business. To learn more, visit www.greystar.com.\n\n**JOB DESCRIPTION SUMMARY**\n\nGreystar's D2AI team is responsible for the platforms, processes, and practices that power AI across the\n  \norganization. This role goes beyond traditional delivery: your decisions influence how data is transformed into intelligent, scalable solutions used by teams company-wide. We require AI fluency because this role sits at the intersection of data, technology, and business outcomes. That means understanding how AI systems are designed and operationalized, using AI-enabled tools in day-to-day work, and partnering effectively with engineering, analytics, and business teams to ensure AI solutions are reliable, responsible, and impactful.\n\n**JOB DESCRIPTION**\n\nOwn Initiatives End to End\n\n* Take assigned initiatives from raw ingestion through bronze, silver, and certified gold, staying with the work through deployment and handoff to operations.\n* Redeploy across projects as priorities shift, ramping quickly on unfamiliar source systems and business domains.\n* Default to doing it right; when speed is genuinely required, ship a usable solution with a documented path back to the governed, gold standard. Build and Scale AI-Ready Data Infrastructure\n* Design, build, and maintain scalable and self-healing data pipelines that ingest, transform, and serve data from dozens of source systems (PMS, CRM, financial systems, IoT, web/mobile analytics, and third-party providers).\n* Develop and operate our Data Marketplace (DMP) on Databricks, ensuring data is governed, validated, maintains high data quality, and available for AI/ML workloads.\n* Build data models with real rigor: correct grain, natural and foreign keys, and referential integrity, so downstream AI tools (like MCP) and Data Catalog applications can navigate relationships reliably.\n* Build models optimized for both analytical queries and AI consumption, including feature stores, embedding pipelines, and real-time serving layers.\n* Implement data quality frameworks including automated testing, lineage tracking, anomaly detection, and regression testing for critical data assets. Enable AI and MCP Integrations\n* Build and maintain MCP (Model Context Protocol) server integrations that expose Greystar's data to LLM-powered tools and AI agents across the organization.\n* Design APIs and data interfaces that let AI products (GPS, Greystar.com, internal tools) query and act on data in real time. Exposure to full-stack or application development, for example Azure Web Apps built to scale to thousands of users, is a strong plus.\n* Partner with Data Science and Product teams to operationalize ML models, building the infrastructure for training, evaluation, deployment, and monitoring.\n* Evaluate and integrate AI-powered data tooling (AI-assisted cataloging, automated schema detection, intelligent data quality monitoring).\n* Collaborate with other engineers on AI integration patterns, prompt engineering, and modern development practices. We are an AI-forward team and it's moving fast, so we test, iterate, share, and repeat. Drive Data Governance and Trust\n\nImplement and enforce data governance policies including access controls, PII handling, data classification, and compliance requirements across global operations. Build observability into data systems: monitoring, alerting, SLA tracking, and data freshness guarantees.\n\n* Contribute to Greystar's AI governance framework, ensuring data used by AI systems is accurate, compliant, and appropriately scoped.\n* Document data models, pipeline architectures, and integration patterns so the work is reusable and the next engineer, or a business-unit analytics team, can self-serve. We treat documentation as part of delivery, not an afterthought.\n\nWhat You Bring Data Engineering Excellence\n\n* 5+ years of professional data engineering experience building and operating production data platforms.\n* Deep expertise with Databricks, Spark, or similar distributed data processing frameworks.\n* Strong SQL skills and data modeling experience across analytical (star schema, data vault) and AI/ML workloads, with a firm grasp of keys, grain, referential integrity, data quality, and what it takes to certify a “gold” data asset.\n* Deep experience with AI coding tools like Cursor, Codex, Claude Code, etc.\n* Proficiency in Python; experience with orchestration tools (Airflow, Dagster, or Databricks Workflows).\n* Experience with cloud data platforms (ADLS, Synapse, Azure ML; AWS/GCP acceptable) and relational back ends such as Postgres. AI/ML Data Infrastructure\n* Experience building data infrastructure that supports ML workflows: feature stores, training pipelines, embedding generation, and model serving.\n* Familiarity with LLM integration patterns including RAG architectures, vector databases (Pinecone, Weaviate, or similar), and MCP or tool-use frameworks.\n* Understanding of how AI/ML models consume data and the engineering requirements for reliable, low-latency AI data serving.\n* Awareness of AI governance considerations: data provenance, bias detection, and responsible ",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "AskHR@greystar.com",
       "ats": "Indeed"
     },
     {
@@ -137,6 +156,25 @@
       "ats": "Indeed"
     },
     {
+      "company": "Scrumconnect Consulting",
+      "title": "Senior Data Architect ( SC Eligible/ SC Cleared )",
+      "location": "London, ENG, UK",
+      "remote_query": false,
+      "url": "https://uk.indeed.com/viewjob?jk=232d87982f4cf4f0",
+      "direct_url": "https://scrumconnect.zohorecruit.eu/jobs/Careers/52781000022282625/Senior-Data-Architect-SC-Eligible-SC-Cleared-?source=CareerSite",
+      "company_url": "https://uk.indeed.com/cmp/Scrumconnect-Consulting",
+      "date_posted": "2026-12-14",
+      "description": "**Job Information**\n-------------------\n\n* Date Opened 14/12/2026\n* Job Type Permanent\n* Work Experience 5+ years\n* Industry Government & Public Sector\n* Salary 90K\n* City London\n* Province Greater London\n* Country United Kingdom\n* Postal Code EC1A\n\n**Job Description**\n-------------------\n\n### **About** **Scrumconnect Consulting**\n\nScrumconnect Consulting is a multi-award-winning UK public sector digital consultancy, positively influencing the lives of over forty million UK citizens. We bring deep expertise in agile delivery, digital transformation, and platform engineering across central government. With a team of over one hundred and twenty-five professionals — more than forty percent of whom are women — we are committed to building inclusive, diverse teams that reflect the communities we serve.\n\n**Role Overview:**\n\nWe are looking for a Data Architect to own the technical architecture for a defined area of the domain, shaping the target state and roadmap while supporting delivery teams through design assurance.\n\n**Key responsibilities**\n\n  \n\n* Own the target architecture and roadmap for the area.\n* Produce solution and integration designs and ADRs.\n* Guide delivery teams and assure designs before build.\n* Identify technical debt and plan improvements.\n* Work with enterprise architects to stay aligned with domain direction.\n\n**Essential skills and experience**\n\n  \n\n* Experience in data modelling and lineage.\n* Experience in legacy data migration, retention and disposal.\n* Strong knowledge of PostgreSQL.\n* Experience with event and data schemas.\n* Experience in MI and reporting.\n* Understanding of DPIA requirements.\n* Experience in a UK public sector or other regulated environment.\n* Ability to obtain SC clearance.\n\n**Desirable**\n\n  \n\n* DAMA or other data architecture certification.\n* Experience working with a public sector client.\n\n**Why join us**\n\nThis is an opportunity to shape technical solutions in a role with clear delivery impact. You will work on complex programmes, support modern data architecture, and contribute to meaningful work in a regulated environment.\n\n**Diversity and Inclusion**\n---------------------------\n\nAt Scrumconnect Consulting, we believe that diversity drives innovation and better outcomes. We are committed to fostering an inclusive environment where every individual is valued, respected, and supported.\n\nWe welcome applications from candidates of all backgrounds and actively encourage individuals from underrepresented groups, including women, people with disabilities, and diverse communities, as well as those seeking flexible working arrangements.\n\nAs a Disability Confident Level 1 employer, we are committed to providing reasonable adjustments throughout the recruitment process and during employment to ensure equal opportunities for all.\n\nBack to Job List\n\nI'm interested",
+      "salary": "£90k/yr",
+      "salary_source": "direct_data",
+      "salary_currency": "GBP",
+      "job_type": "",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Indeed"
+    },
+    {
       "company": "Optima Health",
       "title": "Microsoft Fabric Analytics Engineer",
       "location": "Remote, UK",
@@ -175,5 +213,44 @@
       "ats": "Indeed"
     }
   ],
-  "new_jobs": []
+  "new_jobs": [
+    {
+      "company": "Greystar",
+      "title": "Senior Data Engineer, AI & Data Platform",
+      "location": "London, ENG, UK",
+      "remote_query": false,
+      "url": "https://uk.indeed.com/viewjob?jk=4ffd4a3163a74112",
+      "direct_url": "https://jobs.greystar.com/job/-/-/35302/104600866736",
+      "company_url": "https://uk.indeed.com/cmp/Greystar-1",
+      "date_posted": "2026-12-15",
+      "description": "**ABOUT GREYSTAR**\n\nGreystar is a leading, fully integrated global real estate platform offering expertise in property management, investment management, development, and construction services in institutional-quality rental housing. Headquartered in Charleston, South Carolina, Greystar manages and operates over $350 billion of real estate in more than 260 markets globally with offices throughout North America, Europe, South America, and the Asia-Pacific region. Greystar is the largest operator of apartments in the United States, managing over one million units/beds globally. Across its platforms, Greystar has nearly $79 billion of assets under management, including over $34 billion of development assets and over $36.5 billion of regulatory assets under management. Greystar was founded by Bob Faith in 1993 to become a provider of world-class service in the rental residential real estate business. To learn more, visit www.greystar.com.\n\n**JOB DESCRIPTION SUMMARY**\n\nGreystar's D2AI team is responsible for the platforms, processes, and practices that power AI across the\n  \norganization. This role goes beyond traditional delivery: your decisions influence how data is transformed into intelligent, scalable solutions used by teams company-wide. We require AI fluency because this role sits at the intersection of data, technology, and business outcomes. That means understanding how AI systems are designed and operationalized, using AI-enabled tools in day-to-day work, and partnering effectively with engineering, analytics, and business teams to ensure AI solutions are reliable, responsible, and impactful.\n\n**JOB DESCRIPTION**\n\nOwn Initiatives End to End\n\n* Take assigned initiatives from raw ingestion through bronze, silver, and certified gold, staying with the work through deployment and handoff to operations.\n* Redeploy across projects as priorities shift, ramping quickly on unfamiliar source systems and business domains.\n* Default to doing it right; when speed is genuinely required, ship a usable solution with a documented path back to the governed, gold standard. Build and Scale AI-Ready Data Infrastructure\n* Design, build, and maintain scalable and self-healing data pipelines that ingest, transform, and serve data from dozens of source systems (PMS, CRM, financial systems, IoT, web/mobile analytics, and third-party providers).\n* Develop and operate our Data Marketplace (DMP) on Databricks, ensuring data is governed, validated, maintains high data quality, and available for AI/ML workloads.\n* Build data models with real rigor: correct grain, natural and foreign keys, and referential integrity, so downstream AI tools (like MCP) and Data Catalog applications can navigate relationships reliably.\n* Build models optimized for both analytical queries and AI consumption, including feature stores, embedding pipelines, and real-time serving layers.\n* Implement data quality frameworks including automated testing, lineage tracking, anomaly detection, and regression testing for critical data assets. Enable AI and MCP Integrations\n* Build and maintain MCP (Model Context Protocol) server integrations that expose Greystar's data to LLM-powered tools and AI agents across the organization.\n* Design APIs and data interfaces that let AI products (GPS, Greystar.com, internal tools) query and act on data in real time. Exposure to full-stack or application development, for example Azure Web Apps built to scale to thousands of users, is a strong plus.\n* Partner with Data Science and Product teams to operationalize ML models, building the infrastructure for training, evaluation, deployment, and monitoring.\n* Evaluate and integrate AI-powered data tooling (AI-assisted cataloging, automated schema detection, intelligent data quality monitoring).\n* Collaborate with other engineers on AI integration patterns, prompt engineering, and modern development practices. We are an AI-forward team and it's moving fast, so we test, iterate, share, and repeat. Drive Data Governance and Trust\n\nImplement and enforce data governance policies including access controls, PII handling, data classification, and compliance requirements across global operations. Build observability into data systems: monitoring, alerting, SLA tracking, and data freshness guarantees.\n\n* Contribute to Greystar's AI governance framework, ensuring data used by AI systems is accurate, compliant, and appropriately scoped.\n* Document data models, pipeline architectures, and integration patterns so the work is reusable and the next engineer, or a business-unit analytics team, can self-serve. We treat documentation as part of delivery, not an afterthought.\n\nWhat You Bring Data Engineering Excellence\n\n* 5+ years of professional data engineering experience building and operating production data platforms.\n* Deep expertise with Databricks, Spark, or similar distributed data processing frameworks.\n* Strong SQL skills and data modeling experience across analytical (star schema, data vault) and AI/ML workloads, with a firm grasp of keys, grain, referential integrity, data quality, and what it takes to certify a “gold” data asset.\n* Deep experience with AI coding tools like Cursor, Codex, Claude Code, etc.\n* Proficiency in Python; experience with orchestration tools (Airflow, Dagster, or Databricks Workflows).\n* Experience with cloud data platforms (ADLS, Synapse, Azure ML; AWS/GCP acceptable) and relational back ends such as Postgres. AI/ML Data Infrastructure\n* Experience building data infrastructure that supports ML workflows: feature stores, training pipelines, embedding generation, and model serving.\n* Familiarity with LLM integration patterns including RAG architectures, vector databases (Pinecone, Weaviate, or similar), and MCP or tool-use frameworks.\n* Understanding of how AI/ML models consume data and the engineering requirements for reliable, low-latency AI data serving.\n* Awareness of AI governance considerations: data provenance, bias detection, and responsible ",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "AskHR@greystar.com",
+      "ats": "Indeed"
+    },
+    {
+      "company": "Scrumconnect Consulting",
+      "title": "Senior Data Architect ( SC Eligible/ SC Cleared )",
+      "location": "London, ENG, UK",
+      "remote_query": false,
+      "url": "https://uk.indeed.com/viewjob?jk=232d87982f4cf4f0",
+      "direct_url": "https://scrumconnect.zohorecruit.eu/jobs/Careers/52781000022282625/Senior-Data-Architect-SC-Eligible-SC-Cleared-?source=CareerSite",
+      "company_url": "https://uk.indeed.com/cmp/Scrumconnect-Consulting",
+      "date_posted": "2026-12-14",
+      "description": "**Job Information**\n-------------------\n\n* Date Opened 14/12/2026\n* Job Type Permanent\n* Work Experience 5+ years\n* Industry Government & Public Sector\n* Salary 90K\n* City London\n* Province Greater London\n* Country United Kingdom\n* Postal Code EC1A\n\n**Job Description**\n-------------------\n\n### **About** **Scrumconnect Consulting**\n\nScrumconnect Consulting is a multi-award-winning UK public sector digital consultancy, positively influencing the lives of over forty million UK citizens. We bring deep expertise in agile delivery, digital transformation, and platform engineering across central government. With a team of over one hundred and twenty-five professionals — more than forty percent of whom are women — we are committed to building inclusive, diverse teams that reflect the communities we serve.\n\n**Role Overview:**\n\nWe are looking for a Data Architect to own the technical architecture for a defined area of the domain, shaping the target state and roadmap while supporting delivery teams through design assurance.\n\n**Key responsibilities**\n\n  \n\n* Own the target architecture and roadmap for the area.\n* Produce solution and integration designs and ADRs.\n* Guide delivery teams and assure designs before build.\n* Identify technical debt and plan improvements.\n* Work with enterprise architects to stay aligned with domain direction.\n\n**Essential skills and experience**\n\n  \n\n* Experience in data modelling and lineage.\n* Experience in legacy data migration, retention and disposal.\n* Strong knowledge of PostgreSQL.\n* Experience with event and data schemas.\n* Experience in MI and reporting.\n* Understanding of DPIA requirements.\n* Experience in a UK public sector or other regulated environment.\n* Ability to obtain SC clearance.\n\n**Desirable**\n\n  \n\n* DAMA or other data architecture certification.\n* Experience working with a public sector client.\n\n**Why join us**\n\nThis is an opportunity to shape technical solutions in a role with clear delivery impact. You will work on complex programmes, support modern data architecture, and contribute to meaningful work in a regulated environment.\n\n**Diversity and Inclusion**\n---------------------------\n\nAt Scrumconnect Consulting, we believe that diversity drives innovation and better outcomes. We are committed to fostering an inclusive environment where every individual is valued, respected, and supported.\n\nWe welcome applications from candidates of all backgrounds and actively encourage individuals from underrepresented groups, including women, people with disabilities, and diverse communities, as well as those seeking flexible working arrangements.\n\nAs a Disability Confident Level 1 employer, we are committed to providing reasonable adjustments throughout the recruitment process and during employment to ensure equal opportunities for all.\n\nBack to Job List\n\nI'm interested",
+      "salary": "£90k/yr",
+      "salary_source": "direct_data",
+      "salary_currency": "GBP",
+      "job_type": "",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Indeed"
+    }
+  ]
 }
