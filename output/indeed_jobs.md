@@ -1,6 +1,16 @@
 # 🟦 Indeed — Data Engineering Roles
-*Last updated: 2026-12-16 13:17 UTC*
+*Last updated: 2026-12-16 14:17 UTC*
 
-**0 new role(s)** since last run · 8 total in last 24h
+**2 new role(s)** since last run · 10 total in last 24h
 
-No new roles since the last run.
+### [Data Engineer](https://uk.indeed.com/viewjob?jk=86996ed605692946) — UnderwriteMe
+- 📍 **Location:** London, ENG, UK
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-15
+
+### [Data Engineering Manager](https://uk.indeed.com/viewjob?jk=ca67686196a38630) — UnderwriteMe
+- 📍 **Location:** London, ENG, UK
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-15
