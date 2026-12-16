@@ -1,19 +1,16 @@
 # 🟦 Indeed — Data Engineering Roles
-*Last updated: 2026-12-16 01:17 UTC*
+*Last updated: 2026-12-16 02:17 UTC*
 
-**3 new role(s)** since last run · 12 total in last 24h
+**2 new role(s)** since last run · 14 total in last 24h
 
-### [Data Architect - Master and Reference Data - Vice President](https://uk.indeed.com/viewjob?jk=6fb22aed315cbdbd) — Sumitomo Group
+### [Data Engineer](https://uk.indeed.com/viewjob?jk=86996ed605692946) — UnderwriteMe
 - 📍 **Location:** London, ENG, UK
 - **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-16
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-15
 
-### [EMEA Enterprise Data Architect](https://uk.indeed.com/viewjob?jk=28d36ae55eabb619) — Sumitomo Group
+### [Data Engineering Manager](https://uk.indeed.com/viewjob?jk=ca67686196a38630) — UnderwriteMe
 - 📍 **Location:** London, ENG, UK
 - **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-16
-
-### [EMEA Data Architect (Data Platforms) - Vice President](https://uk.indeed.com/viewjob?jk=de34df29a5cd6072) — Sumitomo Group
-- 📍 **Location:** London, ENG, UK
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-16
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-15
