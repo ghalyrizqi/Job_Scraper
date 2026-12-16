@@ -1,6 +1,18 @@
 # 🟩 Glassdoor — Data Engineering Roles
-*Last updated: 2026-12-16 21:17 UTC*
+*Last updated: 2026-12-16 22:17 UTC*
 
-**0 new role(s)** since last run · 9 total in last 24h
+**2 new role(s)** since last run · 10 total in last 24h
 
-No new roles since the last run.
+### [Senior Analytics Engineer](https://www.glassdoor.co.uk/job-listing/j?jl=1010356150668) — Zable
+- 📍 **Location:** London, England, UK
+- 💰 **Salary:** £74k–£93k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
+
+### [Data Architect](https://www.glassdoor.co.uk/job-listing/j?jl=1010356148465) — CGI
+- 📍 **Location:** London, England, UK
+- 💰 **Salary:** £66k–£116k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
