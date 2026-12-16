@@ -1,6 +1,9 @@
 # 🟦 Indeed — Data Engineering Roles
-*Last updated: 2026-12-16 16:17 UTC*
+*Last updated: 2026-12-16 17:17 UTC*
 
-**0 new role(s)** since last run · 6 total in last 24h
+**1 new role(s)** since last run · 7 total in last 24h
 
-No new roles since the last run.
+### [Data Engineer](https://uk.indeed.com/viewjob?jk=236976b3108ffbc5) — Capgemini
+- 📍 **Location:** London, ENG, UK
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-16
