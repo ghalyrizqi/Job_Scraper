@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-17 19:07 UTC",
-  "total": 5,
+  "scraped_at": "2026-12-17 20:07 UTC",
+  "total": 4,
   "new_count": 0,
   "jobs": [
     {
@@ -39,25 +39,6 @@
       "is_remote": false,
       "work_arrangement": "On-site",
       "emails": "reportfraud@spglobal.com, EEO.Compliance@spglobal.com",
-      "ats": "Indeed"
-    },
-    {
-      "company": "CreateFuture",
-      "title": "Senior Data Engineer",
-      "location": "London, ENG, UK",
-      "remote_query": false,
-      "url": "https://uk.indeed.com/viewjob?jk=c3bcd02c78d8b2ff",
-      "direct_url": "https://grnh.se/8qu4zpv2teu",
-      "company_url": "https://uk.indeed.com/cmp/Createfuture",
-      "date_posted": "2026-12-16",
-      "description": "**Working at CreateFuture**  \n  \nCreateFuture is an **AI-native consulting partner** where people do work that matters and are supported to do it well. We work alongside organisations such as PayPal, adidas, NatWest, FanDuel and Money Saving Expert, building digital products and services that make a difference while always putting people first.\n\nWe're a team of creators. We write code, shape delivery, build go-to-market strategies, develop AI solutions and create the practices that support our people. We work side by side with our clients, challenging what's not working and helping them to build the future. Our commitment to craft, quality, and culture has helped us scale to over 600 people in just a few years.  \n  \nCreateFuture is a Great Place to Work-Certified™ company and has won Best Workplaces UK multiple years in a row.  \n  \n**Join us on our journey. Let's create tomorrow, together, today.**\n\n### **About the role and team:**\n\nWe are looking for a Senior Data Engineer to join our data team, taking ownership of the design, delivery, and reliability of production data pipelines built on platforms like Snowflake / Databricks, Python, and PySpark. You'll work with a high degree of autonomy, taking on the more complex and ambiguous data engineering challenges across client engagements, while mentoring junior engineers and helping to raise the bar on engineering practice. You'll collaborate closely with architects, product teams, and client stakeholders to translate data requirements into robust, maintainable solutions.\n\n### **What you'll be doing:**\n\n* Take ownership of designing, building, and maintaining scalable, production-ready data pipelines using AWS data services (e.g., AWS Glue, EMR, S3, Redshift, Athena), Python, and PySpark, with minimal supervision\n* Make sound technical decisions on pipeline architecture, data modelling, and tooling, weighing up trade-offs in performance, cost, and maintainability\n* Mentor and support junior and mid-level data engineers, reviewing code and sharing knowledge to raise the standard of delivery across the team\n* Own and continuously improve CI/CD pipelines for data engineering workflows, ensuring reliable, repeatable deployments\n* Troubleshoot and resolve complex issues in live data pipelines, acting as a point of escalation for the wider team\n* Partner with cross-functional teams and client stakeholders to understand data requirements and shape them into technical solutions\n\n  \n\n### **We'd love to talk to you if you:**\n\n* Have designed and operated production data pipelines on a modern cloud data platform, AWS (Glue, EMR, Redshift, S3/Lake Formation), Databricks, Snowflake or comparable, and can talk about which of those decisions would travel to a different one, and which wouldn't.\n* Have owned orchestration in production, dependency design, retries, SLAs, and the observability that tells you a pipeline failed before the client does.\n* Have landed data from awkward sources: APIs, CDC off operational databases, files that change shape without telling you.\n* Have deep SQL skills and hands-on experience with data modelling (e.g., Kimball, medallion/lakehouse patterns, or domain-driven modelling) — this is the load-bearing, provider-agnostic skill underneath almost all of our pipeline work\n* Have strong Python and PySpark for batch processing, with production-grade, well-tested code. The bulk of this work is batch and ELT, but you'll need to have experienced event-driven or micro-batch pipelines and know where the design assumptions stop holding. )\n* Have experience owning the delivery of data engineering work with limited oversight, including CI/CD management and support\n* Have experience mentoring or supporting the development of less experienced engineers\n* Are comfortable working directly with stakeholders to shape technical solutions from ambiguous requirements, presenting your work, estimation and discussing tradeoffs and risks.\n\n### **What we'll offer you:**\n\nWe trust people to do their best work. That means flexibility over rigid rules, impact over activity, and real investment in your growth both professionally and personally. You'll be part of a supportive, and friendly culture, surrounded by smart, curious people who care deeply about what they do.  \n  \nWe offer flexible working, including hybrid and remote options. Our office hubs are located in Edinburgh, Leeds, Manchester, London and Bulgaria, with occasional travel to client sites or CreateFuture offices when needed.\n\nWe trust you to manage your time balancing collaboration with client time and focused work. What matters is the impact you have, not how busy you look.\n\n### **Our hiring process**\n\nWe try to keep our hiring process clear, fair and respectful of your time. We aim to get back to everyone who applies and we will be upfront about where you are in the process.\n\nIt usually looks like this:\n\n* Call with our Talent Acquisition Team\n* Role specific capability interview\n\nDepending on the role, we might also ask you to do a short presentation, a practical or technical task or have a values focused conversation. We will explain what is involved before anything happens.\n\n### **Inclusion at CreateFuture**\n\nWe believe diverse teams build better workplaces and better products. We want CreateFuture to be a place where people feel able to be themselves and do their best work.\n\nIf you need any adjustments or support during the application process, just. We will do what we can to help.\n\nWe look forward to your application!",
-      "salary": "",
-      "salary_source": "",
-      "salary_currency": "",
-      "job_type": "",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
       "ats": "Indeed"
     },
     {
