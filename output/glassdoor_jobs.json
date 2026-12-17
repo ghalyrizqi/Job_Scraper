@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-17 14:07 UTC",
+  "scraped_at": "2026-12-17 15:07 UTC",
   "total": 7,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "Capgemini",
@@ -137,25 +137,5 @@
       "ats": "Glassdoor"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "S&P Global",
-      "title": "Solution Engineer - Data Platform",
-      "location": "London, England, UK",
-      "remote_query": false,
-      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010356722680",
-      "direct_url": "",
-      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE1259396.htm",
-      "date_posted": "2026-12-17",
-      "description": "",
-      "salary": "£38k–£60k/yr",
-      "salary_source": "estimated",
-      "salary_currency": "GBP",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Glassdoor"
-    }
-  ]
+  "new_jobs": []
 }
