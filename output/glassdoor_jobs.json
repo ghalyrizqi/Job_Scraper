@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-17 13:07 UTC",
+  "scraped_at": "2026-12-17 14:07 UTC",
   "total": 7,
-  "new_count": 0,
+  "new_count": 1,
   "jobs": [
     {
       "company": "Capgemini",
@@ -14,6 +14,25 @@
       "date_posted": "2026-12-17",
       "description": "",
       "salary": "£30k–£52k/yr",
+      "salary_source": "estimated",
+      "salary_currency": "GBP",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Glassdoor"
+    },
+    {
+      "company": "S&P Global",
+      "title": "Solution Engineer - Data Platform",
+      "location": "London, England, UK",
+      "remote_query": false,
+      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010356722680",
+      "direct_url": "",
+      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE1259396.htm",
+      "date_posted": "2026-12-17",
+      "description": "",
+      "salary": "£38k–£60k/yr",
       "salary_source": "estimated",
       "salary_currency": "GBP",
       "job_type": "fulltime",
@@ -42,19 +61,19 @@
       "ats": "Glassdoor"
     },
     {
-      "company": "Meta",
-      "title": "Data Engineer, Analytics",
+      "company": "Zable",
+      "title": "Senior Analytics Engineer",
       "location": "London, England, UK",
       "remote_query": false,
-      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010355498882",
+      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010356150668",
       "direct_url": "",
-      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE40772.htm",
+      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE2982908.htm",
       "date_posted": "2026-12-17",
       "description": "",
-      "salary": "£89k–£100k/yr",
+      "salary": "£74k–£93k/yr",
       "salary_source": "estimated",
       "salary_currency": "GBP",
-      "job_type": "",
+      "job_type": "fulltime",
       "is_remote": false,
       "work_arrangement": "On-site",
       "emails": "",
@@ -74,25 +93,6 @@
       "salary_source": "estimated",
       "salary_currency": "GBP",
       "job_type": "",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Glassdoor"
-    },
-    {
-      "company": "Zable",
-      "title": "Senior Analytics Engineer",
-      "location": "London, England, UK",
-      "remote_query": false,
-      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010356150668",
-      "direct_url": "",
-      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE2982908.htm",
-      "date_posted": "2026-12-17",
-      "description": "",
-      "salary": "£74k–£93k/yr",
-      "salary_source": "estimated",
-      "salary_currency": "GBP",
-      "job_type": "fulltime",
       "is_remote": false,
       "work_arrangement": "On-site",
       "emails": "",
@@ -137,5 +137,25 @@
       "ats": "Glassdoor"
     }
   ],
-  "new_jobs": []
+  "new_jobs": [
+    {
+      "company": "S&P Global",
+      "title": "Solution Engineer - Data Platform",
+      "location": "London, England, UK",
+      "remote_query": false,
+      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010356722680",
+      "direct_url": "",
+      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE1259396.htm",
+      "date_posted": "2026-12-17",
+      "description": "",
+      "salary": "£38k–£60k/yr",
+      "salary_source": "estimated",
+      "salary_currency": "GBP",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Glassdoor"
+    }
+  ]
 }
