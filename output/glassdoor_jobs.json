@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-17 04:17 UTC",
+  "scraped_at": "2026-12-17 05:17 UTC",
   "total": 7,
   "new_count": 0,
   "jobs": [
@@ -23,25 +23,6 @@
       "ats": "Glassdoor"
     },
     {
-      "company": "Meta",
-      "title": "Data Engineer, Analytics",
-      "location": "London, England, UK",
-      "remote_query": false,
-      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010355498882",
-      "direct_url": "",
-      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE40772.htm",
-      "date_posted": "2026-12-17",
-      "description": "",
-      "salary": "£89k–£100k/yr",
-      "salary_source": "estimated",
-      "salary_currency": "GBP",
-      "job_type": "",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Glassdoor"
-    },
-    {
       "company": "Appvia",
       "title": "Senior Data Engineer - Contract",
       "location": "London, England, UK",
@@ -53,6 +34,25 @@
       "description": "",
       "salary": "£650–£750/hr",
       "salary_source": "direct_data",
+      "salary_currency": "GBP",
+      "job_type": "",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Glassdoor"
+    },
+    {
+      "company": "Meta",
+      "title": "Data Engineer, Analytics",
+      "location": "London, England, UK",
+      "remote_query": false,
+      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010355498882",
+      "direct_url": "",
+      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE40772.htm",
+      "date_posted": "2026-12-17",
+      "description": "",
+      "salary": "£89k–£100k/yr",
+      "salary_source": "estimated",
       "salary_currency": "GBP",
       "job_type": "",
       "is_remote": false,
