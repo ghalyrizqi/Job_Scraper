@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-18 20:07 UTC",
+  "scraped_at": "2026-12-18 21:07 UTC",
   "total": 6,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "Xelix",
@@ -118,25 +118,5 @@
       "ats": "Glassdoor"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Sainsbury's",
-      "title": "Senior Data Engineer – Media Agency (SN)",
-      "location": "London, England, UK",
-      "remote_query": false,
-      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010358381306",
-      "direct_url": "",
-      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE2978.htm",
-      "date_posted": "2026-12-18",
-      "description": "",
-      "salary": "£60k–£78k/yr",
-      "salary_source": "estimated",
-      "salary_currency": "GBP",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Glassdoor"
-    }
-  ]
+  "new_jobs": []
 }
