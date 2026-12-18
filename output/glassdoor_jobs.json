@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-18 17:07 UTC",
+  "scraped_at": "2026-12-18 18:07 UTC",
   "total": 2,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "ManyPets",
@@ -42,25 +42,5 @@
       "ats": "Glassdoor"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "ManyPets",
-      "title": "Data Engineering Lead / Manager",
-      "location": "London, England, UK",
-      "remote_query": false,
-      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010358198671",
-      "direct_url": "",
-      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE2165347.htm",
-      "date_posted": "2026-12-18",
-      "description": "",
-      "salary": "£80k–£90k/yr",
-      "salary_source": "direct_data",
-      "salary_currency": "GBP",
-      "job_type": "",
-      "is_remote": true,
-      "work_arrangement": "Remote in-state eligible",
-      "emails": "",
-      "ats": "Glassdoor"
-    }
-  ]
+  "new_jobs": []
 }
