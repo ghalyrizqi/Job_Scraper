@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-18 02:54 UTC",
-  "total": 2,
-  "new_count": 0,
+  "scraped_at": "2026-12-18 04:07 UTC",
+  "total": 3,
+  "new_count": 1,
   "jobs": [
     {
       "company": "Betway Group",
@@ -40,7 +40,46 @@
       "work_arrangement": "On-site",
       "emails": "",
       "ats": "Glassdoor"
+    },
+    {
+      "company": "Capita",
+      "title": "Senior Data Architect",
+      "location": "London, England, UK",
+      "remote_query": false,
+      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010357557638",
+      "direct_url": "",
+      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE10883.htm",
+      "date_posted": "2026-12-18",
+      "description": "",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "",
+      "job_type": "fulltime",
+      "is_remote": true,
+      "work_arrangement": "Remote in-state eligible",
+      "emails": "",
+      "ats": "Glassdoor"
     }
   ],
-  "new_jobs": []
+  "new_jobs": [
+    {
+      "company": "Capita",
+      "title": "Senior Data Architect",
+      "location": "London, England, UK",
+      "remote_query": false,
+      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010357557638",
+      "direct_url": "",
+      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE10883.htm",
+      "date_posted": "2026-12-18",
+      "description": "",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "",
+      "job_type": "fulltime",
+      "is_remote": true,
+      "work_arrangement": "Remote in-state eligible",
+      "emails": "",
+      "ats": "Glassdoor"
+    }
+  ]
 }
