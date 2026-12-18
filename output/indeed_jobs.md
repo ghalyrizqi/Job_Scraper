@@ -1,10 +1,21 @@
 # 🟦 Indeed — Data Engineering Roles
-*Last updated: 2026-12-18 17:07 UTC*
+*Last updated: 2026-12-18 18:07 UTC*
 
-**1 new role(s)** since last run · 2 total in last 24h
+**3 new role(s)** since last run · 5 total in last 24h
 
-### [Data Engineering Lead / Manager](https://uk.indeed.com/viewjob?jk=ee14677e34289ca1) — ManyPets
+### [Data Engineer - BI/Data](https://uk.indeed.com/viewjob?jk=aeed5fe341426440) — Xelix
 - 📍 **Location:** London, ENG, UK
-- 💰 **Salary:** £80k–£90k/yr
-- **Work mode:** Remote in-state eligible
+- 💰 **Salary:** £50k–£70k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-18
+
+### [Senior Data Engineer](https://uk.indeed.com/viewjob?jk=df794c6fa0365509) — YouView
+- 📍 **Location:** London, ENG, UK
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-18
+
+### [Finance Data Platform Solution Architect](https://uk.indeed.com/viewjob?jk=cc9bd5f8e800054e) — M&G
+- 📍 **Location:** London, ENG, UK
+- **Work mode:** On-site
+- **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-18
