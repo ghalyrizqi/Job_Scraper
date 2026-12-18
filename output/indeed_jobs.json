@@ -1,27 +1,8 @@
 {
-  "scraped_at": "2026-12-18 12:07 UTC",
-  "total": 3,
-  "new_count": 1,
+  "scraped_at": "2026-12-18 13:07 UTC",
+  "total": 2,
+  "new_count": 0,
   "jobs": [
-    {
-      "company": "I-JOBS",
-      "title": "Digital Data Engineer",
-      "location": "Croydon, ENG, UK",
-      "remote_query": false,
-      "url": "https://uk.indeed.com/viewjob?jk=0af0a9830a05a565",
-      "direct_url": "",
-      "company_url": "https://uk.indeed.com/cmp/I--jobs",
-      "date_posted": "2026-12-18",
-      "description": "Digital Data Engineer – Interims\n\n**Position:** Digital Data Engineer – Interims\n\n**Location:** Bernard Weatherill House, 8 Mint Walk, Croydon, Greater London, CR0 1EA\n\n**Start Date:** ASAP (Target start date: 4 January 2027)\n\n**Contract Duration:** 26 weeks (until 4 July 2027)\n\n**Working Hours:** 36 hours per week. Minimum of 2 days per week in the office.\n\n**Pay Rate:**\n\n* PAYE: £633.42 per day\n* **Job Reference:** OR126750\n\nJob Responsibilities\n\nThe original job description does not provide specific duties for this role. Further details of the responsibilities will need to be confirmed with the hiring manager.\n\nPerson SpecificationMust-Have Requirements\n\n* Relevant experience in digital data engineering.\n* Ability to work effectively within a team and support project delivery.\n* Availability to work 36 hours per week.\n* Ability to attend the Croydon office for a minimum of two days per week.\n\nNice-to-Have Requirements\n\n* Previous experience working within a local authority or public sector environment.\n* Experience supporting transformation and improvement projects.\n\nAdditional Information\n\n* **Client:** Croydon Council.\n* **Hiring Manager:** Katherine Byles.\n* **Contract Type:** Temporary.\n* **IR35 Status:** Inside IR35.\n* **Reason for Hire:** Funding for a specific project.\n\nJob Types: Full-time, Fixed term contract\n\nPay: £633.42 per day\n\nExperience:\n\n* Digital Data Engineer: 2 years (required)\n* data integration and data transformation: 2 years (required)\n\nLicence/Certification:\n\n* SQL, Python, Azure, Power BI (required)\n\nWork authorisation:\n\n* United Kingdom (required)\n\nWork Location: In person",
-      "salary": "£633.42/day",
-      "salary_source": "direct_data",
-      "salary_currency": "GBP",
-      "job_type": "fulltime, contract",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Indeed"
-    },
     {
       "company": "Betway Group",
       "title": "Data Engineer II",
@@ -61,25 +42,5 @@
       "ats": "Indeed"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "I-JOBS",
-      "title": "Digital Data Engineer",
-      "location": "Croydon, ENG, UK",
-      "remote_query": false,
-      "url": "https://uk.indeed.com/viewjob?jk=0af0a9830a05a565",
-      "direct_url": "",
-      "company_url": "https://uk.indeed.com/cmp/I--jobs",
-      "date_posted": "2026-12-18",
-      "description": "Digital Data Engineer – Interims\n\n**Position:** Digital Data Engineer – Interims\n\n**Location:** Bernard Weatherill House, 8 Mint Walk, Croydon, Greater London, CR0 1EA\n\n**Start Date:** ASAP (Target start date: 4 January 2027)\n\n**Contract Duration:** 26 weeks (until 4 July 2027)\n\n**Working Hours:** 36 hours per week. Minimum of 2 days per week in the office.\n\n**Pay Rate:**\n\n* PAYE: £633.42 per day\n* **Job Reference:** OR126750\n\nJob Responsibilities\n\nThe original job description does not provide specific duties for this role. Further details of the responsibilities will need to be confirmed with the hiring manager.\n\nPerson SpecificationMust-Have Requirements\n\n* Relevant experience in digital data engineering.\n* Ability to work effectively within a team and support project delivery.\n* Availability to work 36 hours per week.\n* Ability to attend the Croydon office for a minimum of two days per week.\n\nNice-to-Have Requirements\n\n* Previous experience working within a local authority or public sector environment.\n* Experience supporting transformation and improvement projects.\n\nAdditional Information\n\n* **Client:** Croydon Council.\n* **Hiring Manager:** Katherine Byles.\n* **Contract Type:** Temporary.\n* **IR35 Status:** Inside IR35.\n* **Reason for Hire:** Funding for a specific project.\n\nJob Types: Full-time, Fixed term contract\n\nPay: £633.42 per day\n\nExperience:\n\n* Digital Data Engineer: 2 years (required)\n* data integration and data transformation: 2 years (required)\n\nLicence/Certification:\n\n* SQL, Python, Azure, Power BI (required)\n\nWork authorisation:\n\n* United Kingdom (required)\n\nWork Location: In person",
-      "salary": "£633.42/day",
-      "salary_source": "direct_data",
-      "salary_currency": "GBP",
-      "job_type": "fulltime, contract",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Indeed"
-    }
-  ]
+  "new_jobs": []
 }
