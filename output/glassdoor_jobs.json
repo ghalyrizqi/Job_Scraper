@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-19 04:30 UTC",
+  "scraped_at": "2026-12-19 05:40 UTC",
   "total": 8,
   "new_count": 0,
   "jobs": [
@@ -61,25 +61,6 @@
       "ats": "Glassdoor"
     },
     {
-      "company": "Snowflake",
-      "title": "Principal Software Engineer - Data Lake",
-      "location": "London, England, UK",
-      "remote_query": false,
-      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010358461274",
-      "direct_url": "",
-      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE928471.htm",
-      "date_posted": "2026-12-19",
-      "description": "",
-      "salary": "£63k–£119k/yr",
-      "salary_source": "estimated",
-      "salary_currency": "GBP",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Glassdoor"
-    },
-    {
       "company": "Sainsbury's",
       "title": "Senior Data Engineer – Media Agency (SN)",
       "location": "London, England, UK",
@@ -90,6 +71,25 @@
       "date_posted": "2026-12-19",
       "description": "",
       "salary": "£60k–£78k/yr",
+      "salary_source": "estimated",
+      "salary_currency": "GBP",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Glassdoor"
+    },
+    {
+      "company": "Snowflake",
+      "title": "Principal Software Engineer - Data Lake",
+      "location": "London, England, UK",
+      "remote_query": false,
+      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010358461274",
+      "direct_url": "",
+      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE928471.htm",
+      "date_posted": "2026-12-19",
+      "description": "",
+      "salary": "£63k–£119k/yr",
       "salary_source": "estimated",
       "salary_currency": "GBP",
       "job_type": "fulltime",
