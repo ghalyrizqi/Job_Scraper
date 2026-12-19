@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-19 16:47 UTC",
+  "scraped_at": "2026-12-19 17:42 UTC",
   "total": 7,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "National Grid",
@@ -137,25 +137,5 @@
       "ats": "Glassdoor"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Snowflake",
-      "title": "Principal Software Engineer - Data Lake",
-      "location": "London, England, UK",
-      "remote_query": false,
-      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010358461274",
-      "direct_url": "",
-      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE928471.htm",
-      "date_posted": "2026-12-19",
-      "description": "",
-      "salary": "£63k–£119k/yr",
-      "salary_source": "estimated",
-      "salary_currency": "GBP",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Glassdoor"
-    }
-  ]
+  "new_jobs": []
 }
