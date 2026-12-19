@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-19 15:51 UTC",
+  "scraped_at": "2026-12-19 16:47 UTC",
   "total": 7,
-  "new_count": 0,
+  "new_count": 1,
   "jobs": [
     {
       "company": "National Grid",
@@ -17,6 +17,25 @@
       "salary_source": "direct_data",
       "salary_currency": "GBP",
       "job_type": "",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Glassdoor"
+    },
+    {
+      "company": "Xelix",
+      "title": "Data Engineer - BI/Data",
+      "location": "London, England, UK",
+      "remote_query": false,
+      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010358219021",
+      "direct_url": "",
+      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE2779163.htm",
+      "date_posted": "2026-12-19",
+      "description": "",
+      "salary": "£50k–£70k/yr",
+      "salary_source": "direct_data",
+      "salary_currency": "GBP",
+      "job_type": "fulltime",
       "is_remote": false,
       "work_arrangement": "On-site",
       "emails": "",
@@ -42,17 +61,17 @@
       "ats": "Glassdoor"
     },
     {
-      "company": "Xelix",
-      "title": "Data Engineer - BI/Data",
+      "company": "Snowflake",
+      "title": "Principal Software Engineer - Data Lake",
       "location": "London, England, UK",
       "remote_query": false,
-      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010358219021",
+      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010358461274",
       "direct_url": "",
-      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE2779163.htm",
+      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE928471.htm",
       "date_posted": "2026-12-19",
       "description": "",
-      "salary": "£50k–£70k/yr",
-      "salary_source": "direct_data",
+      "salary": "£63k–£119k/yr",
+      "salary_source": "estimated",
       "salary_currency": "GBP",
       "job_type": "fulltime",
       "is_remote": false,
@@ -99,25 +118,6 @@
       "ats": "Glassdoor"
     },
     {
-      "company": "ManyPets",
-      "title": "Data Engineering Lead / Manager",
-      "location": "London, England, UK",
-      "remote_query": false,
-      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010358198671",
-      "direct_url": "",
-      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE2165347.htm",
-      "date_posted": "2026-12-19",
-      "description": "",
-      "salary": "£80k–£90k/yr",
-      "salary_source": "direct_data",
-      "salary_currency": "GBP",
-      "job_type": "",
-      "is_remote": true,
-      "work_arrangement": "Remote in-state eligible",
-      "emails": "",
-      "ats": "Glassdoor"
-    },
-    {
       "company": "M&G plc",
       "title": "Finance Data Platform Solution Architect",
       "location": "London, England, UK",
@@ -137,5 +137,25 @@
       "ats": "Glassdoor"
     }
   ],
-  "new_jobs": []
+  "new_jobs": [
+    {
+      "company": "Snowflake",
+      "title": "Principal Software Engineer - Data Lake",
+      "location": "London, England, UK",
+      "remote_query": false,
+      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010358461274",
+      "direct_url": "",
+      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE928471.htm",
+      "date_posted": "2026-12-19",
+      "description": "",
+      "salary": "£63k–£119k/yr",
+      "salary_source": "estimated",
+      "salary_currency": "GBP",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Glassdoor"
+    }
+  ]
 }
