@@ -1,12 +1,12 @@
 # 🔥 LinkedIn — Data Engineering Roles
-*Last updated: 2026-12-19 11:44 UTC*
+*Last updated: 2026-12-19 12:46 UTC*
 
-**2 new role(s)** since last run · 4 total in last 3h
+**2 new role(s)** since last run · 6 total in last 3h
 
-### [Senior Data Operations Engineer](https://www.linkedin.com/jobs/view/4462416579/) — UBDS Digital
+### [Data Architect](https://www.linkedin.com/jobs/view/4486575815/) — Archer
 - 📍 **Location:** London, England, United Kingdom
 - 🕒 **Posted:** 2026-12-19
 
-### [Analytics Engineer (Remote)](https://www.linkedin.com/jobs/view/4504334966/) — Crewlia
+### [Data engineer](https://www.linkedin.com/jobs/view/4502582721/) — Netrolynx AI
 - 📍 **Location:** United Kingdom
 - 🕒 **Posted:** 2026-12-19
