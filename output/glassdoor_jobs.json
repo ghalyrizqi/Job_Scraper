@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-19 02:47 UTC",
-  "total": 7,
-  "new_count": 0,
+  "scraped_at": "2026-12-19 03:34 UTC",
+  "total": 8,
+  "new_count": 1,
   "jobs": [
     {
       "company": "YouView",
@@ -14,25 +14,6 @@
       "date_posted": "2026-12-19",
       "description": "",
       "salary": "£64k–£75k/yr",
-      "salary_source": "estimated",
-      "salary_currency": "GBP",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Glassdoor"
-    },
-    {
-      "company": "GlaxoSmithKline",
-      "title": "Senior, Data Engineer / Full Stack Engineer (Tech Transfer) - FIXED-TERM CONTRACT",
-      "location": "London, England, UK",
-      "remote_query": false,
-      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010358486264",
-      "direct_url": "",
-      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE3477.htm",
-      "date_posted": "2026-12-19",
-      "description": "",
-      "salary": "£53k–£72k/yr",
       "salary_source": "estimated",
       "salary_currency": "GBP",
       "job_type": "fulltime",
@@ -55,6 +36,44 @@
       "salary_source": "direct_data",
       "salary_currency": "GBP",
       "job_type": "",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Glassdoor"
+    },
+    {
+      "company": "Snowflake",
+      "title": "Principal Software Engineer - Data Lake",
+      "location": "London, England, UK",
+      "remote_query": false,
+      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010358461274",
+      "direct_url": "",
+      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE928471.htm",
+      "date_posted": "2026-12-19",
+      "description": "",
+      "salary": "£63k–£119k/yr",
+      "salary_source": "estimated",
+      "salary_currency": "GBP",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Glassdoor"
+    },
+    {
+      "company": "GlaxoSmithKline",
+      "title": "Senior, Data Engineer / Full Stack Engineer (Tech Transfer) - FIXED-TERM CONTRACT",
+      "location": "London, England, UK",
+      "remote_query": false,
+      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010358486264",
+      "direct_url": "",
+      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE3477.htm",
+      "date_posted": "2026-12-19",
+      "description": "",
+      "salary": "£53k–£72k/yr",
+      "salary_source": "estimated",
+      "salary_currency": "GBP",
+      "job_type": "fulltime",
       "is_remote": false,
       "work_arrangement": "On-site",
       "emails": "",
@@ -137,5 +156,25 @@
       "ats": "Glassdoor"
     }
   ],
-  "new_jobs": []
+  "new_jobs": [
+    {
+      "company": "Snowflake",
+      "title": "Principal Software Engineer - Data Lake",
+      "location": "London, England, UK",
+      "remote_query": false,
+      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010358461274",
+      "direct_url": "",
+      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE928471.htm",
+      "date_posted": "2026-12-19",
+      "description": "",
+      "salary": "£63k–£119k/yr",
+      "salary_source": "estimated",
+      "salary_currency": "GBP",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Glassdoor"
+    }
+  ]
 }
