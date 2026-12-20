@@ -1,6 +1,8 @@
 # 🔥 LinkedIn — Data Engineering Roles
-*Last updated: 2026-12-20 12:43 UTC*
+*Last updated: 2026-12-20 13:37 UTC*
 
-**0 new role(s)** since last run · 5 total in last 3h
+**1 new role(s)** since last run · 6 total in last 3h
 
-No new roles since the last run.
+### [Principal Data Engineer](https://www.linkedin.com/jobs/view/4471611599/) — Raytheon UK
+- 📍 **Location:** City Of London, England, United Kingdom
+- 🕒 **Posted:** 2026-12-20
