@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-20 18:37 UTC",
+  "scraped_at": "2026-12-20 19:33 UTC",
   "total": 5,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "Raytheon UK",
@@ -60,18 +60,5 @@
       "salary_source": "description"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Dex",
-      "title": "Senior DataOps Engineer, Data Platform Reliability (up to £130k)",
-      "location": "London, England, United Kingdom",
-      "url": "https://www.linkedin.com/jobs/view/4504524421/",
-      "date_posted": "2026-12-20",
-      "salary": "£130k/yr",
-      "ats": "LinkedIn",
-      "remote_query": true,
-      "description": "This role is with one of Dex's trusted partner companies. We work closely with their teams to truly understand their culture, goals, and what they're looking for, so we can match you with the right opportunity and give you context about the role before you commit to a process.\n\nIf you're interested sign up to Dex to apply.\n\nDex is an AI recruiter agent that helps you run your job search. Tell Dex your stack, seniority, and what you want to build. We will manage your applications and surface other opportunities that are a fit.\n\nThe role\n\nMost AI platforms assume reliable internet, boundless cloud spend, and managed hyperscaler services to absorb failure. This team builds sovereign AI infrastructure that runs frontier models inside customer-controlled, on-premise, and air-gapped environments for defence, intelligence, and regulated enterprises. Backed by more than $70M from tier-one global investors, they make frontier AI work where failure is critical and external connectivity is zero.\n\nYou will sit directly between data engineering and platform engineering to ensure the data pipelines and services underpinning their platform are reproducible, observable, and instantly recoverable. This is not an analytics engineering role or an internal dashboard maintenance job. It is a systems-level reliability seat dedicated to building automated CI/CD, self-healing orchestration, and deterministic recovery into environments with no managed cloud safety net.\n\nThe work\n\nBuild declarative GitOps and CI/CD workflows for data apps, pipelines, configuration, and database migrations with built-in validation, promotion, and automated rollbacks.\nDevelop reusable platform tooling for idempotent scheduling, bounded retries, checkpoints, safe replay, and automated backfills across orchestration engines.\nOperate and harden stateful systems like PostgreSQL and Kafka inside isolated enclaves, managing backups, secrets, and least-privilege network access without breaching enclave boundaries.\nDefine, measure, and alert against data freshness, completeness, and latency targets while turning operational incident findings into permanent platform automation.\nDesign and execute recovery drills for interrupted data processing, corrupted state, and failed upgrades in disconnected environments.\n\nWhat You Bring\n\nDemonstrated track record owning production reliability and operational health for distributed data platforms, not just writing pipeline transforms.\nDeep hands-on experience with Kubernetes, Linux internals, container runtimes, and declarative delivery tooling such as Argo CD or Helm.\nProduction experience operating, migrating, and recovering stateful systems (such as PostgreSQL or Kafka) under strict access controls.\nStrong systems scripting in Python and Shell, paired with SQL fluency for debugging state, latency, and pipeline failures.\nAbility to work hybrid in the London office at least 3 days a week, with citizenship meeting UK defence and national security clearance eligibility requirements.\n\nWhy apply through Dex\n\nSovereign AI and defence-grade platform roles are rare, heavily filtered, and hard to assess from standard job descriptions. Applying through Dex bypasses the opaque application queue and connects you directly with the engineers operating these environments. We brief you on the operational constraints, clearance nuances, and architectural reality before you commit to an interview process.\n\nIf you're interested, sign up to Dex to apply - https://meetdex.ai/job-listing?job_id=904b107c-0029-4bea-8795-22d1313d729b&utm_source=linkedin&utm_medium=job_listing&utm_campaign=xml-feed_promoted-paradigm&utm_content=swe\n\nAs part of the recruitment process at Dex, we process your personal data in accordance with our Privacy Notice for Job Applicants. This notice explains how and why your data is collected and used, and how you can contact us if you have any concerns.\n\nShow more\n\nShow less\n\nSeniority level\n\nMid-Senior level\n\nEmployment type\n\nFull-time\n\nIndustries\n\nSoftware Development",
-      "salary_source": "description"
-    }
-  ]
+  "new_jobs": []
 }
