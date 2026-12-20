@@ -1,12 +1,6 @@
 # 🔥 LinkedIn — Data Engineering Roles
-*Last updated: 2026-12-20 11:56 UTC*
+*Last updated: 2026-12-20 12:43 UTC*
 
-**2 new role(s)** since last run · 5 total in last 3h
+**0 new role(s)** since last run · 5 total in last 3h
 
-### [Principal Data Engineer](https://www.linkedin.com/jobs/view/4487311711/) — ENSEK
-- 📍 **Location:** United Kingdom
-- 🕒 **Posted:** 2026-12-20
-
-### [Data Engineer](https://www.linkedin.com/jobs/view/4503609362/) — Talemexa
-- 📍 **Location:** United Kingdom
-- 🕒 **Posted:** 2026-12-20
+No new roles since the last run.
