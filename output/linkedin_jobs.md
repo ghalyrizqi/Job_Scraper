@@ -1,12 +1,16 @@
 # 🔥 LinkedIn — Data Engineering Roles
-*Last updated: 2026-12-20 15:33 UTC*
+*Last updated: 2026-12-20 16:38 UTC*
 
-**2 new role(s)** since last run · 4 total in last 3h
+**3 new role(s)** since last run · 6 total in last 3h
 
-### [Analytics Engineer](https://www.linkedin.com/jobs/view/4479893224/) — Prolific
+### [Senior Data Engineer](https://www.linkedin.com/jobs/view/4471600992/) — Raytheon UK
+- 📍 **Location:** City Of London, England, United Kingdom
+- 🕒 **Posted:** 2026-12-20
+
+### [Lead Data Engineer](https://www.linkedin.com/jobs/view/4345504464/) — Kainos
 - 📍 **Location:** London, England, United Kingdom
 - 🕒 **Posted:** 2026-12-20
 
-### [Data Architect](https://www.linkedin.com/jobs/view/4272840718/) — Kainos
+### [Market Data Engineer](https://www.linkedin.com/jobs/view/4461963328/) — Millennium
 - 📍 **Location:** London, England, United Kingdom
 - 🕒 **Posted:** 2026-12-20
