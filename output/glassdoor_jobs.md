@@ -1,18 +1,25 @@
 # 🟩 Glassdoor — Data Engineering Roles
-*Last updated: 2026-12-21 18:07 UTC*
+*Last updated: 2026-12-21 19:07 UTC*
 
-**2 new role(s)** since last run · 2 total in last 24h
+**3 new role(s)** since last run · 5 total in last 24h
 
-### [Data Engineer – Consulting Enablement](https://www.glassdoor.co.uk/job-listing/j?jl=1010359890110) — IWSR
-- 📍 **Location:** London, England, UK
-- 💰 **Salary:** £68k–£88k/yr
+### [Big Data Engineer](https://www.glassdoor.co.uk/job-listing/j?jl=1010359945380) — GE-Solution Ltd
+- 📍 **Location:** Brentford, England, UK
+- 💰 **Salary:** £55k–£56k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-21
 
-### [Genomics Data Operations Engineer](https://www.glassdoor.co.uk/job-listing/j?jl=1010359873233) — Genomics
+### [Analytics Engineering Lead](https://www.glassdoor.co.uk/job-listing/j?jl=1010359968825) — Data Idols
 - 📍 **Location:** London, England, UK
-- 💰 **Salary:** £29k–£41k/yr
+- 💰 **Salary:** £80k–£90k/yr
+- **Work mode:** Remote in-state eligible
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-21
+
+### [Lead Data Architect](https://www.glassdoor.co.uk/job-listing/j?jl=1010359962956) — Sky
+- 📍 **Location:** London, England, UK
+- 💰 **Salary:** £75k–£87k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-21
