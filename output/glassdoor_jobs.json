@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-21 20:07 UTC",
+  "scraped_at": "2026-12-21 21:00 UTC",
   "total": 6,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "GE-Solution Ltd",
@@ -42,25 +42,6 @@
       "ats": "Glassdoor"
     },
     {
-      "company": "Elgin",
-      "title": "Data Engineer",
-      "location": "London, England, UK",
-      "remote_query": false,
-      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010359984721",
-      "direct_url": "",
-      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE1417886.htm",
-      "date_posted": "2026-12-21",
-      "description": "",
-      "salary": "£60k–£96k/yr",
-      "salary_source": "estimated",
-      "salary_currency": "GBP",
-      "job_type": "",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Glassdoor"
-    },
-    {
       "company": "Genomics",
       "title": "Genomics Data Operations Engineer",
       "location": "London, England, UK",
@@ -74,6 +55,25 @@
       "salary_source": "estimated",
       "salary_currency": "GBP",
       "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Glassdoor"
+    },
+    {
+      "company": "Elgin",
+      "title": "Data Engineer",
+      "location": "London, England, UK",
+      "remote_query": false,
+      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010359984721",
+      "direct_url": "",
+      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE1417886.htm",
+      "date_posted": "2026-12-21",
+      "description": "",
+      "salary": "£60k–£96k/yr",
+      "salary_source": "estimated",
+      "salary_currency": "GBP",
+      "job_type": "",
       "is_remote": false,
       "work_arrangement": "On-site",
       "emails": "",
@@ -118,25 +118,5 @@
       "ats": "Glassdoor"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Elgin",
-      "title": "Data Engineer",
-      "location": "London, England, UK",
-      "remote_query": false,
-      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010359984721",
-      "direct_url": "",
-      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE1417886.htm",
-      "date_posted": "2026-12-21",
-      "description": "",
-      "salary": "£60k–£96k/yr",
-      "salary_source": "estimated",
-      "salary_currency": "GBP",
-      "job_type": "",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Glassdoor"
-    }
-  ]
+  "new_jobs": []
 }
