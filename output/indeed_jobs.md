@@ -1,6 +1,10 @@
 # 🟦 Indeed — Data Engineering Roles
-*Last updated: 2026-12-21 16:07 UTC*
+*Last updated: 2026-12-21 17:07 UTC*
 
-**0 new role(s)** since last run · 0 total in last 24h
+**1 new role(s)** since last run · 1 total in last 24h
 
-No new roles since the last run.
+### [Genomics Data Operations Engineer](https://uk.indeed.com/viewjob?jk=97add55b62663915) — Genomics
+- 📍 **Location:** London, ENG, UK
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-21
