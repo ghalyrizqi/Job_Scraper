@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-21 21:44 UTC",
+  "scraped_at": "2026-12-21 22:40 UTC",
   "total": 8,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "GE-Solution Ltd",
@@ -156,25 +156,5 @@
       "ats": "Indeed"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Lazard",
-      "title": "Senior Quantitative Data Engineer",
-      "location": "London, ENG, UK",
-      "remote_query": false,
-      "url": "https://uk.indeed.com/viewjob?jk=e49111fdcc89087e",
-      "direct_url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6667",
-      "company_url": "https://uk.indeed.com/cmp/Lazard",
-      "date_posted": "2026-12-21",
-      "description": "London, United Kingdom (On-site)\n\n**Job Description**\n-------------------\n\nLazard is one of the world’s preeminent financial advisory and asset management firms. **Our people and culture make the difference**. While global in presence and reach, ours is a close, collaborativecommunity of just over 3,000 professionals. Lazard is a place of continuous knowledge sharing, skill development and relationship building, where professionals grow and succeed together. Our entrepreneurial culture, flat structure and embrace of individual differences, allow creative ideas, original concepts, and unique perspectives to drive our business forward — and for careers to take flight.\n\nMany of the world’s leading investors — from individuals to institutions across the globe — have entrusted Lazard Asset Management. We pride ourselves in uncovering the best investment opportunities for our clients. The purpose of our asset management business is to help our clients invest for the future — whether it’s for retirement, to grow and preserve inter-generational wealth, or to benefit the organizations that make our world smarter, healthier and more sustainable.\n\n**Role Profile:**\n\nLazard Asset Management's Advantage Quantitative Equity team is hiring a Senior Quantitative Data Engineer to take ownership of the quality, reliability, and usability of the quantitative datasets that power our research and production investment workflows. These datasets are the direct inputs to factor models, risk models, alpha signals, backtests, and live portfolio construction - data quality here has real investment consequences.\n\nThis is a hands-on, senior role. You will take over our existing datasets, some of which need care and attention, and make sure they are in standard, consistent forms. You will extend and improve our history (longer coverage, higher frequency) and expand the data we have.\n\nYou will also build the automated validation, monitoring, and investigation tooling that keeps our data reliable. The goal is a durable suite of programmatic solutions that lets you and the rest of the team detect, diagnose, and resolve issues quickly.\n\nThe role combines data analysis and data engineering. You will be a data specialist who can also model datasets, design and improve tables and schemas, work directly with our databases, and build the pipelines that load and maintain them. You will join our London team and work closely with our team in the Boston and New York offices. The team is small and the work is consequential, with short feedback loops and close collaboration with our quantitative researchers and portfolio managers.\n\nThis role requires substantial hands-on experience with quantitative financial data in an investment setting - vendor feeds, time-series datasets, and the data quality problems specific to systematic investing. Candidates without that background are unlikely to be a fit.\n\n**We'll trust you to:**\n\n* Own quant datasets (market data, fundamentals, corporate actions, identifiers/reference data) end to end: their structure, lineage, known quirks, and intended use in research and production. It is on you to make sure the data is fit for use and that data projects keep moving.\n* Assess the current state of our datasets, prioritise remediation, and make incremental improvements to existing tables and databases, including restructuring them where needed.\n* Model and design datasets: choose the right grain, keys, and history handling (e.g. slowly changing reference data vs. daily time series, point-in-time / as-known storage), and implement those designs in our databases.\n* Extend and enrich datasets: longer history, higher frequency (e.g. monthly to daily), additional coverage.\n* Onboard new datasets end to end: profiling, schema/coverage validation, identifier mapping and normalisation, cross-source reconciliation, documentation, and support for productionisation.\n* Build and maintain automated data validation and monitoring (completeness, timeliness, duplication, outliers, stale/missing series, mapping breaks), with clear quality metrics and dashboards - implemented in code, not spreadsheets.\n* Build investigation tools and reusable libraries that let you and the team diagnose data issues quickly and self-serve on data questions.\n* Investigate data anomalies affecting research or production output: triage, isolate root cause, quantify impact, coordinate remediation, and write the code that prevents recurrence.\n* Build and maintain data pipelines and DAGs - ingestion, transformation, backfills, and reruns - and collaborate with quant developers to harden and operationalise them.\n* Act as the primary point of contact with data vendors on issues affecting your datasets; evaluate new sources and vendor changes.\n* Set and maintain conventions for dataset documentation, quality standards, and operational runbooks across the data ecosystem.\n* Use AI tools effectively in your work - for coding, investigating issues, and detecting anomalies.\n  \n\n**You'll need to have:**\n\n  \n\n* Bachelor's degree in a quantitative discipline (e.g., Statistics, Mathematics, Economics, Finance, Computer Science) or equivalent practical experience.\n* Typically 7+ years of relevant experience, working with quantitative financial data at an investment firm - e.g., a quantitative asset manager, systematic hedge fund, or other buy-side environment.\n* Hands-on experience with several core dataset types - prices/returns, fundamentals, corporate actions, security master / reference data, factor data, risk model inputs - from at least two major vendors such as Bloomberg, Refinitiv/LSEG, S&P/Compustat, FactSet, MSCI, or ICE.\n* Solid understanding of the data quality challenges specific to systematic investing: point-in-time correctness, survivorship bias, staleness, partial trading days, identifier changes (CUSIP/ISIN/SEDOL/ticker), and corporate action adjustments.\n* Experience reconciling across sources and managing vendor schema/definition changes",
-      "salary": "",
-      "salary_source": "",
-      "salary_currency": "",
-      "job_type": "",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Indeed"
-    }
-  ]
+  "new_jobs": []
 }
