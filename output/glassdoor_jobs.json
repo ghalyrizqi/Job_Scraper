@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-21 21:00 UTC",
-  "total": 6,
-  "new_count": 0,
+  "scraped_at": "2026-12-21 21:45 UTC",
+  "total": 7,
+  "new_count": 1,
   "jobs": [
     {
       "company": "GE-Solution Ltd",
@@ -55,6 +55,25 @@
       "salary_source": "estimated",
       "salary_currency": "GBP",
       "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Glassdoor"
+    },
+    {
+      "company": "Lazard",
+      "title": "Senior Quantitative Data Engineer",
+      "location": "London, England, UK",
+      "remote_query": false,
+      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010359790275",
+      "direct_url": "",
+      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE5784.htm",
+      "date_posted": "2026-12-21",
+      "description": "",
+      "salary": "£70k–£95k/yr",
+      "salary_source": "estimated",
+      "salary_currency": "GBP",
+      "job_type": "",
       "is_remote": false,
       "work_arrangement": "On-site",
       "emails": "",
@@ -118,5 +137,25 @@
       "ats": "Glassdoor"
     }
   ],
-  "new_jobs": []
+  "new_jobs": [
+    {
+      "company": "Lazard",
+      "title": "Senior Quantitative Data Engineer",
+      "location": "London, England, UK",
+      "remote_query": false,
+      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010359790275",
+      "direct_url": "",
+      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE5784.htm",
+      "date_posted": "2026-12-21",
+      "description": "",
+      "salary": "£70k–£95k/yr",
+      "salary_source": "estimated",
+      "salary_currency": "GBP",
+      "job_type": "",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Glassdoor"
+    }
+  ]
 }
