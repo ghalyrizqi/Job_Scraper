@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-21 20:07 UTC",
+  "scraped_at": "2026-12-21 20:59 UTC",
   "total": 7,
-  "new_count": 2,
+  "new_count": 0,
   "jobs": [
     {
       "company": "ELGIN",
@@ -137,44 +137,5 @@
       "ats": "Indeed"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "ELGIN",
-      "title": "Data Engineer",
-      "location": "London, ENG, UK",
-      "remote_query": false,
-      "url": "https://uk.indeed.com/viewjob?jk=be020a68b746a8d6",
-      "direct_url": "https://t.gohiring.com/h/377b5056f0702305577df28c3ef72181fc987c449987ef1510bbd597eda73f2b?source=Indeed",
-      "company_url": "https://uk.indeed.com/cmp/Elgin",
-      "date_posted": "2026-12-21",
-      "description": "#### **Elgin Values**\n\n**Core behavioural responsibilities for all employees:**\n\n**Agility**\n\nWe Lead with Agility\n\n  \n\n**Integrity**\n\nWe Act with Integrity\n\n  \n\n**Excellence**\n\nWe Empower Excellence\n\n  \n  \nIntegration of our three core values into our employment processes and frameworks allows Elgin to recognise and respect individual employees for their personal contributions to their roles, their colleagues, stakeholders, and to the renewable energy sector. Our values are paramount to the culture we seek to create.\n\n#### **Job Description**\n\nWe are looking for a Data Engineer with experience in business intelligence and analytics development to join our growing Team.  \n  \nYou will work on the design and development of data collection, storage and integration solutions to support the growing analytical and process automation needs of a green utility.  \n  \nElgin Energy is an entrepreneurial business with a strong culture, pipeline, and future growth trajectory. The company has expanded internationally over the last 12 years with a professional team of engineers, accountants, and lawyers located in its London, Dublin, and Sydney offices. Elgin has a 98% success rate through planning across all its markets. Please visit our website to learn more; www.elgin-energy.com or check out our LinkedIn; https://www.linkedin.com/company/elgin-energy-limited/.\n\n* Design and develop scalable processes to Extract, Transform and Load complex data from different sources and formats.\n* Create reliable and optimised data queries to transform collected data into consolidated, validated and consumable structure for various analytics tools and purposes.\n* Create processes and tools to maintain, monitor and troubleshoot issues with data feeds or data quality.\n* Work closely with stakeholders in a collaborative environment to gather and understand requirements for new data sources to ensure fast and efficient roll out of integrated solutions.\n\n  \n\n#### **Your profile**\n\n* We are looking for candidates with 3-5 years+ experience\n* Solid understanding of relational, non-relational, and multi-dimensional data models and systems.\n* Strong experience in querying, transforming, integrating, and analysing complex data sources using T-SQL, emphasising accuracy, efficiency, and performance.\n* Experience in ETL design, data warehousing, data modelling and data wrangling\n* Extensive knowledge of SQL and database architecture\n* Familiar with cloud-based databases (Azure SQL, Snowflake)\n* Experience designing data management processes and capabilities\n* Knowledge of current data preparation, integration and metadata management tools and techniques\n* Good critical thinking and proven problem-solving abilities\n* Knowledge of .NET Framework and experience programming in C# and/or Visual Basic .NET.\n* Knowledge of XML, JSON, and data collection from Web API.0\n\nElgin Energy is a full-service, utility scale, solar+storage developer bringing projects from origination through development. The company has a portfolio of projects in late-stage development totalling 6GW of solar + 3GW of storage across our three key markets of the UK, Australia, and Ireland.\n\nAs of 2022, Elgin Energy agreed to sell the UK’s largest solar PV transaction to date consisting of a portfolio of 12 projects with a combined capacity of 519MW of projects including 70MW of collocated energy storage capacity to Scottish Power Renewables (UK) Limited, a wholly-owned subsidiary of global utility Iberdrola Group.\n\nIn 2021, Elgin Energy secured financing with Berenberg Green Energy Fund for the development of solar PV projects totalling 1.36GW in the UK and Ireland and also raised £25 million via Focus Capital Partners to fund its growth strategy across its core markets. In 2020, the company partnered, in separate transactions, with both Foresight Group and Metka-EGN in relation to two portfolios to deliver a total of 276MW of UK solar development projects and was successful with two Irish solar projects in Ireland’s first solar auction, RESS-1 – Renewable Energy Support Scheme (RESS). In addition to the above, Elgin Energy delivered 21 solar projects, totalling 230MW, before the UK Government’s Renewables Obligation (ROCs) scheme ended in 2017.\n\nElgin Energy works with long-term strategic partners to deliver projects to the energization and provides asset management services through their operational life. The company has expanded internationally over the last 12 years with a professional team of engineers, accountants, and lawyers located in its London, Dublin, and Sydney offices. Elgin has a 98% success rate through planning across all its markets.",
-      "salary": "",
-      "salary_source": "",
-      "salary_currency": "",
-      "job_type": "",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Indeed"
-    },
-    {
-      "company": "Spectrum Life",
-      "title": "Data Engineer",
-      "location": "Remote, UK",
-      "remote_query": true,
-      "url": "https://uk.indeed.com/viewjob?jk=12549ec36b3165ec",
-      "direct_url": "https://t.gohiring.com/h/535339ff069a9f96b3954749e3a03d8baad79e1bccf544b1898185f003d50cbf?source=Indeed",
-      "company_url": "https://uk.indeed.com/cmp/Spectrum-Life",
-      "date_posted": "2026-12-21",
-      "description": "#### **About us:**\n\nSpectrum.Life is a whole-of-health digital partner that guides organisations and their people to thrive, with connected mental health at the centre of what we do. We deliver clinically backed digital health, mental health and wellbeing to insurers, employers and education providers across the UK and Ireland, Australia and the Gulf. Formal tenders are a significant route to market, particularly with insurers, universities and public sector buyers, and through our reseller partners.  \n  \nOur HealthTech delivers digital transformation for Insurers, Educators and Employers through Co-creation or seamlessly integrated out-of-the-box solutions, that decrease digital fragmentation and engage, empower, and transform their people’s lives.  \n  \nEstablished in 2018 by Stuart McGoldrick and Stephen Costello, Spectrum.Life provides services internationally to over 7.2m insurance members, 3,000 corporate clients, 60 universities and 650,000 university students. Spectrum.Life currently employs over 450 people.  \n  \nOur vision is to change and save as many lives as possible.\n\n#### **Role Brief:**\n\nEvery clinical decision, outcome measure and client report at Spectrum.Life depends on data that people can trust. As a Data Engineer, you'll design, build and maintain the AWS data infrastructure behind it. Your work helps our clinicians, analysts and data scientists see what's working, so more people get the right care at the right time.  \nYou'll work closely with data scientists, analysts and the wider tech team to keep data flowing reliably and securely across the organisation. You'll also use AI tools to work faster and smarter, with the care that health data demands.\n\n#### **Responsibilities:**\n\n* **Build pipelines.** Design, build and maintain scalable data pipelines and ETL/ELT processes on AWS, optimised for performance and cost-efficiency.\n* **Collaborate.** Work with data, analytics and the wider tech team to understand data requirements and deliver solutions.\n* **Protect data quality.** Ensure data quality and integrity through validation, monitoring and cleansing.\n* **Safeguard sensitive information.** Implement data governance and security measures that protect confidential health information.\n* **Keep pipelines on time.** Monitor and troubleshoot scheduled pipelines and extracts, so they're delivered on time and meet SLAs.\n* **Support insight.** Support BI and reporting solutions built on the AWS analytics stack, and handle data requests, including validation and ad-hoc queries.\n* **Document clearly.** Develop and maintain documentation of data processes, workflows and data dictionaries.\n* **Use AI well.** Use AI and LLM tools to accelerate development, testing, data quality checks and documentation.\n* Take on other duties in line with the role and your capability.\n\n#### **Requirements:**\n\n* 2–3 years or more of experience as a Data Engineer or in a similar role.\n* Strong SQL, including data modelling, performance tuning and database management concepts.\n* Strong Python for data processing and automation.\n* Hands-on experience with the AWS data and BI stack (for example S3, Glue, Redshift and Athena).\n* Experience building and orchestrating ETL/ELT pipelines and working with data warehousing solutions.\n* Excellent problem-solving skills and attention to detail.\n* Strong communication and collaboration skills.\n\n#### **Desirable:**\n\n* Experience using or integrating AI and LLM tools in data workflows, such as automated documentation, data quality checks or query generation.\n* A certification in data engineering or a related field.\n* Experience with Jira and agile methodologies.\n* Experience supporting BI and reporting tools such as Power BI or Tableau.\n* Experience in healthcare or other privacy-regulated environments.\n\n#### **What are the benefits of working at SPECTRUM.LIFE?**\n\n* Full-time permanent contract\n* Competitive salary, commensurate with experience\n* Remote working available\n* Continuous professional development and training opportunities\n* 24/7 EAP and a wide range of health and wellbeing supports\n* 25 days of Annual Leave\n* Extensive list of employee perks and benefits: https://app.box.com/s/zo4f2ipvf5gsnfnbhe0w2439zqk4rdhn",
-      "salary": "",
-      "salary_source": "",
-      "salary_currency": "",
-      "job_type": "fulltime",
-      "is_remote": true,
-      "work_arrangement": "Remote in-state eligible",
-      "emails": "",
-      "ats": "Indeed"
-    }
-  ]
+  "new_jobs": []
 }
