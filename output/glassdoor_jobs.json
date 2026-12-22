@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-22 12:50 UTC",
+  "scraped_at": "2026-12-22 14:07 UTC",
   "total": 10,
-  "new_count": 2,
+  "new_count": 0,
   "jobs": [
     {
       "company": "IWSR",
@@ -80,25 +80,6 @@
       "ats": "Glassdoor"
     },
     {
-      "company": "ARIA",
-      "title": "Data Engineering lead",
-      "location": "London, England, UK",
-      "remote_query": false,
-      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010360693528",
-      "direct_url": "",
-      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE10482311.htm",
-      "date_posted": "2026-12-22",
-      "description": "",
-      "salary": "£95k/yr",
-      "salary_source": "direct_data",
-      "salary_currency": "GBP",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Glassdoor"
-    },
-    {
       "company": "Lazard",
       "title": "Senior Quantitative Data Engineer",
       "location": "London, England, UK",
@@ -156,6 +137,25 @@
       "ats": "Glassdoor"
     },
     {
+      "company": "ARIA",
+      "title": "Data Engineering lead",
+      "location": "London, England, UK",
+      "remote_query": false,
+      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010360693528",
+      "direct_url": "",
+      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE10482311.htm",
+      "date_posted": "2026-12-22",
+      "description": "",
+      "salary": "£95k/yr",
+      "salary_source": "direct_data",
+      "salary_currency": "GBP",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Glassdoor"
+    },
+    {
       "company": "Data Idols",
       "title": "Analytics Engineering Lead",
       "location": "London, England, UK",
@@ -194,44 +194,5 @@
       "ats": "Glassdoor"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "ARIA",
-      "title": "Data Engineering lead",
-      "location": "London, England, UK",
-      "remote_query": false,
-      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010360693528",
-      "direct_url": "",
-      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE10482311.htm",
-      "date_posted": "2026-12-22",
-      "description": "",
-      "salary": "£95k/yr",
-      "salary_source": "direct_data",
-      "salary_currency": "GBP",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Glassdoor"
-    },
-    {
-      "company": "Sky",
-      "title": "Lead Data Architect",
-      "location": "London, England, UK",
-      "remote_query": false,
-      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010359962956",
-      "direct_url": "",
-      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE3903.htm",
-      "date_posted": "2026-12-22",
-      "description": "",
-      "salary": "£75k–£87k/yr",
-      "salary_source": "estimated",
-      "salary_currency": "GBP",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Glassdoor"
-    }
-  ]
+  "new_jobs": []
 }
