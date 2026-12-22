@@ -1,16 +1,13 @@
 # 🔥 LinkedIn — Data Engineering Roles
-*Last updated: 2026-12-22 08:33 UTC*
+*Last updated: 2026-12-22 09:31 UTC*
 
-**3 new role(s)** since last run · 6 total in last 3h
+**2 new role(s)** since last run · 8 total in last 3h
 
-### [Data Engineer](https://www.linkedin.com/jobs/view/4504438350/) — Harnham
-- 📍 **Location:** London, England, United Kingdom
-- 🕒 **Posted:** 2026-12-22
-
-### [Data Engineer (Remote)](https://www.linkedin.com/jobs/view/4503949761/) — Crewlia
+### [Data Engineer](https://www.linkedin.com/jobs/view/4503165201/) — Netrolynx AI
 - 📍 **Location:** United Kingdom
+- 💰 **Salary:** £80k–£130k/yr
 - 🕒 **Posted:** 2026-12-22
 
-### [Data Engineer](https://www.linkedin.com/jobs/view/4503176213/) — Kennedy Pearce Consulting
+### [AI Data Engineer](https://www.linkedin.com/jobs/view/4504429646/) — Hyqoo
 - 📍 **Location:** London Area, United Kingdom
 - 🕒 **Posted:** 2026-12-22
