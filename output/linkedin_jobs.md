@@ -1,19 +1,29 @@
 # 🔥 LinkedIn — Data Engineering Roles
-*Last updated: 2026-12-22 12:50 UTC*
+*Last updated: 2026-12-22 14:59 UTC*
 
-**3 new role(s)** since last run · 21 total in last 3h
+**6 new role(s)** since last run · 15 total in last 3h
 
-### [Data Engineering lead](https://www.linkedin.com/jobs/view/4504450475/) — Advanced Research + Invention Agency (ARIA)
+### [Senior Data Engineer](https://www.linkedin.com/jobs/view/4501187683/) — CreateFuture
 - 📍 **Location:** London, England, United Kingdom
-- 💰 **Salary:** £95k/yr
 - 🕒 **Posted:** 2026-12-22
 
-### [Data Engineer](https://www.linkedin.com/jobs/view/4503182955/) — Maxwell Bond
-- 📍 **Location:** United Kingdom
-- 💰 **Salary:** £480/day
+### [Data Engineer](https://www.linkedin.com/jobs/view/4498536267/) — G.Digital
+- 📍 **Location:** Greater London, England, United Kingdom
 - 🕒 **Posted:** 2026-12-22
 
-### [Data Engineer](https://www.linkedin.com/jobs/view/4504446858/) — Talemexa
+### [Staff Analytics Engineer](https://www.linkedin.com/jobs/view/4407608077/) — Taptap Send
+- 📍 **Location:** London, England, United Kingdom
+- 🕒 **Posted:** 2026-12-22
+
+### [Data Engineer - Level 5 Coach - Talent Pool](https://www.linkedin.com/jobs/view/4487045112/) — Corndel
+- 📍 **Location:** London, England, United Kingdom
+- 🕒 **Posted:** 2026-12-22
+
+### [Data Architect](https://www.linkedin.com/jobs/view/4505418009/) — Bestway Group
+- 📍 **Location:** London Area, United Kingdom
+- 🕒 **Posted:** 2026-12-22
+
+### [Senior Software Engineer, Analytics Engineering](https://www.linkedin.com/jobs/view/4464335058/) — JD Power
 - 📍 **Location:** United Kingdom
-- 💰 **Salary:** £725/day
+- 💰 **Salary:** $100K - $130K
 - 🕒 **Posted:** 2026-12-22
