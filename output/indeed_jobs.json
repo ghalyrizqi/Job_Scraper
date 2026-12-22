@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-22 14:59 UTC",
+  "scraped_at": "2026-12-22 15:56 UTC",
   "total": 9,
   "new_count": 0,
   "jobs": [
@@ -61,6 +61,25 @@
       "ats": "Indeed"
     },
     {
+      "company": "GE-Solution Ltd",
+      "title": "Big Data Engineer",
+      "location": "Brentford, ENG, UK",
+      "remote_query": false,
+      "url": "https://uk.indeed.com/viewjob?jk=4ffacff6f3f513ac",
+      "direct_url": "",
+      "company_url": "https://uk.indeed.com/cmp/Ge--solution-Ltd",
+      "date_posted": "2026-12-21",
+      "description": "**GE-SOLUTIONS LIMITED – Big Data Engineer**\n\n**Key Duties and Responsibilities**\n\n* Design, develop and maintain scalable data pipelines and big data solutions.\n* Develop and automate ETL processes to integrate data from multiple sources.\n* Design and maintain data warehouses, data lakes and cloud-based platforms.\n* Process and transform large datasets using Python, SQL and big data technologies.\n* Ensure data accuracy, integrity, security and reliability.\n* Optimise database performance, data storage and processing efficiency.\n* Monitor, troubleshoot and resolve data pipeline and system issues.\n* Conduct testing, code reviews and deployment of data engineering solutions.\n* Collaborate with technical teams and clients to meet business requirements.\n* Maintain technical documentation and implement continuous system improvements.\n\n**Skills, Experience and Qualifications**\n\n* Bachelor’s degree in Computer Science, Information Technology, Data Engineering or a related field, or equivalent professional experience.\n* Relevant experience in big data engineering, data integration and database management.\n* Strong programming skills in Python, SQL and Scala.\n* Experience with big data technologies such as Apache Spark, Hadoop and Kafka.\n* Knowledge of cloud platforms such as AWS, Microsoft Azure or Google Cloud.\n* Experience in developing ETL pipelines, data warehouses and data lakes.\n* Strong analytical, troubleshooting and problem-solving skills.\n* Good understanding of data security, governance and performance optimisation.\n* Effective communication, teamwork and technical documentation skills.\n\n**SALARY : 55,000 PER ANNUM**\n\n**FULL TIME**\n\nPay: £55,000.00-£56,000.00 per year\n\nWork Location: In person",
+      "salary": "£55k–£56k/yr",
+      "salary_source": "direct_data",
+      "salary_currency": "GBP",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Indeed"
+    },
+    {
       "company": "IWSR",
       "title": "Data Engineer",
       "location": "London, ENG, UK",
@@ -92,25 +111,6 @@
       "salary": "",
       "salary_source": "",
       "salary_currency": "",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Indeed"
-    },
-    {
-      "company": "GE-Solution Ltd",
-      "title": "Big Data Engineer",
-      "location": "Brentford, ENG, UK",
-      "remote_query": false,
-      "url": "https://uk.indeed.com/viewjob?jk=4ffacff6f3f513ac",
-      "direct_url": "",
-      "company_url": "https://uk.indeed.com/cmp/Ge--solution-Ltd",
-      "date_posted": "2026-12-21",
-      "description": "**GE-SOLUTIONS LIMITED – Big Data Engineer**\n\n**Key Duties and Responsibilities**\n\n* Design, develop and maintain scalable data pipelines and big data solutions.\n* Develop and automate ETL processes to integrate data from multiple sources.\n* Design and maintain data warehouses, data lakes and cloud-based platforms.\n* Process and transform large datasets using Python, SQL and big data technologies.\n* Ensure data accuracy, integrity, security and reliability.\n* Optimise database performance, data storage and processing efficiency.\n* Monitor, troubleshoot and resolve data pipeline and system issues.\n* Conduct testing, code reviews and deployment of data engineering solutions.\n* Collaborate with technical teams and clients to meet business requirements.\n* Maintain technical documentation and implement continuous system improvements.\n\n**Skills, Experience and Qualifications**\n\n* Bachelor’s degree in Computer Science, Information Technology, Data Engineering or a related field, or equivalent professional experience.\n* Relevant experience in big data engineering, data integration and database management.\n* Strong programming skills in Python, SQL and Scala.\n* Experience with big data technologies such as Apache Spark, Hadoop and Kafka.\n* Knowledge of cloud platforms such as AWS, Microsoft Azure or Google Cloud.\n* Experience in developing ETL pipelines, data warehouses and data lakes.\n* Strong analytical, troubleshooting and problem-solving skills.\n* Good understanding of data security, governance and performance optimisation.\n* Effective communication, teamwork and technical documentation skills.\n\n**SALARY : 55,000 PER ANNUM**\n\n**FULL TIME**\n\nPay: £55,000.00-£56,000.00 per year\n\nWork Location: In person",
-      "salary": "£55k–£56k/yr",
-      "salary_source": "direct_data",
-      "salary_currency": "GBP",
       "job_type": "fulltime",
       "is_remote": false,
       "work_arrangement": "On-site",
