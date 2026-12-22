@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-22 15:56 UTC",
-  "total": 9,
-  "new_count": 0,
+  "scraped_at": "2026-12-22 17:05 UTC",
+  "total": 8,
+  "new_count": 1,
   "jobs": [
     {
       "company": "Aria",
@@ -42,6 +42,25 @@
       "ats": "Indeed"
     },
     {
+      "company": "Blink - The Employee App",
+      "title": "Analytics Engineer",
+      "location": "London, ENG, UK",
+      "remote_query": false,
+      "url": "https://uk.indeed.com/viewjob?jk=bfc0bfe4a4f5b682",
+      "direct_url": "https://apply.workable.com/j/3EE82E61CD",
+      "company_url": "https://uk.indeed.com/cmp/Blink---the-Employee-App",
+      "date_posted": "2026-12-22",
+      "description": "**London (in office 3 days/ week)**  \n**Product and Engineering**  \n**Reporting to our CISO**\n\nWe're not just closing the digital divide; we're reconnecting distributed organisations, enabling seamless communication, and re-engaging employees like never before. Blink, a mobile-first employee experience platform, puts everything employees need right in their hands. With teams in Boston, London, and Sydney, we're making waves worldwide, partnering with industry leaders like Domino's, JD Sports and McDonald's.\n\n### **The Role**\n\nAs a data engineer, you will be the bridge between data infrastructure and analytics. You’ll own how raw data is turned into trusted, well-modelled datasets that power decision-making. This means building and optimizing dbt models, defining core business metrics, establishing data quality standards and collaborating closely with our BI team and stakeholders.\n\nInitially, it’s likely you’ll own these things end-to-end, but over time we’ll build a team around you. While your focus is the modelling layer, this is a scaleup environment and you'll need to be versatile - comfortable influencing upstream data design and pragmatically solving problems across the data stack.\n\n### **Key Responsibilities:**\n\n* Build, maintain, and optimise data transformations, models, and pipelines in dbt (or equivalent) - including testing, documentation, and version control.\n* Define, own, and monitor business metrics and models (e.g. dimension tables, slowly changing dimensions, aggregates).\n* Collaborate with analysts, BI users, data scientists, and business stakeholders to translate data requirements into reliable data products (tables, views, metrics).\n* Ensure data quality, consistency, and observability (tests, monitoring, alerting).\n* Optimise SQL queries and transformations for performance in your data warehouse / lakehouse environment.\n* Support or own CI/CD workflows around analytics (e.g. git, reviews, deployment of transformation code).\n* Build or maintain upstream data pipelines or ingestion processes when required\n\n  \n**Requirements**  \n\n### **About you:**\n\n* Strong proficiency in SQL - writing and optimizing complex queries, joins, window functions, performance tuning.\n* Experience with dbt (or equivalent) - building models, tests, documentation, version control.\n* Understanding of data warehousing concepts (star schemas, snowflake, slowly changing dimensions, partitioning, clustering).\n* Experience working in a modern data stack (e.g. BigQuery, Snowflake, Redshift, Databricks, etc.)\n* Comfortable working downstream (with BI/analytics users) and upstream (pipelines, ingestion) contexts.\n* Familiarity with BI tools (we use Thoughtspot and Power BI).\n* Proficient in Python.\n* Solid software engineering skills, including version control, testing, and CI/CD.\n* Versatile and adaptable - comfortable working across the stack and able to rapidly learn new tools and solve novel problems.\n* You are a great communicator, equally comfortable engaging with technical and non-technical stakeholders\n* Experience in a lean or startup environment is a plus.\n\n  \n**Benefits**  \n\n### **Why Blink?**\n\nYou will have the opportunity to be part of something impactful, large-scale, and meaningful. Most importantly, you’ll work for a company with a strong purpose, with an ambitious and supportive team embarking on a journey most start-ups can only dream of! Shape the direction of data engineering at Blink from the ground up. Work in a lean, collaborative team with high autonomy and impact, helping to unlock the value of unique, high-quality datasets.\n\nBenefits include:\n\n* Competitive salary.\n* Stock options on starting and additional high performer grants annually!\n* 25 days’ leave + public holidays.\n* Additional time off between Christmas and New Year.\n* Private healthcare with AXA.\n* 3% employer pension contribution when you contribute 5%.\n* Cycle to Work scheme.\n* Social events (lunches, breakfasts, nights out).\n* Enhanced parental leave.\n\n*At Blink, we're committed to creating an inclusive and diverse culture where our people feel they truly belong. We value and respect individual differences, so all applications will receive fair and equal consideration without regard to ethnicity, religion, gender, gender identity or expression, sexual orientation, nationality, disability or age.*",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "",
+      "job_type": "",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Indeed"
+    },
+    {
       "company": "Freshfields",
       "title": "Knowledge & Legal Data Engineer",
       "location": "London, ENG, UK",
@@ -73,44 +92,6 @@
       "salary": "£55k–£56k/yr",
       "salary_source": "direct_data",
       "salary_currency": "GBP",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Indeed"
-    },
-    {
-      "company": "IWSR",
-      "title": "Data Engineer",
-      "location": "London, ENG, UK",
-      "remote_query": false,
-      "url": "https://uk.indeed.com/viewjob?jk=44520f7b128665ce",
-      "direct_url": "https://careers.theiwsr.com/jobs/8925700-data-engineer",
-      "company_url": "https://uk.indeed.com/cmp/Iwsr",
-      "date_posted": "2026-12-21",
-      "description": "**About IWSR**  \nIWSR is the global authority on beverage alcohol data and intelligence, tracking 160+ markets. Brand owners, investors and suppliers across the drinks industry use our data to understand what people drink, where and why. IWSR is now part of WGSN.\n\n**About the Role**  \nWe're hiring a Data Engineer on a four-month fixed term contract to modernise one of our specialist drinks market datasets. The current process has grown well beyond the tools it was built on, and we want to rebuild it as a single documented, tested pipeline on our SQL Server. The work includes rebuilding an existing classification model and adding a new AI step that validates key product data. It suits someone who likes taking a working but manual process and turning it into something robust, repeatable and easy for others to pick up.\n\n**What You'll Do**\n\n* Write down the business rules and data model and get them signed off before building\n* Build the production pipeline on SQL Server under version control, with configurable rules held in maintained tables\n* Rebuild a product classification model with confidence scores, publication rules and a human review loop\n* Build an AI research step using RAG and agentic search that checks and enriches product data, with sources and confidence\n* Write regression tests that reproduce historic outputs and explain every difference\n* Run the pipeline on the 2027 database and fix what the new release breaks\n* Hand over with a runbook and documentation, working alongside the internal team until they can run it independently\n\n**What We're Looking For**\n\n* Expert T-SQL on SQL Server at tens of millions of rows, plus Python for testing and data comparison\n* At least one migration of a spreadsheet-driven process into a tested pipeline\n* Hands-on experience building LLM applications, including RAG or agentic workflows, with evaluation of output accuracy\n* Practical machine learning for classification: training, evaluation and confidence thresholds\n* Data modelling across annual releases, with stable keys and product hierarchies\n* Regression testing and reconciliation, good documentation and Git habits\n* Confidence working with non-technical experts, and pushing back when rules contradict\n\n**Nice to Have**\n\n* Market research or drinks industry data\n* PowerPivot or DAX\n* LangChain, LangGraph or similar agent frameworks\n* AI-assisted coding tools\n\n**Experience**  \n3 to 5 years in data engineering.\n\n**Location & Ways of Working**  \nFixed term contract, full time, February to end of May 2027, employed directly by IWSR. London office three days a week, home the rest. IWSR provides the AI tools you'll need, including model and search access.",
-      "salary": "",
-      "salary_source": "",
-      "salary_currency": "",
-      "job_type": "",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Indeed"
-    },
-    {
-      "company": "Genomics",
-      "title": "Genomics Data Operations Engineer",
-      "location": "London, ENG, UK",
-      "remote_query": false,
-      "url": "https://uk.indeed.com/viewjob?jk=97add55b62663915",
-      "direct_url": "https://jobs.ashbyhq.com/genomics/1ed8a05e-3be0-44da-8bc2-3cad3a511132?utm_source=DzXj8NMGP9",
-      "company_url": "https://uk.indeed.com/cmp/Genomics",
-      "date_posted": "2026-12-21",
-      "description": "**Location:** Oxford or London (Hybrid)\n\n**The Mission: Why We Exist**\n\nGenomics is a science-led transatlantic TechBio combining large-scale genetic and health data with proprietary analytics to accelerate drug discovery and advance predictive, preventative healthcare. We are united by a single vision to help people live longer healthier lives, using the power of genomics.\n\nGenomics aims to help people live longer, healthier lives in two ways: super-charging drug discovery and development for novel treatments with our AI-enabled advanced genetic analytics platform, and by helping people understand their personal risk of common chronic diseases through polygenic risk scores - giving doctors and health systems the chance to get the right people into the right prevention, screening and treatment programmes at the right time.\n\n**Role Purpose**\n\nData is the foundation of everything we do. Our Data Engineering team owns the end-to-end journey of the genomic datasets that power both our commercial products and our internal science – from disease-risk insights that reach real patients, to the discovery of novel therapeutic targets.\n\nAs a Data Engineer in this small, high-impact team, you'll turn large, complex and scientifically consequential datasets into trusted, analysis-ready resources. Your focus will be data transformation, harmonisation and quality control: working within established automated workflows, but bringing the statistical-genetics judgement to know when the numbers don't add up – and the curiosity to find out why.\n\nAs you grow, you'll take on broader work – helping define schemas for new data types and shaping how we expand our genomic data resource. It's a genuine intersection of data engineering, data modelling and genetics, with real scope to develop across both technical and scientific dimensions.\n\n**A Day in the Life**\n\n* **Moving data in:** ingesting large-scale genetic and genomic datasets – GWAS summary statistics, individual-level genotype and phenotype data – through a mix of scripting, automated pipelines and hands-on processing in a Linux environment.\n* **Safeguarding quality:** interpreting QC metrics and diagnostic plots, investigating anomalies, and applying sound scientific judgement to resolve data-quality issues.\n* **Getting the detail right:** configuring workflow parameters and curating dataset metadata so every dataset is correctly represented, fit for scientific use, and clearly described for internal scientists and external customers.\n* **Collaborating:** partnering with software engineers and developers in an agile setting to diagnose pipeline issues, define requirements and continuously improve our ingestion and QC processes.\n* **Growing:** contributing to schema design for new data types and helping expand our genomic data resource alongside science, product and engineering.\n\n**Who You Are**\n\n* Grounded in human statistical genetics, with hands-on experience of GWAS summary statistics and/or large-scale individual-level genotype and phenotype data.\n* Proficient in Python and Unix/Linux, and able to point to real bioinformatics or data-engineering work in a research or commercial setting.\n* Confident reading complex data-quality outputs, and able to use scientific judgement to investigate and resolve issues.\n* Well organised – happy to plan, prioritise and deliver across competing tasks at pace.\n* A strong communicator who works well across multi-disciplinary teams and just as effectively on your own.\n* Educated to BSc or higher in a relevant discipline – bioinformatics, computational biology, human genetics or similar – or with equivalent experience\n\n**Your Package**\n\nWe are committed to providing a transparent, supportive, and rewarding work environment.\n\n### **Compensation & Growth**\n\n* **Competitive Salary**: Salaries are externally benchmarked annually to ensure top-of-market compensation.\n* **Clear Career Path:** A straightforward, open progression framework means you'll always know the path to promotion and how to achieve your next career goal.\n* **Continuous Learning:** Including external courses and a wide library of L&D materials, because your growth is our success.\n\n### **Wellbeing & Time Off**\n\n* **Holiday:** 25 days annual leave, plus bank holidays, plus an extra 3-day company-wide shutdown at year-end.\n* **Financial & Health Security:** Robust benefits including a market-leading pension scheme, comprehensive private health insurance for you and your family with NO excess, critical illness, and life assurance.\n* **Enhanced Leave**: Enhanced paid family leave to support all new parents.\n\n### **Work Environment & Culture**\n\n* **Flexible Working:** Hybrid Working (e.g., From our London, Oxford Office)\n* **Truly Inclusive Time Off:** Our 'Bank Your Bank Holiday' program allows you to exchange public holidays for dates that hold personal or cultural significance to you.\n* **Vibrant Social Culture:** From regular Town Halls and team picnics to organised sports events, our social committee ensures frequent opportunities to connect and celebrate.\n* **Green Commute:** Cycle-to-Work scheme and convenient office locations near major transport hubs.\n\n**Ready to Build the Future?**\n\nIf this opportunity excites you, **apply now!**\n\nWe are dedicated to creating a diverse environment and are proud to be an equal-opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, gender, gender identity or expression, sexual orientation, national origin, genetics, disability, age, or veteran status.\n\n*Genomics politely requests no contact from recruitment agencies. We do not accept speculative CVs from recruitment agencies nor accept the fees associated with them.*",
-      "salary": "",
-      "salary_source": "",
-      "salary_currency": "",
       "job_type": "fulltime",
       "is_remote": false,
       "work_arrangement": "On-site",
@@ -175,5 +156,25 @@
       "ats": "Indeed"
     }
   ],
-  "new_jobs": []
+  "new_jobs": [
+    {
+      "company": "Blink - The Employee App",
+      "title": "Analytics Engineer",
+      "location": "London, ENG, UK",
+      "remote_query": false,
+      "url": "https://uk.indeed.com/viewjob?jk=bfc0bfe4a4f5b682",
+      "direct_url": "https://apply.workable.com/j/3EE82E61CD",
+      "company_url": "https://uk.indeed.com/cmp/Blink---the-Employee-App",
+      "date_posted": "2026-12-22",
+      "description": "**London (in office 3 days/ week)**  \n**Product and Engineering**  \n**Reporting to our CISO**\n\nWe're not just closing the digital divide; we're reconnecting distributed organisations, enabling seamless communication, and re-engaging employees like never before. Blink, a mobile-first employee experience platform, puts everything employees need right in their hands. With teams in Boston, London, and Sydney, we're making waves worldwide, partnering with industry leaders like Domino's, JD Sports and McDonald's.\n\n### **The Role**\n\nAs a data engineer, you will be the bridge between data infrastructure and analytics. You’ll own how raw data is turned into trusted, well-modelled datasets that power decision-making. This means building and optimizing dbt models, defining core business metrics, establishing data quality standards and collaborating closely with our BI team and stakeholders.\n\nInitially, it’s likely you’ll own these things end-to-end, but over time we’ll build a team around you. While your focus is the modelling layer, this is a scaleup environment and you'll need to be versatile - comfortable influencing upstream data design and pragmatically solving problems across the data stack.\n\n### **Key Responsibilities:**\n\n* Build, maintain, and optimise data transformations, models, and pipelines in dbt (or equivalent) - including testing, documentation, and version control.\n* Define, own, and monitor business metrics and models (e.g. dimension tables, slowly changing dimensions, aggregates).\n* Collaborate with analysts, BI users, data scientists, and business stakeholders to translate data requirements into reliable data products (tables, views, metrics).\n* Ensure data quality, consistency, and observability (tests, monitoring, alerting).\n* Optimise SQL queries and transformations for performance in your data warehouse / lakehouse environment.\n* Support or own CI/CD workflows around analytics (e.g. git, reviews, deployment of transformation code).\n* Build or maintain upstream data pipelines or ingestion processes when required\n\n  \n**Requirements**  \n\n### **About you:**\n\n* Strong proficiency in SQL - writing and optimizing complex queries, joins, window functions, performance tuning.\n* Experience with dbt (or equivalent) - building models, tests, documentation, version control.\n* Understanding of data warehousing concepts (star schemas, snowflake, slowly changing dimensions, partitioning, clustering).\n* Experience working in a modern data stack (e.g. BigQuery, Snowflake, Redshift, Databricks, etc.)\n* Comfortable working downstream (with BI/analytics users) and upstream (pipelines, ingestion) contexts.\n* Familiarity with BI tools (we use Thoughtspot and Power BI).\n* Proficient in Python.\n* Solid software engineering skills, including version control, testing, and CI/CD.\n* Versatile and adaptable - comfortable working across the stack and able to rapidly learn new tools and solve novel problems.\n* You are a great communicator, equally comfortable engaging with technical and non-technical stakeholders\n* Experience in a lean or startup environment is a plus.\n\n  \n**Benefits**  \n\n### **Why Blink?**\n\nYou will have the opportunity to be part of something impactful, large-scale, and meaningful. Most importantly, you’ll work for a company with a strong purpose, with an ambitious and supportive team embarking on a journey most start-ups can only dream of! Shape the direction of data engineering at Blink from the ground up. Work in a lean, collaborative team with high autonomy and impact, helping to unlock the value of unique, high-quality datasets.\n\nBenefits include:\n\n* Competitive salary.\n* Stock options on starting and additional high performer grants annually!\n* 25 days’ leave + public holidays.\n* Additional time off between Christmas and New Year.\n* Private healthcare with AXA.\n* 3% employer pension contribution when you contribute 5%.\n* Cycle to Work scheme.\n* Social events (lunches, breakfasts, nights out).\n* Enhanced parental leave.\n\n*At Blink, we're committed to creating an inclusive and diverse culture where our people feel they truly belong. We value and respect individual differences, so all applications will receive fair and equal consideration without regard to ethnicity, religion, gender, gender identity or expression, sexual orientation, nationality, disability or age.*",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "",
+      "job_type": "",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Indeed"
+    }
+  ]
 }
