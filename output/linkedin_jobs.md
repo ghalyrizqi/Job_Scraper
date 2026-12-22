@@ -1,29 +1,21 @@
 # 🔥 LinkedIn — Data Engineering Roles
-*Last updated: 2026-12-22 14:59 UTC*
+*Last updated: 2026-12-22 15:56 UTC*
 
-**6 new role(s)** since last run · 15 total in last 3h
+**4 new role(s)** since last run · 10 total in last 3h
 
-### [Senior Data Engineer](https://www.linkedin.com/jobs/view/4501187683/) — CreateFuture
-- 📍 **Location:** London, England, United Kingdom
-- 🕒 **Posted:** 2026-12-22
-
-### [Data Engineer](https://www.linkedin.com/jobs/view/4498536267/) — G.Digital
-- 📍 **Location:** Greater London, England, United Kingdom
-- 🕒 **Posted:** 2026-12-22
-
-### [Staff Analytics Engineer](https://www.linkedin.com/jobs/view/4407608077/) — Taptap Send
-- 📍 **Location:** London, England, United Kingdom
-- 🕒 **Posted:** 2026-12-22
-
-### [Data Engineer - Level 5 Coach - Talent Pool](https://www.linkedin.com/jobs/view/4487045112/) — Corndel
-- 📍 **Location:** London, England, United Kingdom
-- 🕒 **Posted:** 2026-12-22
-
-### [Data Architect](https://www.linkedin.com/jobs/view/4505418009/) — Bestway Group
+### [Data Engineer](https://www.linkedin.com/jobs/view/4503505741/) — Frontier Resourcing
 - 📍 **Location:** London Area, United Kingdom
 - 🕒 **Posted:** 2026-12-22
 
-### [Senior Software Engineer, Analytics Engineering](https://www.linkedin.com/jobs/view/4464335058/) — JD Power
-- 📍 **Location:** United Kingdom
-- 💰 **Salary:** $100K - $130K
+### [Data Engineer](https://www.linkedin.com/jobs/view/4480987626/) — Octopus Energy
+- 📍 **Location:** London, England, United Kingdom
+- 🕒 **Posted:** 2026-12-22
+
+### [Senior MLOps Engineer - AI Infrastructure](https://www.linkedin.com/jobs/view/4495292204/) — Harnham
+- 📍 **Location:** London Area, United Kingdom
+- 💰 **Salary:** £85k/yr
+- 🕒 **Posted:** 2026-12-22
+
+### [MLOps Engineer](https://www.linkedin.com/jobs/view/4464004590/) — CoreWeave
+- 📍 **Location:** London, England, United Kingdom
 - 🕒 **Posted:** 2026-12-22
