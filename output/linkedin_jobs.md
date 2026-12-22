@@ -1,16 +1,26 @@
 # 🔥 LinkedIn — Data Engineering Roles
-*Last updated: 2026-12-22 17:04 UTC*
+*Last updated: 2026-12-22 20:47 UTC*
 
-**3 new role(s)** since last run · 11 total in last 3h
+**5 new role(s)** since last run · 7 total in last 3h
 
-### [Engineering Manager - Compute and Data Platform](https://www.linkedin.com/jobs/view/4488832348/) — Wayve
+### [Data Engineer – Investment Data Platform - Hedge Fund](https://www.linkedin.com/jobs/view/4503527429/) — Goldman Lloyds
+- 📍 **Location:** London Area, United Kingdom
+- 🕒 **Posted:** 2026-12-22
+
+### [Data Engineering Graduate](https://www.linkedin.com/jobs/view/4496765633/) — Compare the Market
 - 📍 **Location:** London, England, United Kingdom
 - 🕒 **Posted:** 2026-12-22
 
-### [Staff Data Engineer](https://www.linkedin.com/jobs/view/4494209306/) — RLDatix UK & Ireland
+### [AI & Data Engineer - Private Equity](https://www.linkedin.com/jobs/view/4503512987/) — Freshminds
+- 📍 **Location:** London Area, United Kingdom
+- 💰 **Salary:** £600/day
+- 🕒 **Posted:** 2026-12-22
+
+### [GCP Data Engineer](https://www.linkedin.com/jobs/view/4504480794/) — Harnham
 - 📍 **Location:** London, England, United Kingdom
 - 🕒 **Posted:** 2026-12-22
 
-### [Analytics Engineer](https://www.linkedin.com/jobs/view/4505431145/) — Blink - Employee Experience Platform
-- 📍 **Location:** London, England, United Kingdom
+### [Data Engineer](https://www.linkedin.com/jobs/view/4504485683/) — Talemexa
+- 📍 **Location:** United Kingdom
+- 💰 **Salary:** £725/day
 - 🕒 **Posted:** 2026-12-22
