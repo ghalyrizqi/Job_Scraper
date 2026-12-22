@@ -1,6 +1,11 @@
 # 🟩 Glassdoor — Data Engineering Roles
-*Last updated: 2026-12-22 22:45 UTC*
+*Last updated: 2026-12-22 23:37 UTC*
 
-**0 new role(s)** since last run · 6 total in last 24h
+**1 new role(s)** since last run · 7 total in last 24h
 
-No new roles since the last run.
+### [DSA Data Platform Architect](https://www.glassdoor.co.uk/job-listing/j?jl=1010361161688) — Cognizant
+- 📍 **Location:** London, England, UK
+- 💰 **Salary:** £63k–£75k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
