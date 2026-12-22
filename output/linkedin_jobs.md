@@ -1,6 +1,8 @@
 # 🔥 LinkedIn — Data Engineering Roles
-*Last updated: 2026-12-22 03:28 UTC*
+*Last updated: 2026-12-22 04:28 UTC*
 
-**0 new role(s)** since last run · 6 total in last 3h
+**1 new role(s)** since last run · 3 total in last 3h
 
-No new roles since the last run.
+### [Microsoft Fabric Data Engineer](https://www.linkedin.com/jobs/view/4503150441/) — Workspace Group
+- 📍 **Location:** London, England, United Kingdom
+- 🕒 **Posted:** 2026-12-22
