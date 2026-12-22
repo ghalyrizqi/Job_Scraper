@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-22 11:02 UTC",
-  "total": 7,
-  "new_count": 0,
+  "scraped_at": "2026-12-22 12:01 UTC",
+  "total": 8,
+  "new_count": 2,
   "jobs": [
     {
       "company": "IWSR",
@@ -14,6 +14,25 @@
       "date_posted": "2026-12-22",
       "description": "",
       "salary": "£68k–£88k/yr",
+      "salary_source": "estimated",
+      "salary_currency": "GBP",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Glassdoor"
+    },
+    {
+      "company": "Freshfields",
+      "title": "Knowledge & Legal Data Engineer",
+      "location": "London, England, UK",
+      "remote_query": false,
+      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010360510245",
+      "direct_url": "",
+      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE32506.htm",
+      "date_posted": "2026-12-22",
+      "description": "",
+      "salary": "£45k–£55k/yr",
       "salary_source": "estimated",
       "salary_currency": "GBP",
       "job_type": "fulltime",
@@ -80,6 +99,25 @@
       "ats": "Glassdoor"
     },
     {
+      "company": "Workspace Group PLC",
+      "title": "Microsoft Fabric Data Engineer",
+      "location": "London, England, UK",
+      "remote_query": false,
+      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010360453723",
+      "direct_url": "",
+      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE25005.htm",
+      "date_posted": "2026-12-22",
+      "description": "",
+      "salary": "£55k–£88k/yr",
+      "salary_source": "estimated",
+      "salary_currency": "GBP",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Glassdoor"
+    },
+    {
       "company": "Elgin",
       "title": "Data Engineer",
       "location": "London, England, UK",
@@ -116,18 +154,39 @@
       "work_arrangement": "Remote in-state eligible",
       "emails": "",
       "ats": "Glassdoor"
-    },
+    }
+  ],
+  "new_jobs": [
     {
-      "company": "Sky",
-      "title": "Lead Data Architect",
+      "company": "Freshfields",
+      "title": "Knowledge & Legal Data Engineer",
       "location": "London, England, UK",
       "remote_query": false,
-      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010359962956",
+      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010360510245",
       "direct_url": "",
-      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE3903.htm",
+      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE32506.htm",
       "date_posted": "2026-12-22",
       "description": "",
-      "salary": "£75k–£87k/yr",
+      "salary": "£45k–£55k/yr",
+      "salary_source": "estimated",
+      "salary_currency": "GBP",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Glassdoor"
+    },
+    {
+      "company": "Workspace Group PLC",
+      "title": "Microsoft Fabric Data Engineer",
+      "location": "London, England, UK",
+      "remote_query": false,
+      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010360453723",
+      "direct_url": "",
+      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE25005.htm",
+      "date_posted": "2026-12-22",
+      "description": "",
+      "salary": "£55k–£88k/yr",
       "salary_source": "estimated",
       "salary_currency": "GBP",
       "job_type": "fulltime",
@@ -136,6 +195,5 @@
       "emails": "",
       "ats": "Glassdoor"
     }
-  ],
-  "new_jobs": []
+  ]
 }
