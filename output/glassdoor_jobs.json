@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-22 18:07 UTC",
-  "total": 8,
-  "new_count": 1,
+  "scraped_at": "2026-12-22 19:07 UTC",
+  "total": 5,
+  "new_count": 0,
   "jobs": [
     {
       "company": "Freshfields",
@@ -38,25 +38,6 @@
       "job_type": "fulltime",
       "is_remote": true,
       "work_arrangement": "Remote in-state eligible",
-      "emails": "",
-      "ats": "Glassdoor"
-    },
-    {
-      "company": "GE-Solution Ltd",
-      "title": "Big Data Engineer",
-      "location": "Brentford, England, UK",
-      "remote_query": false,
-      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010359945380",
-      "direct_url": "",
-      "company_url": "",
-      "date_posted": "2026-12-22",
-      "description": "",
-      "salary": "£55k–£56k/yr",
-      "salary_source": "direct_data",
-      "salary_currency": "GBP",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
       "emails": "",
       "ats": "Glassdoor"
     },
@@ -99,25 +80,6 @@
       "ats": "Glassdoor"
     },
     {
-      "company": "Data Idols",
-      "title": "Analytics Engineering Lead",
-      "location": "London, England, UK",
-      "remote_query": false,
-      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010359968825",
-      "direct_url": "",
-      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE4134313.htm",
-      "date_posted": "2026-12-22",
-      "description": "",
-      "salary": "£80k–£90k/yr",
-      "salary_source": "direct_data",
-      "salary_currency": "GBP",
-      "job_type": "fulltime",
-      "is_remote": true,
-      "work_arrangement": "Remote in-state eligible",
-      "emails": "",
-      "ats": "Glassdoor"
-    },
-    {
       "company": "Blink - The Employee App",
       "title": "Analytics Engineer",
       "location": "London, England, UK",
@@ -135,46 +97,7 @@
       "work_arrangement": "On-site",
       "emails": "",
       "ats": "Glassdoor"
-    },
-    {
-      "company": "Sky",
-      "title": "Lead Data Architect",
-      "location": "London, England, UK",
-      "remote_query": false,
-      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010359962956",
-      "direct_url": "",
-      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE3903.htm",
-      "date_posted": "2026-12-22",
-      "description": "",
-      "salary": "£75k–£87k/yr",
-      "salary_source": "estimated",
-      "salary_currency": "GBP",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Glassdoor"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "All Your BI",
-      "title": "Data Reliability Engineer (TrustFlow)",
-      "location": "London, England, UK",
-      "remote_query": false,
-      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010360880665",
-      "direct_url": "",
-      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE6670883.htm",
-      "date_posted": "2026-12-22",
-      "description": "",
-      "salary": "£92k–£105k/yr",
-      "salary_source": "direct_data",
-      "salary_currency": "GBP",
-      "job_type": "fulltime",
-      "is_remote": true,
-      "work_arrangement": "Remote in-state eligible",
-      "emails": "",
-      "ats": "Glassdoor"
-    }
-  ]
+  "new_jobs": []
 }
