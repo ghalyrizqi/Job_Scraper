@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-22 17:05 UTC",
-  "total": 7,
+  "scraped_at": "2026-12-22 18:07 UTC",
+  "total": 8,
   "new_count": 1,
   "jobs": [
     {
@@ -19,6 +19,25 @@
       "job_type": "fulltime",
       "is_remote": false,
       "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Glassdoor"
+    },
+    {
+      "company": "All Your BI",
+      "title": "Data Reliability Engineer (TrustFlow)",
+      "location": "London, England, UK",
+      "remote_query": false,
+      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010360880665",
+      "direct_url": "",
+      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE6670883.htm",
+      "date_posted": "2026-12-22",
+      "description": "",
+      "salary": "£92k–£105k/yr",
+      "salary_source": "direct_data",
+      "salary_currency": "GBP",
+      "job_type": "fulltime",
+      "is_remote": true,
+      "work_arrangement": "Remote in-state eligible",
       "emails": "",
       "ats": "Glassdoor"
     },
@@ -139,21 +158,21 @@
   ],
   "new_jobs": [
     {
-      "company": "Blink - The Employee App",
-      "title": "Analytics Engineer",
+      "company": "All Your BI",
+      "title": "Data Reliability Engineer (TrustFlow)",
       "location": "London, England, UK",
       "remote_query": false,
-      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010360866313",
+      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010360880665",
       "direct_url": "",
-      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE2969944.htm",
+      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE6670883.htm",
       "date_posted": "2026-12-22",
       "description": "",
-      "salary": "£33k–£52k/yr",
-      "salary_source": "estimated",
+      "salary": "£92k–£105k/yr",
+      "salary_source": "direct_data",
       "salary_currency": "GBP",
-      "job_type": "",
-      "is_remote": false,
-      "work_arrangement": "On-site",
+      "job_type": "fulltime",
+      "is_remote": true,
+      "work_arrangement": "Remote in-state eligible",
       "emails": "",
       "ats": "Glassdoor"
     }
