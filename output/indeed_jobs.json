@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-22 11:02 UTC",
+  "scraped_at": "2026-12-22 12:01 UTC",
   "total": 10,
   "new_count": 0,
   "jobs": [
@@ -118,25 +118,6 @@
       "ats": "Indeed"
     },
     {
-      "company": "Data Idols",
-      "title": "Analytics Engineering Lead",
-      "location": "London, ENG, UK",
-      "remote_query": false,
-      "url": "https://uk.indeed.com/viewjob?jk=1c361fdb480b98a8",
-      "direct_url": "https://www.dataidols.com/job/4152/",
-      "company_url": "https://uk.indeed.com/cmp/Data-Idols",
-      "date_posted": "2026-12-21",
-      "description": "### **Salary:** **£80,000 – £90,000**\n\n### **Location:** **Fully Remote**\n\nData Idols are working with a fast-growing, profitable technology scale-up to recruit a Data Analytics Lead. Operating within a collaborative, ambitious and product-led environment, this is an opportunity to take ownership of an established data function and shape how data is used to drive business growth.\n\nReporting directly to the CEO, you will combine technical delivery with team leadership, working closely with senior stakeholders across Product, Finance, Marketing and Commercial teams.\n\nAs an Analytics Engineering Lead, you’ll remain hands-on with a modern data stack whilst developing a small team of analysts, defining the data roadmap and ensuring that data sits at the heart of business decision-making.\n\n### **The Opportunity**\n\nThis is a broad and high-impact leadership role offering significant autonomy across analytics, analytics engineering and commercial strategy. You’ll have the opportunity to influence the direction of the business whilst continuing to develop your technical expertise.\n\n* Own and evolve the data platform, ensuring scalability, reliability and data quality.\n* Lead, mentor and develop a team of Data Analysts.\n* Develop and maintain robust data models and pipelines using modern cloud-based technologies.\n* Partner with senior stakeholders to translate complex commercial challenges into actionable insights.\n* Establish consistent business metrics across revenue, customer retention, acquisition and product performance.\n* Support financial forecasting, commercial planning and performance analysis.\n* Drive the adoption of self-service analytics and AI-enabled data capabilities.\n* Champion experimentation, predictive analytics and data-driven product development.\n* Define and deliver the data roadmap in line with wider business objectives.\n\n### **What’s in it for you?**\n\n* Competitive salary\n* Fully remote working\n* Generous personal learning and development budget\n* Annual company-funded retreat\n* Enhanced parental leave\n* Pension contributions\n* High-quality technology and equipment\n* Significant autonomy and exposure to executive leadership\n* The opportunity to shape and grow an established data function\n\n### **Skills and Experience**\n\n* Strong experience within analytics, analytics engineering or data science.\n* Previous experience leading or mentoring data professionals.\n* Advanced SQL and strong data modelling capabilities.\n* Hands-on experience with dbt in a production environment.\n* Experience with modern cloud data warehouses, ideally Snowflake.\n* Strong understanding of subscription-based business models and SaaS metrics, including ARR, NRR, churn and customer retention.\n* Experience using Python for analytical or data engineering workloads.\n* Experience in product analytics and experimentation.\n* Excellent stakeholder management skills, with the ability to influence senior business leaders.\n\n**Desirable:**\n\n* Experience working within a high-growth technology business or scale-up.\n* Exposure to modern data ingestion and orchestration tools.\n* Experience deploying predictive or machine learning models.\n* Familiarity with AI-enabled analytics and self-service BI.\n* Experience working with CRM, revenue operations or financial data.\n\nIf you would like to be considered for this Analytics Engineering Lead opportunity and feel your experience aligns with the requirements, please send your CV to us by clicking on the Apply button below.",
-      "salary": "£80k–£90k/yr",
-      "salary_source": "direct_data",
-      "salary_currency": "GBP",
-      "job_type": "",
-      "is_remote": true,
-      "work_arrangement": "Remote in-state eligible",
-      "emails": "",
-      "ats": "Indeed"
-    },
-    {
       "company": "Lazard",
       "title": "Senior Quantitative Data Engineer",
       "location": "London, ENG, UK",
@@ -152,6 +133,25 @@
       "job_type": "",
       "is_remote": false,
       "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Indeed"
+    },
+    {
+      "company": "Data Idols",
+      "title": "Analytics Engineering Lead",
+      "location": "London, ENG, UK",
+      "remote_query": false,
+      "url": "https://uk.indeed.com/viewjob?jk=1c361fdb480b98a8",
+      "direct_url": "https://www.dataidols.com/job/4152/",
+      "company_url": "https://uk.indeed.com/cmp/Data-Idols",
+      "date_posted": "2026-12-21",
+      "description": "### **Salary:** **£80,000 – £90,000**\n\n### **Location:** **Fully Remote**\n\nData Idols are working with a fast-growing, profitable technology scale-up to recruit a Data Analytics Lead. Operating within a collaborative, ambitious and product-led environment, this is an opportunity to take ownership of an established data function and shape how data is used to drive business growth.\n\nReporting directly to the CEO, you will combine technical delivery with team leadership, working closely with senior stakeholders across Product, Finance, Marketing and Commercial teams.\n\nAs an Analytics Engineering Lead, you’ll remain hands-on with a modern data stack whilst developing a small team of analysts, defining the data roadmap and ensuring that data sits at the heart of business decision-making.\n\n### **The Opportunity**\n\nThis is a broad and high-impact leadership role offering significant autonomy across analytics, analytics engineering and commercial strategy. You’ll have the opportunity to influence the direction of the business whilst continuing to develop your technical expertise.\n\n* Own and evolve the data platform, ensuring scalability, reliability and data quality.\n* Lead, mentor and develop a team of Data Analysts.\n* Develop and maintain robust data models and pipelines using modern cloud-based technologies.\n* Partner with senior stakeholders to translate complex commercial challenges into actionable insights.\n* Establish consistent business metrics across revenue, customer retention, acquisition and product performance.\n* Support financial forecasting, commercial planning and performance analysis.\n* Drive the adoption of self-service analytics and AI-enabled data capabilities.\n* Champion experimentation, predictive analytics and data-driven product development.\n* Define and deliver the data roadmap in line with wider business objectives.\n\n### **What’s in it for you?**\n\n* Competitive salary\n* Fully remote working\n* Generous personal learning and development budget\n* Annual company-funded retreat\n* Enhanced parental leave\n* Pension contributions\n* High-quality technology and equipment\n* Significant autonomy and exposure to executive leadership\n* The opportunity to shape and grow an established data function\n\n### **Skills and Experience**\n\n* Strong experience within analytics, analytics engineering or data science.\n* Previous experience leading or mentoring data professionals.\n* Advanced SQL and strong data modelling capabilities.\n* Hands-on experience with dbt in a production environment.\n* Experience with modern cloud data warehouses, ideally Snowflake.\n* Strong understanding of subscription-based business models and SaaS metrics, including ARR, NRR, churn and customer retention.\n* Experience using Python for analytical or data engineering workloads.\n* Experience in product analytics and experimentation.\n* Excellent stakeholder management skills, with the ability to influence senior business leaders.\n\n**Desirable:**\n\n* Experience working within a high-growth technology business or scale-up.\n* Exposure to modern data ingestion and orchestration tools.\n* Experience deploying predictive or machine learning models.\n* Familiarity with AI-enabled analytics and self-service BI.\n* Experience working with CRM, revenue operations or financial data.\n\nIf you would like to be considered for this Analytics Engineering Lead opportunity and feel your experience aligns with the requirements, please send your CV to us by clicking on the Apply button below.",
+      "salary": "£80k–£90k/yr",
+      "salary_source": "direct_data",
+      "salary_currency": "GBP",
+      "job_type": "",
+      "is_remote": true,
+      "work_arrangement": "Remote in-state eligible",
       "emails": "",
       "ats": "Indeed"
     },
