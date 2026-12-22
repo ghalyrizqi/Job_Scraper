@@ -1,18 +1,18 @@
 # 🟩 Glassdoor — Data Engineering Roles
-*Last updated: 2026-12-22 12:01 UTC*
+*Last updated: 2026-12-22 12:50 UTC*
 
-**2 new role(s)** since last run · 8 total in last 24h
+**2 new role(s)** since last run · 10 total in last 24h
 
-### [Knowledge & Legal Data Engineer](https://www.glassdoor.co.uk/job-listing/j?jl=1010360510245) — Freshfields
+### [Data Engineering lead](https://www.glassdoor.co.uk/job-listing/j?jl=1010360693528) — ARIA
 - 📍 **Location:** London, England, UK
-- 💰 **Salary:** £45k–£55k/yr
+- 💰 **Salary:** £95k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-22
 
-### [Microsoft Fabric Data Engineer](https://www.glassdoor.co.uk/job-listing/j?jl=1010360453723) — Workspace Group PLC
+### [Lead Data Architect](https://www.glassdoor.co.uk/job-listing/j?jl=1010359962956) — Sky
 - 📍 **Location:** London, England, UK
-- 💰 **Salary:** £55k–£88k/yr
+- 💰 **Salary:** £75k–£87k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-22
