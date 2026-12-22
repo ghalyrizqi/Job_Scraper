@@ -1,38 +1,35 @@
 # 🔥 LinkedIn — Data Engineering Roles
-*Last updated: 2026-12-22 11:01 UTC*
+*Last updated: 2026-12-22 12:01 UTC*
 
-**8 new role(s)** since last run · 12 total in last 3h
+**7 new role(s)** since last run · 19 total in last 3h
 
-### [Senior Data Engineer](https://www.linkedin.com/jobs/view/4501331640/) — Shawbrook
-- 📍 **Location:** Greater London, England, United Kingdom
-- 🕒 **Posted:** 2026-12-22
-
-### [Data Architect](https://www.linkedin.com/jobs/view/4501396568/) — Sonata Software North America Inc.
-- 📍 **Location:** Brentford, England, United Kingdom
-- 🕒 **Posted:** 2026-12-22
-
-### [Market Data Platform Lead](https://www.linkedin.com/jobs/view/4505159787/) — Selby Jennings
+### [Senior Analytics Engineer](https://www.linkedin.com/jobs/view/4496533595/) — Accurx
 - 📍 **Location:** London, England, United Kingdom
+- 💰 **Salary:** £85k–£105k/yr
 - 🕒 **Posted:** 2026-12-22
 
-### [Data Architect, Data Foundation](https://www.linkedin.com/jobs/view/4462026358/) — Salesforce
-- 📍 **Location:** London, England, United Kingdom
+### [Senior Analytics Engineer](https://www.linkedin.com/jobs/view/4503177868/) — WeDo
+- 📍 **Location:** England, United Kingdom
+- 💰 **Salary:** £75k/yr
 - 🕒 **Posted:** 2026-12-22
 
-### [Senior Data Engineer](https://www.linkedin.com/jobs/view/4505170737/) — Harrington Starr
-- 📍 **Location:** London Area, United Kingdom
-- 💰 **Salary:** £150k/yr
-- 🕒 **Posted:** 2026-12-22
-
-### [Senior Data Engineer](https://www.linkedin.com/jobs/view/4494651739/) — QualityAI
-- 📍 **Location:** London Area, United Kingdom
-- 🕒 **Posted:** 2026-12-22
-
-### [Data Engineer](https://www.linkedin.com/jobs/view/4505174501/) — Tact
-- 📍 **Location:** London Area, United Kingdom
-- 💰 **Salary:** £100k/yr
-- 🕒 **Posted:** 2026-12-22
-
-### [Data Engineer](https://www.linkedin.com/jobs/view/4504444477/) — Jobgether
+### [Senior Analytics Engineer - Finance](https://www.linkedin.com/jobs/view/4503180852/) — Mews
 - 📍 **Location:** United Kingdom
+- 🕒 **Posted:** 2026-12-22
+
+### [Data Warehouse Engineer](https://www.linkedin.com/jobs/view/4505181593/) — Impellam Group
+- 📍 **Location:** City Of London, England, United Kingdom
+- 💰 **Salary:** £650–£700/day
+- 🕒 **Posted:** 2026-12-22
+
+### [Data Engineer (contract)](https://www.linkedin.com/jobs/view/4505187298/) — Modulaire Group
+- 📍 **Location:** United Kingdom
+- 🕒 **Posted:** 2026-12-22
+
+### [Member of Technical Staff - Engineering Lead, Data Platform](https://www.linkedin.com/jobs/view/4453578985/) — Reflection
+- 📍 **Location:** London, England, United Kingdom
+- 🕒 **Posted:** 2026-12-22
+
+### [Senior Analytics Engineer](https://www.linkedin.com/jobs/view/4505198041/) — Jaja Finance
+- 📍 **Location:** London, England, United Kingdom
 - 🕒 **Posted:** 2026-12-22
