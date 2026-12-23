@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-23 22:35 UTC",
+  "scraped_at": "2026-12-23 23:31 UTC",
   "total": 10,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "Energy Saving Trust",
@@ -194,25 +194,5 @@
       "ats": "Glassdoor"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Nuffield Health",
-      "title": "Senior Data Engineer - Digital Gym Replatforming",
-      "location": "Epsom, England, UK",
-      "remote_query": false,
-      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010362156390",
-      "direct_url": "",
-      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE12289.htm",
-      "date_posted": "2026-12-23",
-      "description": "",
-      "salary": "£58k–£67k/yr",
-      "salary_source": "estimated",
-      "salary_currency": "GBP",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Glassdoor"
-    }
-  ]
+  "new_jobs": []
 }
