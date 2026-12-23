@@ -1,8 +1,6 @@
 # 🔥 LinkedIn — Data Engineering Roles
-*Last updated: 2026-12-23 03:32 UTC*
+*Last updated: 2026-12-23 04:30 UTC*
 
-**1 new role(s)** since last run · 3 total in last 3h
+**0 new role(s)** since last run · 1 total in last 3h
 
-### [Data Engineering Graduate](https://www.linkedin.com/jobs/view/4504643158/) — targetjobs UK
-- 📍 **Location:** London Area, United Kingdom
-- 🕒 **Posted:** 2026-12-23
+No new roles since the last run.
