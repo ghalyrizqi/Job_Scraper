@@ -1,5 +1,5 @@
 # 🟦 Indeed — Data Engineering Roles
-*Last updated: 2026-12-22 23:36 UTC*
+*Last updated: 2026-12-23 00:34 UTC*
 
 **0 new role(s)** since last run · 7 total in last 24h
 
