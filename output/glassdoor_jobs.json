@@ -1,8 +1,27 @@
 {
-  "scraped_at": "2026-12-23 20:49 UTC",
+  "scraped_at": "2026-12-23 21:35 UTC",
   "total": 9,
-  "new_count": 0,
+  "new_count": 1,
   "jobs": [
+    {
+      "company": "BT",
+      "title": "2nd Line Data Engineering Professional",
+      "location": "London, England, UK",
+      "remote_query": false,
+      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010361316753",
+      "direct_url": "",
+      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE3463.htm",
+      "date_posted": "2026-12-23",
+      "description": "",
+      "salary": "£41k–£55k/yr",
+      "salary_source": "estimated",
+      "salary_currency": "GBP",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Glassdoor"
+    },
     {
       "company": "Sainsbury's",
       "title": "Senior Data Engineer",
@@ -42,25 +61,6 @@
       "ats": "Glassdoor"
     },
     {
-      "company": "BT",
-      "title": "2nd Line Data Engineering Professional",
-      "location": "London, England, UK",
-      "remote_query": false,
-      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010361316753",
-      "direct_url": "",
-      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE3463.htm",
-      "date_posted": "2026-12-23",
-      "description": "",
-      "salary": "£41k–£55k/yr",
-      "salary_source": "estimated",
-      "salary_currency": "GBP",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Glassdoor"
-    },
-    {
       "company": "Nuffield Health",
       "title": "Senior Data Engineer - Digital Gym Replatforming",
       "location": "London, England, UK",
@@ -71,6 +71,25 @@
       "date_posted": "2026-12-23",
       "description": "",
       "salary": "£58k–£67k/yr",
+      "salary_source": "estimated",
+      "salary_currency": "GBP",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Glassdoor"
+    },
+    {
+      "company": "Columbia Threadneedle Investments",
+      "title": "Data & Analytics Engineering Lead",
+      "location": "London, England, UK",
+      "remote_query": false,
+      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010362191381",
+      "direct_url": "",
+      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE984308.htm",
+      "date_posted": "2026-12-23",
+      "description": "",
+      "salary": "£82k–£130k/yr",
       "salary_source": "estimated",
       "salary_currency": "GBP",
       "job_type": "fulltime",
@@ -154,18 +173,20 @@
       "work_arrangement": "On-site",
       "emails": "",
       "ats": "Glassdoor"
-    },
+    }
+  ],
+  "new_jobs": [
     {
-      "company": "Cognizant",
-      "title": "DSA Data Platform Architect",
+      "company": "Columbia Threadneedle Investments",
+      "title": "Data & Analytics Engineering Lead",
       "location": "London, England, UK",
       "remote_query": false,
-      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010361161688",
+      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010362191381",
       "direct_url": "",
-      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE8014.htm",
+      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE984308.htm",
       "date_posted": "2026-12-23",
       "description": "",
-      "salary": "£63k–£75k/yr",
+      "salary": "£82k–£130k/yr",
       "salary_source": "estimated",
       "salary_currency": "GBP",
       "job_type": "fulltime",
@@ -174,6 +195,5 @@
       "emails": "",
       "ats": "Glassdoor"
     }
-  ],
-  "new_jobs": []
+  ]
 }
