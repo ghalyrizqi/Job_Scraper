@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-23 13:00 UTC",
+  "scraped_at": "2026-12-23 14:07 UTC",
   "total": 8,
-  "new_count": 2,
+  "new_count": 0,
   "jobs": [
     {
       "company": "Information Systems Architecture & Data",
@@ -156,44 +156,5 @@
       "ats": "Glassdoor"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Information Systems Architecture & Data",
-      "title": "Clojure Data Engineer",
-      "location": "London, England, UK",
-      "remote_query": false,
-      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010361917471",
-      "direct_url": "",
-      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE23406.htm",
-      "date_posted": "2026-12-23",
-      "description": "",
-      "salary": "£68k–£80k/yr",
-      "salary_source": "direct_data",
-      "salary_currency": "GBP",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Glassdoor"
-    },
-    {
-      "company": "Moonpig",
-      "title": "Analytics Engineer",
-      "location": "London, England, UK",
-      "remote_query": false,
-      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010361907784",
-      "direct_url": "",
-      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE968715.htm",
-      "date_posted": "2026-12-23",
-      "description": "",
-      "salary": "£58k–£61k/yr",
-      "salary_source": "estimated",
-      "salary_currency": "GBP",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Glassdoor"
-    }
-  ]
+  "new_jobs": []
 }
