@@ -1,10 +1,6 @@
 # 🟦 Indeed — Data Engineering Roles
-*Last updated: 2026-12-23 16:00 UTC*
+*Last updated: 2026-12-23 17:07 UTC*
 
-**1 new role(s)** since last run · 10 total in last 24h
+**0 new role(s)** since last run · 8 total in last 24h
 
-### [Senior Data Engineer](https://uk.indeed.com/viewjob?jk=5cc81794a7442204) — Sainsbury’s
-- 📍 **Location:** London, ENG, UK
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-23
+No new roles since the last run.
