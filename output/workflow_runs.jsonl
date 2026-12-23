@@ -5284,3 +5284,4 @@
 {"job_count": 7, "run_attempt": "", "run_id": "vps", "timestamp": "2026-12-23T21:34:52Z", "workflow": "linkedin"}
 {"job_count": 9, "run_attempt": "", "run_id": "vps", "timestamp": "2026-12-23T21:35:18Z", "workflow": "indeed"}
 {"job_count": 9, "run_attempt": "", "run_id": "vps", "timestamp": "2026-12-23T21:35:39Z", "workflow": "glassdoor"}
+{"job_count": 3, "run_attempt": "", "run_id": "vps", "timestamp": "2026-12-23T22:34:26Z", "workflow": "linkedin"}
