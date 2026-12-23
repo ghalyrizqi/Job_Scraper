@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-23 19:02 UTC",
+  "scraped_at": "2026-12-23 19:58 UTC",
   "total": 9,
-  "new_count": 0,
+  "new_count": 1,
   "jobs": [
     {
       "company": "Sainsbury's",
@@ -61,6 +61,25 @@
       "ats": "Glassdoor"
     },
     {
+      "company": "Nuffield Health",
+      "title": "Senior Data Engineer - Digital Gym Replatforming",
+      "location": "London, England, UK",
+      "remote_query": false,
+      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010362156392",
+      "direct_url": "",
+      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE12289.htm",
+      "date_posted": "2026-12-23",
+      "description": "",
+      "salary": "£58k–£67k/yr",
+      "salary_source": "estimated",
+      "salary_currency": "GBP",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Glassdoor"
+    },
+    {
       "company": "Moonpig",
       "title": "Analytics Engineer",
       "location": "London, England, UK",
@@ -93,25 +112,6 @@
       "salary_source": "direct_data",
       "salary_currency": "GBP",
       "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Glassdoor"
-    },
-    {
-      "company": "Optima Partners Limited",
-      "title": "Senior Data Engineer",
-      "location": "London, England, UK",
-      "remote_query": false,
-      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010361108121",
-      "direct_url": "",
-      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE1337780.htm",
-      "date_posted": "2026-12-23",
-      "description": "",
-      "salary": "£53k–£64k/yr",
-      "salary_source": "estimated",
-      "salary_currency": "GBP",
-      "job_type": "",
       "is_remote": false,
       "work_arrangement": "On-site",
       "emails": "",
@@ -175,5 +175,25 @@
       "ats": "Glassdoor"
     }
   ],
-  "new_jobs": []
+  "new_jobs": [
+    {
+      "company": "Nuffield Health",
+      "title": "Senior Data Engineer - Digital Gym Replatforming",
+      "location": "London, England, UK",
+      "remote_query": false,
+      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010362156392",
+      "direct_url": "",
+      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE12289.htm",
+      "date_posted": "2026-12-23",
+      "description": "",
+      "salary": "£58k–£67k/yr",
+      "salary_source": "estimated",
+      "salary_currency": "GBP",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Glassdoor"
+    }
+  ]
 }
