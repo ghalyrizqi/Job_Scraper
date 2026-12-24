@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-24 15:51 UTC",
+  "scraped_at": "2026-12-24 16:52 UTC",
   "total": 7,
-  "new_count": 2,
+  "new_count": 0,
   "jobs": [
     {
       "company": "KIDDE-DEUGRA Brandschutzsysteme GmbH",
@@ -137,44 +137,5 @@
       "ats": "Glassdoor"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Howden Group Holdings",
-      "title": "Data Engineer",
-      "location": "London, England, UK",
-      "remote_query": false,
-      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010362985974",
-      "direct_url": "",
-      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE633290.htm",
-      "date_posted": "2026-12-24",
-      "description": "",
-      "salary": "£57k–£69k/yr",
-      "salary_source": "estimated",
-      "salary_currency": "GBP",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Glassdoor"
-    },
-    {
-      "company": "Wavestone",
-      "title": "Data and AI – Data Architect or Engineer (Senior Consultant/Manager)",
-      "location": "London, England, UK",
-      "remote_query": false,
-      "url": "https://www.glassdoor.co.uk/job-listing/j?jl=1010362991735",
-      "direct_url": "",
-      "company_url": "https://www.glassdoor.co.uk/Overview/W-EI_IE1363581.htm",
-      "date_posted": "2026-12-24",
-      "description": "",
-      "salary": "£54k–£80k/yr",
-      "salary_source": "estimated",
-      "salary_currency": "GBP",
-      "job_type": "fulltime, internship",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Glassdoor"
-    }
-  ]
+  "new_jobs": []
 }
