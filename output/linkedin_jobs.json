@@ -1,20 +1,7 @@
 {
-  "scraped_at": "2026-12-24 22:27 UTC",
-  "total": 1,
+  "scraped_at": "2026-12-24 23:32 UTC",
+  "total": 0,
   "new_count": 0,
-  "jobs": [
-    {
-      "company": "Talemexa",
-      "title": "Data Engineer",
-      "location": "United Kingdom",
-      "url": "https://www.linkedin.com/jobs/view/4505204870/",
-      "date_posted": "2026-12-24",
-      "salary": "£60k–£80k/yr",
-      "ats": "LinkedIn",
-      "remote_query": true,
-      "description": "About The Company\n\nLynx Recruitment Ltd is recruiting for a growing consultancy that specialises in delivering modern data solutions to leading financial services organisations. The consultancy focuses on cloud-first data platforms that support analytics, AI and business-critical decision-making and operates in a collaborative, high-performing environment.\n\nAbout The Role\n\nThis Data Engineer role is for an experienced engineer who will design, build and deploy scalable, cloud-first data platforms and pipelines that enable analytics and AI initiatives for financial services clients. The role involves working with technical and non-technical stakeholders to deliver well-governed, production-ready datasets and contributing to deployment, monitoring and optimisation of data platforms.\n\nQualifications\n\nStrong SQL skills and experience with cloud-based analytics platforms, ideally Snowflake.\nStrong software engineering background with hands-on Python development experience.\nProven experience designing and deploying ETL/ELT data pipelines.\nKnowledge of data modelling techniques and modern data architecture patterns, including medallion architecture.\nExperience with data transformation tools such as dbt.\nUnderstanding of CI/CD and DevOps practices for production deployments.\nFamiliarity with monitoring, observability and alerting tools.\nStrong understanding of data governance, security and access control principles.\n\nResponsibilities\n\nDesign and develop scalable data pipelines and modern cloud data platforms.\nBuild and maintain ETL/ELT solutions to support analytics and AI initiatives.\nDeliver clean, reliable and well-governed datasets for business and technical stakeholders.\nCollaborate with technical and non-technical teams to translate requirements into scalable solutions.\nContribute to deployment, monitoring and optimisation of production data platforms.\n\nBenefits\n\nPermanent role offering a base salary of £60,000 to £80,000 plus benefits. Location: UK (hybrid). Sector: Consultancy / Financial Services.\n\nEqual Opportunity\n\nThe employer states no specific equal opportunity policy in the provided information; applicants of all backgrounds are welcome to apply.\n\nShow more\n\nShow less\n\nSeniority level\n\nAssociate\n\nEmployment type\n\nFull-time\n\nIndustries\n\nBusiness Consulting and Services",
-      "salary_source": "description"
-    }
-  ],
+  "jobs": [],
   "new_jobs": []
 }
