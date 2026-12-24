@@ -1,6 +1,9 @@
 # 🟦 Indeed — Data Engineering Roles
-*Last updated: 2026-12-24 15:51 UTC*
+*Last updated: 2026-12-24 16:51 UTC*
 
-**0 new role(s)** since last run · 7 total in last 24h
+**1 new role(s)** since last run · 8 total in last 24h
 
-No new roles since the last run.
+### [Data Engineer - Data Platforms & AI](https://uk.indeed.com/viewjob?jk=1cdcacbc8afe5f7b) — Ryan, LLC
+- 📍 **Location:** London, ENG, UK
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-24
