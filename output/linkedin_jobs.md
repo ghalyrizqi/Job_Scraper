@@ -1,8 +1,9 @@
 # 🔥 LinkedIn — Data Engineering Roles
-*Last updated: 2026-12-25 15:44 UTC*
+*Last updated: 2026-12-25 16:44 UTC*
 
-**1 new role(s)** since last run · 8 total in last 3h
+**1 new role(s)** since last run · 5 total in last 3h
 
-### [Senior Finance Analytics Engineer](https://www.linkedin.com/jobs/view/4496102204/) — Zilch
-- 📍 **Location:** London, England, United Kingdom
+### [Lead Data Engineer](https://www.linkedin.com/jobs/view/4459191426/) — SGI
+- 📍 **Location:** United Kingdom
+- 💰 **Salary:** £130k/yr
 - 🕒 **Posted:** 2026-12-25
