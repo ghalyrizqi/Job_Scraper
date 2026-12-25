@@ -1,20 +1,7 @@
 {
-  "scraped_at": "2026-12-25 20:31 UTC",
-  "total": 1,
+  "scraped_at": "2026-12-25 21:29 UTC",
+  "total": 0,
   "new_count": 0,
-  "jobs": [
-    {
-      "company": "Talemexa",
-      "title": "Data Engineer",
-      "location": "United Kingdom",
-      "url": "https://www.linkedin.com/jobs/view/4505249709/",
-      "date_posted": "2026-12-25",
-      "salary": "£68k–£80k/yr",
-      "ats": "LinkedIn",
-      "remote_query": true,
-      "description": "About The Company\n\nThe Hyde Group is a major UK housing provider managing and owning around 120,000 homes nationwide. The organisation focuses on building safe, sustainable communities with a strong social purpose, long-term investment plans and an emphasis on innovation, employee wellbeing and career development.\n\nAbout The Role\n\nAs a Clojure Data Engineer at Hyde you will help the organisation become more data-driven by designing, building and maintaining high-quality data pipelines that support analytics, reporting and AI/ML capabilities. The role is hybrid based in London Bridge with a working pattern of two days office-based and three days remote. The advertised salary range is £68,500 to £80,000, depending on experience.\n\nQualifications\n\nProven experience designing and developing data pipelines using SQL, Python or similar languages.\nWorking knowledge of data warehousing concepts and cloud platforms (examples given: Snowflake or AWS).\nFamiliarity with CI/CD, Git and DevOps practices.\nStrong problem-solving skills, attention to detail and a commitment to high-quality delivery.\n\nResponsibilities\n\nDesign, build and maintain data pipelines to support analytics, reporting and AI/ML capabilities.\nDevelop batch and real-time data processing pipelines using modern tools and frameworks.\nApply data transformation, cleansing and validation techniques to ensure data accuracy and consistency.\nMonitor pipeline performance, resolve incidents and maintain data availability and service levels.\nCollaborate with stakeholders, analysts and engineers to deliver effective data solutions that improve services and decision-making.\n\nBenefits\n\nExplicitly stated benefits include an excellent pension scheme, generous holiday allowance, life assurance, access to an award-winning flexible benefits platform, support for learning and career development, and hybrid working options.\n\nEqual Opportunity\n\nHyde states a commitment to equity, diversity and inclusion and is a Disability Confident Employer; reasonable adjustments are offered during the recruitment process.\n\nShow more\n\nShow less\n\nSeniority level\n\nAssociate\n\nEmployment type\n\nFull-time\n\nIndustries\n\nNon-profit Organizations",
-      "salary_source": "description"
-    }
-  ],
+  "jobs": [],
   "new_jobs": []
 }

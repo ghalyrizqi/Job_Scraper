@@ -1,6 +1,6 @@
 # 🔥 LinkedIn — Data Engineering Roles
-*Last updated: 2026-12-25 20:31 UTC*
+*Last updated: 2026-12-25 21:29 UTC*
 
-**0 new role(s)** since last run · 1 total in last 3h
+**0 new role(s)** since last run · 0 total in last 3h
 
 No new roles since the last run.
