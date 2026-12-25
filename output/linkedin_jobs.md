@@ -1,24 +1,22 @@
 # 🔥 LinkedIn — Data Engineering Roles
-*Last updated: 2026-12-25 11:46 UTC*
+*Last updated: 2026-12-25 12:49 UTC*
 
-**5 new role(s)** since last run · 6 total in last 3h
+**4 new role(s)** since last run · 10 total in last 3h
 
-### [Senior Data Engineer](https://www.linkedin.com/jobs/view/4497509052/) — Archer
+### [Infrastructure and MLOps Engineer](https://www.linkedin.com/jobs/view/4486208353/) — Graphcore
 - 📍 **Location:** London, England, United Kingdom
 - 🕒 **Posted:** 2026-12-25
 
-### [Forward Deployment Engineer –  AI Data Platforms & Data Spaces](https://www.linkedin.com/jobs/view/4452810227/) — NTT DATA, Inc.
+### [Programme Director-Unified Data Platforms Lead](https://www.linkedin.com/jobs/view/4497391761/) — Archer
 - 📍 **Location:** London, England, United Kingdom
 - 🕒 **Posted:** 2026-12-25
 
-### [Salesforce Developer – Healthcare Data Integration](https://www.linkedin.com/jobs/view/4495498830/) — GlobalData Plc
-- 📍 **Location:** Greater London, England, United Kingdom
+### [Senior Data Engineer](https://www.linkedin.com/jobs/view/4498152595/) — Postcode Lottery UK
+- 📍 **Location:** Edinburgh, Scotland, United Kingdom
+- 💰 **Salary:** £65k–£80k/yr
 - 🕒 **Posted:** 2026-12-25
 
-### [Software Engineer, Data Platforms (Remote)](https://www.linkedin.com/jobs/view/4504964854/) — Crewlia
+### [Data Engineer](https://www.linkedin.com/jobs/view/4505238807/) — Talemexa
 - 📍 **Location:** United Kingdom
-- 🕒 **Posted:** 2026-12-25
-
-### [Head of Data Engineering](https://www.linkedin.com/jobs/view/4481640077/) — Quantum
-- 📍 **Location:** London Area, United Kingdom
+- 💰 **Salary:** £350–£400/day
 - 🕒 **Posted:** 2026-12-25
